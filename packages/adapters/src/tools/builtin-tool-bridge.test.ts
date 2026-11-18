@@ -66,6 +66,7 @@ describe("built-in tool bridge", () => {
       "search_history",
       "shell",
       "skill_read",
+      "spawn_bot",
       "update_bot",
       "update_preferences",
       "use_tool",
@@ -94,11 +95,11 @@ describe("built-in tool bridge", () => {
     // suggestions; attach_file says to read a file the bot did not make before sending it; with
     // create_child_routine offered, schedule_create says a job in a teammate's area goes on that
     // teammate; find_tool's name index lists show_products; a watch can wait for a product page's
-    // restock. render_plot and save_page are pinned so weak local models can call them directly
-    // (the run instructions name them) instead of falling through find_tool.
+    // restock. render_plot, save_page and spawn_bot are pinned so weak local models can call
+    // them directly (the run instructions name them) instead of falling through find_tool.
     expect(definitionBytes(listed)).toBeLessThanOrEqual(39_540);
     expect(deferred.map((tool) => tool.name)).toEqual(
-      expect.arrayContaining(["spawn_bot", "task_catalog", "list_secrets"]),
+      expect.arrayContaining(["show_products", "handoff_to_bot", "task_catalog", "list_secrets"]),
     );
   });
 
@@ -167,15 +168,15 @@ describe("built-in tool bridge", () => {
         trigger: "user",
         semanticMemoryEnabled: false,
         messagingChannelRun: false,
-        disabledBuiltinTools: ["spawn_bot"],
+        disabledBuiltinTools: ["handoff_to_bot"],
       }),
     );
-    expect(await find(deferred, { names: ["spawn_bot"] })).toMatchObject({
+    expect(await find(deferred, { names: ["handoff_to_bot"] })).toMatchObject({
       tools: [],
-      unknown: ["spawn_bot"],
+      unknown: ["handoff_to_bot"],
     });
     expect(listed.find((tool) => tool.name === FIND_TOOL)!.description).not.toContain(
-      "spawn_bot",
+      "handoff_to_bot",
     );
   });
 
