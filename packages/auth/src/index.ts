@@ -303,7 +303,7 @@ export function createAuth(prisma: PrismaClient, env: AuthEnv) {
     returned: false,
   } as const;
   const auth = betterAuth({
-    appName: "Rakazo",
+    appName: "Ai7",
     logger: env.logger,
     secret: env.secret,
     baseURL: env.baseURL,
@@ -563,7 +563,7 @@ export function createAuth(prisma: PrismaClient, env: AuthEnv) {
         ? [
             passkey({
               rpID: relyingParty.rpID,
-              rpName: "Rakazo",
+              rpName: "Ai7",
               origin: relyingParty.origins,
             }) as BetterAuthPlugin,
           ]
