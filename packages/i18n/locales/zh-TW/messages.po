@@ -2609,6 +2609,10 @@ msgid "Blocked"
 msgstr "受阻"
 
 #: apps/web/src/pages/space/Collections.tsx
+#: packages/i18n/src/workspace-apps.ts
+msgid "Open Browser"
+msgstr "開啟瀏覽器"
+
 msgid "Board"
 msgstr "看板"
 

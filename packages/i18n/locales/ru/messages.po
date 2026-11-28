@@ -2608,6 +2608,10 @@ msgid "Blocked"
 msgstr "Заблокировано"
 
 #: apps/web/src/pages/space/Collections.tsx
+#: packages/i18n/src/workspace-apps.ts
+msgid "Open Browser"
+msgstr "Открыть браузер"
+
 msgid "Board"
 msgstr "Доска"
 

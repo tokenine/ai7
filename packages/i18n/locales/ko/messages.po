@@ -2608,6 +2608,10 @@ msgid "Blocked"
 msgstr "차단됨"
 
 #: apps/web/src/pages/space/Collections.tsx
+#: packages/i18n/src/workspace-apps.ts
+msgid "Open Browser"
+msgstr "브라우저 열기"
+
 msgid "Board"
 msgstr "보드"
 
