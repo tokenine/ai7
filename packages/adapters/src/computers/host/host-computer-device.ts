@@ -102,8 +102,12 @@ export function withHostComputerScreen(
         yield* devices.request<T>(userId, request, signal, deviceId);
         return;
       }
-      if (request.method !== "screenObserve" && request.method !== "screenAct")
-        throw new Error("Only screen control reaches this computer this way");
+      if (
+        request.method !== "screenObserve" &&
+        request.method !== "screenAct" &&
+        request.method !== "browserTool"
+      )
+        throw new Error("Only screen and browser control reach this computer this way");
       if (!(await enabledSince())) throw new UserDeviceOfflineError();
       yield* host.stream<T>(request, signal);
     },

@@ -8,7 +8,11 @@ import { WorkspacePathError } from "../screens/computer-support.js";
 import type { HostScreen } from "../screens/host-screen.js";
 import { HostScreenError } from "../screens/host-screen.js";
 import { BrowserEgressRefusedError } from "./browser-egress-destination.js";
-import type { HostComputerFrame, HostComputerRequest } from "./host-computer-protocol.js";
+import type {
+  HostBrowserToolCall,
+  HostComputerFrame,
+  HostComputerRequest,
+} from "./host-computer-protocol.js";
 import {
   HOST_COMPUTER_MAX_FILE_BYTES,
   hostComputerDeadlineMs,
@@ -49,6 +53,8 @@ export function createHostComputerRunner(options: {
   browserEgressStatus?: (
     request: Extract<HostComputerRequest, { method: "browserEgressStatus" }>,
   ) => Promise<readonly string[] | null>;
+  /** Executes one built-in browser tool call in the desktop app's browser. */
+  browser?: (call: HostBrowserToolCall) => Promise<unknown>;
 }) {
   let enabled = false;
   const active = new Map<
@@ -82,6 +88,12 @@ export function createHostComputerRunner(options: {
     return options.screen;
   }
 
+  function browser() {
+    if (!options.browser)
+      throw new Error("The built-in browser is not available on this computer.");
+    return options.browser;
+  }
+
   async function* dispatch(
     input: HostComputerRequest,
     context: AdapterContext,
@@ -101,6 +113,9 @@ export function createHostComputerRunner(options: {
         break;
       case "screenAct":
         yield await screen().act(scope, input.app, input.actions);
+        break;
+      case "browserTool":
+        yield await browser()(input.call);
         break;
       case "environment":
         yield await provider.environment();
