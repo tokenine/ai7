@@ -31,7 +31,11 @@ import { chooseLinuxKeyring, deviceTokenCipher } from "./auth/device-token-ciphe
 import { associatedPasskeyRpIds } from "./auth/passkeys.js";
 import { installSessionPermissions } from "./auth/session-permissions.js";
 import { createUserDeviceAccess, deviceName } from "./auth/user-device.js";
-import { maybeAutoOpenBrowser, registerBrowserIpc } from "./browser/browser-service.js";
+import {
+  handleAgentToolCall,
+  maybeAutoOpenBrowser,
+  registerBrowserIpc,
+} from "./browser/browser-service.js";
 import { appWindowTargets, desktop, permissionTarget } from "./desktop-state.js";
 import { createLocaleHandler, errorDetail, startDesktopLocale, t, withDetail } from "./i18n.js";
 import type { IpcCaller } from "./ipc/ipc.js";
@@ -696,6 +700,7 @@ app.whenReady().then(async () => {
         token,
         root: path.join(userDataDir, "computers"),
         screen: hostScreen,
+        browser: (call) => handleAgentToolCall(call),
         ...events,
       }),
   });

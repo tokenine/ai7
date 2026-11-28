@@ -13,7 +13,8 @@
     "./model-json": "./src/models/model-json.ts",
     "./personal-cli-runtime": "./src/cli-models/personal-cli-runtime.ts",
     "./wuying-screen-policy": "./src/providers/computer/wuying/wuying-screen-policy.ts",
-    "./user-device-client": "./src/computers/host/user-device-client.ts"
+    "./user-device-client": "./src/computers/host/user-device-client.ts",
+    "./host-computer-protocol": "./src/computers/host/host-computer-protocol.ts"
   },
   "scripts": {
     "check": "tsrs --noEmit -p tsconfig.json",
