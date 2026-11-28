@@ -87,6 +87,7 @@ export const ipcChannels = {
   "desktop.appIcon.get": appPageLive<Desktop["appIcon"]["get"]>(),
   "desktop.appIcon.set": appPage<Desktop["appIcon"]["set"]>(false),
   "desktop.badge.set": appPage<Desktop["badge"]["set"]>(false),
+  "desktop.browser.open": appPage<Desktop["browser"]["open"]>(undefined),
   "desktop.clipboard.write": appPage<Desktop["clipboard"]["writeText"]>(false),
   "desktop.computer.requestAccess": appPage<Desktop["computer"]["requestAccess"]>(REJECTS),
   "desktop.computer.revokeAccess": appPage<Desktop["computer"]["revokeAccess"]>(undefined),
