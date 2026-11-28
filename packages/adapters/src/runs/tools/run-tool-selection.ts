@@ -10,6 +10,7 @@ import {
   isOwnerStartedRun,
 } from "@rakazo/core";
 import { selectCloudAgentTools } from "../../cloud-agents/cloud-agent-tools-select.js";
+import { USER_BROWSER_TOOLS } from "../../computers/host/user-browser-tools.js";
 import { READ_MEETING_TRANSCRIPT } from "../../meetings/meeting-chat.tool-definition.js";
 import { selectMemoryTools } from "../../memory/memory-tools.js";
 import { filterImageReturningComputerTools } from "../../models/model-vision.js";
@@ -179,6 +180,8 @@ export function selectBuiltinToolsForRun(options: {
   followUpFromUser?: boolean;
   /** The person who started this run has their desktop connected (see userComputerOwner). */
   userComputer?: boolean;
+  /** A connected desktop can host the built-in browser (owner runs only). */
+  userComputerBrowser?: boolean;
   /** Their connected desktop can look at and drive its apps. */
   userComputerScreen?: boolean;
   /** The bot has an email address and this run is its owner's own, outside any group or channel. */
@@ -253,6 +256,7 @@ export function selectBuiltinToolsForRun(options: {
       (options.userComputer || tool.name !== "user_computer_shell") &&
       (options.userComputer || options.userComputerScreen || tool.name !== "user_computer_list") &&
       (options.userComputerScreen || !USER_COMPUTER_SCREEN_TOOLS.has(tool.name)) &&
+      (options.userComputerBrowser || !USER_BROWSER_TOOLS.has(tool.name)) &&
       // Already on a call, or reached through a messaging channel that cannot ring.
       ((options.phoneCallsEnabled &&
         !options.groupId &&
