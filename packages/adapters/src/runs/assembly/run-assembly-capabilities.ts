@@ -591,6 +591,7 @@ export async function resolveRunCapabilities(
   let userComputerShell = false;
   let userComputerScreen = false;
   let userComputerConnected: boolean | undefined;
+  let userComputerBrowser = false;
   if (
     userComputerOwnerId &&
     deps.userDevices &&
@@ -606,10 +607,11 @@ export async function resolveRunCapabilities(
     if (computers?.length) {
       userComputerShell = computers.some((computer) => !computer.screenOnly);
       userComputerScreen = computers.some((computer) => hasScreenControl(computer.platform));
-      if (userComputerShell || userComputerScreen) {
-        userComputer = "paired";
-        userComputerConnected = computers.some((computer) => computer.connected);
-      }
+      // The built-in browser lives in the desktop app itself, so any paired one hosts it; the
+      // browser calls re-check the connection just like the rest.
+      userComputerBrowser = true;
+      userComputer = "paired";
+      userComputerConnected = computers.some((computer) => computer.connected);
     } else if (computers) userComputer = "unpaired";
   }
   // Offered by the grant, like a paired computer: each call checks the phone again.
@@ -670,6 +672,7 @@ export async function resolveRunCapabilities(
     userComputerScreen,
     userComputerConnected,
     phoneAppUsage,
+    userComputerBrowser,
     cloudAgent,
     cloudAgentCleanupEnabled,
   };
@@ -722,6 +725,7 @@ export async function selectRunTools(
     paymentWalletEnabled,
     phoneAppUsage,
     sourceMessage,
+    userComputerBrowser,
     userComputerScreen,
     userComputerShell,
     voiceCall,
@@ -816,6 +820,7 @@ export async function selectRunTools(
       userComputer: userComputerShell,
       userComputerScreen,
       phoneAppUsage,
+      userComputerBrowser,
       emailInbox,
       emailClaimable: Boolean(deps.inboundEmailDomain) && !emailName && run.userId === bot.userId,
       emailSend: Boolean(deps.email),
