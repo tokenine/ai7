@@ -2240,6 +2240,9 @@ msgstr "Zablokowane"
 #: apps/web/src/pages/shell/app-rail.tsx
 #: apps/web/src/pages/shell/sidebar/sidebar-footer.tsx
 #: apps/web/src/pages/space/Board.tsx
+msgid "Open Browser"
+msgstr "Otwórz przeglądarkę"
+
 msgid "Board"
 msgstr "Tablica"
 
