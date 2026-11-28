@@ -193,6 +193,7 @@ export const TR_MESSAGES: Record<string, string> = {
   "Next Bot": "Sonraki Bot",
   "Previous Bot": "Önceki Bot",
   "Command Menu…": "Komut Menüsü…",
+  "Open Browser": "Tarayıcıyı aç",
   "Toggle Sidebar": "Kenar Çubuğunu Aç/Kapat",
   "Find…": "Bul…",
   "Search Bots…": "Bot Ara…",

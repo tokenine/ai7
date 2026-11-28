@@ -185,6 +185,7 @@ export const TH_MESSAGES: Record<string, string> = {
   "Next Bot": "บอทถัดไป",
   "Previous Bot": "บอทก่อนหน้า",
   "Command Menu…": "เมนูคำสั่ง…",
+  "Open Browser": "เปิดเบราว์เซอร์",
   "Toggle Sidebar": "สลับแถบด้านข้าง",
   "Find…": "ค้นหา…",
   "Search Bots…": "ค้นหาบอท…",

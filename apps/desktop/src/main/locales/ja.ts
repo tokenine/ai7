@@ -200,6 +200,7 @@ export const JA_MESSAGES: Record<string, string> = {
   "Next Bot": "次のボット",
   "Previous Bot": "前のボット",
   "Command Menu…": "コマンドメニュー…",
+  "Open Browser": "ブラウザを開く",
   "Toggle Sidebar": "サイドバーを切り替え",
   "Find…": "検索…",
   "Search Bots…": "ボットを検索…",
