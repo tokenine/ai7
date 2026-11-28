@@ -200,6 +200,7 @@ export const FR_MESSAGES: Record<string, string> = {
   "Next Bot": "Bot suivant",
   "Previous Bot": "Bot précédent",
   "Command Menu…": "Menu des commandes…",
+  "Open Browser": "Ouvrir le navigateur",
   "Toggle Sidebar": "Afficher/masquer la barre latérale",
   "Find…": "Rechercher…",
   "Search Bots…": "Rechercher des bots…",

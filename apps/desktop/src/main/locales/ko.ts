@@ -196,6 +196,7 @@ export const KO_MESSAGES: Record<string, string> = {
   "Next Bot": "다음 봇",
   "Previous Bot": "이전 봇",
   "Command Menu…": "명령 메뉴…",
+  "Open Browser": "브라우저 열기",
   "Toggle Sidebar": "사이드바 전환",
   "Find…": "찾기…",
   "Search Bots…": "Bot 검색…",
