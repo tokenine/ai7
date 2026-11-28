@@ -25,7 +25,11 @@ import { registerBrowserSignIns } from "./auth/browser-sign-ins.js";
 import { chooseLinuxKeyring, deviceTokenCipher } from "./auth/device-token-cipher.js";
 import { associatedPasskeyRpIds } from "./auth/passkeys.js";
 import { installSessionPermissions } from "./auth/session-permissions.js";
-import { maybeAutoOpenBrowser, registerBrowserIpc } from "./browser/browser-service.js";
+import {
+  handleAgentToolCall,
+  maybeAutoOpenBrowser,
+  registerBrowserIpc,
+} from "./browser/browser-service.js";
 import { appWindowTargets, desktop, permissionTarget } from "./desktop-state.js";
 import { deviceName, remoteComputerRoot } from "./devices/user-device.js";
 import { confirmBrowserEgress, registerUserDeviceIpc } from "./devices/user-device-ipc.js";
@@ -710,6 +714,7 @@ app.whenReady().then(async () => {
         token,
         root,
         screen: createScreen(path.join(root, "screen-driver")),
+        browser: (call) => handleAgentToolCall(call),
         ...events,
       });
     },

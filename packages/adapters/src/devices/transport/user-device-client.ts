@@ -8,6 +8,7 @@ import {
   connectBrowserEgressDestination,
 } from "../../computers/host/browser-egress-destination.js";
 import type {
+  HostBrowserToolCall,
   HostComputerFrame,
   HostComputerRequest,
 } from "../../computers/host/host-computer-protocol.js";
@@ -45,6 +46,8 @@ export interface UserDeviceClientOptions {
   root: string;
   /** Drives this computer's apps. Dedicated to this client and closed with it. */
   screen?: HostScreen;
+  /** Executes one built-in browser tool call in the desktop app's browser. */
+  browser?: (call: HostBrowserToolCall) => Promise<unknown>;
   /** The server revoked the device or rejected its token. The client has already stopped. */
   onRevoked: (reason?: UserDeviceRevokeReason) => void;
   /** Whether this computer lets the server's bots run anything. Asked before every request. */
@@ -78,6 +81,7 @@ export function startUserDeviceClient(options: UserDeviceClientOptions) {
   const runner = createHostComputerRunner({
     root: options.root,
     screen: options.screen,
+    browser: options.browser,
     async browserEgressStatus({ botId, approvedHosts, consent }) {
       const grant = await options.browserEgress?.(botId, approvedHosts, consent);
       return grant && !grant.signal.aborted ? [...grant.hosts] : null;

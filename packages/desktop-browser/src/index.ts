@@ -9,3 +9,7 @@
  * vendored contracts subset and the support stubs in this package.
  */
 export { BrowserHost } from "./backend/browser-host.js";
+export type {
+  DynamicToolCallParams,
+  DynamicToolResult,
+} from "./backend/protocol.js";

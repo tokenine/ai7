@@ -10,6 +10,8 @@
 
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import type { HostBrowserToolCall } from "@rakazo/adapters/host-computer-protocol";
+import type { DynamicToolCallParams, DynamicToolResult } from "@rakazo/desktop-browser";
 import { BrowserHost } from "@rakazo/desktop-browser";
 import { Effect } from "effect";
 import { app, BrowserWindow, ipcMain } from "electron";
@@ -187,4 +189,36 @@ export function registerBrowserIpc(): void {
     const target = chromeWindow && !chromeWindow.isDestroyed() ? "picture-in-picture" : "main";
     return ensureHost().setVisible({ visible, target, ...(bounds ? { bounds } : {}) });
   });
+}
+
+/**
+ * Executes one agent tool call against the built-in browser (device-gateway
+ * `browserTool` requests). Opens the chrome window so the person can watch the
+ * agent browse, and converts failures into an in-band result so the reason
+ * survives the frame round trip.
+ */
+export async function handleAgentToolCall(call: HostBrowserToolCall): Promise<DynamicToolResult> {
+  const params: DynamicToolCallParams = {
+    threadId: call.threadId,
+    turnId: call.turnId,
+    callId: call.callId,
+    namespace: "openbot_browser",
+    tool: call.tool,
+    arguments: call.arguments,
+  };
+  try {
+    const host = ensureHost();
+    if (!chromeWindow || chromeWindow.isDestroyed()) openBrowserWindow();
+    const result = await Effect.runPromise(
+      host.handleDynamicTool(params, {}) as Effect.Effect<DynamicToolResult, unknown>,
+    );
+    return JSON.parse(JSON.stringify(result)) as DynamicToolResult;
+  } catch (error) {
+    const reason = error instanceof Error ? error.message : String(error);
+    console.warn(`[browser] agent tool ${call.tool} failed:`, reason);
+    return {
+      success: false,
+      contentItems: [{ type: "inputText", text: reason }],
+    };
+  }
 }
