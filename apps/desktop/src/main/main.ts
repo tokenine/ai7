@@ -30,7 +30,11 @@ import { createBrowserAuthHandlers } from "./auth/browser-auth.js";
 import { chooseLinuxKeyring, deviceTokenCipher } from "./auth/device-token-cipher.js";
 import { associatedPasskeyRpIds } from "./auth/passkeys.js";
 import { installSessionPermissions } from "./auth/session-permissions.js";
-import { maybeAutoOpenBrowser, registerBrowserIpc } from "./browser/browser-service.js";
+import {
+  handleAgentToolCall,
+  maybeAutoOpenBrowser,
+  registerBrowserIpc,
+} from "./browser/browser-service.js";
 import { appWindowTargets, desktop, permissionTarget } from "./desktop-state.js";
 import { createUserDeviceAccess, deviceName } from "./devices/user-device.js";
 import { createLocaleHandler, errorDetail, startDesktopLocale, t, withDetail } from "./i18n.js";
@@ -698,6 +702,7 @@ app.whenReady().then(async () => {
         token,
         root: path.join(userDataDir, "computers"),
         screen: hostScreen,
+        browser: (call) => handleAgentToolCall(call),
         ...events,
       }),
   });
