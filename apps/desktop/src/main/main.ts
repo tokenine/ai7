@@ -25,6 +25,7 @@ import { registerBrowserSignIns } from "./auth/browser-sign-ins.js";
 import { chooseLinuxKeyring, deviceTokenCipher } from "./auth/device-token-cipher.js";
 import { associatedPasskeyRpIds } from "./auth/passkeys.js";
 import { installSessionPermissions } from "./auth/session-permissions.js";
+import { maybeAutoOpenBrowser, registerBrowserIpc } from "./browser/browser-service.js";
 import { appWindowTargets, desktop, permissionTarget } from "./desktop-state.js";
 import { deviceName, remoteComputerRoot } from "./devices/user-device.js";
 import { confirmBrowserEgress, registerUserDeviceIpc } from "./devices/user-device-ipc.js";
@@ -567,6 +568,11 @@ function reopenAppWindow(focusComposer = false, afterOpen?: (win: BrowserWindow)
   });
 }
 // A duplicate launch could overwrite host-computer pairing and restart the running app's stack.
+// Dev convenience: isolate the dev instance's userData (and single-instance
+// lock) so `electron .` can run beside an installed Rakazo.
+if (!app.isPackaged && process.env.RAKAZO_DEV_USERDATA) {
+  app.setPath("userData", process.env.RAKAZO_DEV_USERDATA);
+}
 const hasSingleInstanceLock = app.requestSingleInstanceLock();
 const browserSignIns = registerBrowserSignIns(
   app,
@@ -597,6 +603,8 @@ app.whenReady().then(async () => {
   if (!hasSingleInstanceLock) return;
   if (app.isPackaged) app.setAsDefaultProtocolClient(DEEP_LINK_SCHEME);
   installSessionPermissions(session.defaultSession, permissionTarget, notificationTarget);
+  registerBrowserIpc();
+  maybeAutoOpenBrowser();
   const userDataDir = app.getPath("userData");
   startDesktopLocale(
     await readUiLocale(userDataDir),

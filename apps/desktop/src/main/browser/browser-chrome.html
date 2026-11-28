@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; user-select: none; }
+    body {
+      margin: 0; height: 100vh; display: flex; flex-direction: column;
+      background: #111415; color: #e8eaed; font: 13px system-ui, sans-serif;
+      overflow: hidden;
+    }
+    #toolbar {
+      display: flex; align-items: center; gap: 6px; padding: 8px 10px;
+      background: #1a1e21; flex: 0 0 auto;
+    }
+    button.toolbar {
+      background: #2a2f33; border: none; color: #e8eaed; border-radius: 6px;
+      width: 30px; height: 30px; font-size: 14px; cursor: pointer;
+    }
+    button.toolbar:hover { background: #3a4045; }
+    #address {
+      flex: 1; background: #24292d; border: 1px solid #33393e; color: #e8eaed;
+      border-radius: 14px; padding: 6px 14px; font-size: 13px; outline: none;
+      user-select: text;
+    }
+    #tabs {
+      display: flex; align-items: stretch; gap: 2px; padding: 4px 6px 0;
+      background: #14181a; flex: 0 0 auto; overflow-x: auto; min-height: 34px;
+    }
+    .tab {
+      display: flex; align-items: center; gap: 6px; padding: 6px 10px;
+      background: #1e2326; border-radius: 8px 8px 0 0; max-width: 220px;
+      cursor: pointer; white-space: nowrap; color: #9aa4ad;
+    }
+    .tab.active { background: #1a1e21; color: #e8eaed; }
+    .tab span.title { overflow: hidden; text-overflow: ellipsis; }
+    .tab button {
+      background: none; border: none; color: inherit; cursor: pointer;
+      font-size: 13px; padding: 0 2px; border-radius: 4px;
+    }
+    .tab button:hover { background: #33393e; }
+    #newtab { background: none; border: none; color: #9aa4ad; font-size: 16px; cursor: pointer; padding: 0 10px; }
+    #newtab:hover { color: #e8eaed; }
+    #content { flex: 1 1 auto; }
+  </style>
+</head>
+<body>
+  <div id="toolbar">
+    <button class="toolbar" type="button" id="back" title="Back">&#8592;</button>
+    <button class="toolbar" type="button" id="forward" title="Forward">&#8594;</button>
+    <button class="toolbar" type="button" id="reload" title="Reload">&#8635;</button>
+    <input id="address" spellcheck="false" placeholder="Search or enter address" />
+  </div>
+  <div id="tabs">
+    <div id="tablist" style="display:flex; gap:2px; overflow-x:auto;"></div>
+    <button id="newtab" type="button" title="New tab">+</button>
+  </div>
+  <div id="content"></div>
+  <script>
+    const state = { tabs: [], activeTabId: null };
+    const $ = (id) => document.getElementById(id);
+
+    function normalizeUrl(value) {
+      const v = value.trim();
+      if (!v) return null;
+      if (/^https?:\/\//i.test(v)) return v;
+      if (/^[\w-]+(\.[\w-]+)+(:\d+)?(\/.*)?$/.test(v)) return `https://${v}`;
+      return `https://www.google.com/search?q=${encodeURIComponent(v)}`;
+    }
+
+    function render() {
+      const list = $("tablist");
+      list.innerHTML = "";
+      for (const tab of state.tabs) {
+        const el = document.createElement("div");
+        el.className = `tab${tab.id === state.activeTabId ? " active" : ""}`;
+        const title = document.createElement("span");
+        title.className = "title";
+        title.textContent = tab.title || tab.url || "New tab";
+        const close = document.createElement("button");
+        close.type = "button";
+        close.textContent = "\u00d7";
+        close.title = "Close tab";
+        close.addEventListener("click", (event) => {
+          event.stopPropagation();
+          window.rb.close(tab.id);
+        });
+        el.append(title, close);
+        el.addEventListener("click", () => window.rb.activate(tab.id));
+        list.append(el);
+      }
+      const active = state.tabs.find((tab) => tab.id === state.activeTabId);
+      if (document.activeElement !== $("address")) $("address").value = active?.url ?? "";
+    }
+
+    function pushBounds() {
+      const content = $("content");
+      const rect = { x: 0, y: content.offsetTop, width: content.clientWidth, height: content.clientHeight };
+      window.rb.setVisible(true, rect);
+    }
+
+    async function refresh() {
+      Object.assign(state, await window.rb.display());
+      render();
+    }
+
+    const activeId = () => state.activeTabId;
+
+    $("back").addEventListener("click", () => activeId() && window.rb.navigate(activeId(), "back"));
+    $("forward").addEventListener("click", () => activeId() && window.rb.navigate(activeId(), "forward"));
+    $("reload").addEventListener("click", () => activeId() && window.rb.reload(activeId()));
+    $("newtab").addEventListener("click", () => window.rb.open());
+    $("address").addEventListener("keydown", (event) => {
+      if (event.key !== "Enter" || !activeId()) return;
+      const url = normalizeUrl($("address").value);
+      if (url) window.rb.setUrl(activeId(), url);
+      $("address").blur();
+    });
+    window.addEventListener("resize", pushBounds);
+    window.rb.onChanged((next) => {
+      Object.assign(state, next);
+      render();
+    });
+    refresh().then(pushBounds);
+  </script>
+</body>
+</html>

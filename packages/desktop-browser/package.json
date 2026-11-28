@@ -1,0 +1,30 @@
+{
+  "name": "@rakazo/desktop-browser",
+  "version": "0.1.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "development": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "check": "tsrs --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@jitl/quickjs-wasmfile-release-sync": "0.32.0",
+    "effect": "4.0.6",
+    "emoji-regex": "10.6.0",
+    "quickjs-emscripten-core": "0.32.0",
+    "tldts": "7.4.19",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "electron": "45.3.0",
+    "typescript": "7.0.2"
+  }
+}
