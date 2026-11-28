@@ -19,17 +19,21 @@
     "release": "pnpm --filter @rakazo/web build && pnpm build && electron-builder --publish never"
   },
   "dependencies": {
+    "@jitl/quickjs-wasmfile-release-sync": "0.32.0",
     "@sentry/electron": "8.3.0",
     "electron-updater": "6.8.12",
-    "koffi": "3.3.7"
+    "koffi": "3.3.7",
+    "quickjs-emscripten-core": "0.32.0"
   },
   "devDependencies": {
     "@playwright/test": "1.64.1",
     "@rakazo/adapters": "workspace:*",
     "@rakazo/contracts": "workspace:*",
     "@rakazo/core": "workspace:*",
+    "@rakazo/desktop-browser": "workspace:*",
     "@rakazo/logging": "workspace:*",
     "@rakazo/ui-tokens": "workspace:*",
+    "effect": "4.0.6",
     "electron": "45.2.3",
     "electron-builder": "26.18.1",
     "esbuild": "0.28.2",

@@ -196,6 +196,7 @@ export const NL_MESSAGES: Record<string, string> = {
   "Next Bot": "Volgende bot",
   "Previous Bot": "Vorige bot",
   "Command Menu…": "Opdrachtmenu…",
+  "Open Browser": "Browser openen",
   "Toggle Sidebar": "Navigatiekolom tonen/verbergen",
   "Find…": "Zoek…",
   "Search Bots…": "Bots zoeken…",

@@ -195,6 +195,7 @@ export const RU_MESSAGES: Record<string, string> = {
   "Next Bot": "Следующий бот",
   "Previous Bot": "Предыдущий бот",
   "Command Menu…": "Меню команд…",
+  "Open Browser": "Открыть браузер",
   "Toggle Sidebar": "Показать или скрыть боковую панель",
   "Find…": "Найти…",
   "Search Bots…": "Поиск ботов…",
