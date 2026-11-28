@@ -67,6 +67,7 @@ import { preferenceTools } from "./run-tools-preferences.js";
 import { purchaseTools } from "./run-tools-purchases.js";
 import { secretTools } from "./run-tools-secrets.js";
 import { taskTools } from "./run-tools-tasks.js";
+import { USER_BROWSER_TOOLS, userBrowserTool } from "./run-tools-user-browser.js";
 import {
   USER_COMPUTER_ACT_TOOL,
   USER_COMPUTER_OBSERVE_TOOL,
@@ -80,7 +81,7 @@ import {
 
 /** The owner's own computer: its shell, screen and computer list. */
 const ownComputerResult = (tool: string) =>
-  USER_COMPUTER_TOOLS.has(tool) || tool === "user_computer_list";
+  USER_COMPUTER_TOOLS.has(tool) || USER_BROWSER_TOOLS.has(tool) || tool === "user_computer_list";
 
 const TOOL_HANDLERS = new Map<string, ToolHandler>([
   ...Object.entries(computerTools),
@@ -115,6 +116,7 @@ const TOOL_HANDLERS = new Map<string, ToolHandler>([
   [USER_COMPUTER_SHELL_TOOL, userComputerShell],
   [USER_COMPUTER_OBSERVE_TOOL, userComputerObserve],
   [USER_COMPUTER_ACT_TOOL, userComputerAct],
+  ...[...USER_BROWSER_TOOLS].map((name) => [name, userBrowserTool] as const),
   ...Object.entries(purchaseTools),
   ...Object.entries(preferenceTools),
   ...Object.entries(feedbackTools),

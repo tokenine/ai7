@@ -17,6 +17,7 @@ import {
   connectCredentialProxyTool,
 } from "../../credential-proxy/credential-proxy.tool-definition.js";
 import { PHONE_APP_USAGE_TOOL } from "../../devices/tools/phone-app-usage.tool-definition.js";
+import { USER_BROWSER_TOOLS } from "../../computers/host/user-browser-tools.js";
 import { READ_MEETING_TRANSCRIPT } from "../../meetings/meeting-chat.tool-definition.js";
 import { selectMemoryTools } from "../../memory/memory-tools.js";
 import {
@@ -247,6 +248,8 @@ export function selectBuiltinToolsForRun(options: {
   followUpFromUser?: boolean;
   /** The person who started this run has their desktop connected (see userComputerOwner). */
   userComputer?: boolean;
+  /** A connected desktop can host the built-in browser (owner runs only). */
+  userComputerBrowser?: boolean;
   /** Their connected desktop can look at and drive its apps. */
   userComputerScreen?: boolean;
   /** One of their paired phones lets bots read its app usage. */
@@ -344,6 +347,7 @@ export function selectBuiltinToolsForRun(options: {
       (options.userComputerScreen || !USER_COMPUTER_SCREEN_TOOLS.has(tool.name)) &&
       (options.phoneAppUsage || tool.name !== PHONE_APP_USAGE_TOOL) &&
       (options.routineItemsEnabled || tool.name !== ROUTINE_ITEMS_TOOL) &&
+      (options.userComputerBrowser || !USER_BROWSER_TOOLS.has(tool.name)) &&
       // Already on a call, or reached through a messaging channel that cannot ring.
       ((options.phoneCallsEnabled &&
         !options.groupId &&

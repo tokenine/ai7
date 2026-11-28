@@ -1,0 +1,7883 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-11-09 18:59+0700\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#: src/pages/shell/sidebar-roster.tsx
+msgid " (unread)"
+msgstr ""
+
+#. placeholder {0}: servers.length
+#: src/pages/plugins/manage-view.tsx
+msgid "{0, plural, one {# connector} other {# connectors}}"
+msgstr ""
+
+#. placeholder {0}: skill.files.length
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "{0, plural, one {# file} other {# files}}"
+msgstr ""
+
+#. placeholder {0}: referral.rewards
+#: src/components/InviteDialog.tsx
+msgid "{0, plural, one {# free month earned} other {# free months earned}}"
+msgstr ""
+
+#. placeholder {0}: item.freeMonths
+#: src/pages/AdminAccessPage.tsx
+msgid "{0, plural, one {# free month} other {# free months}}"
+msgstr ""
+
+#. placeholder {0}: skills.length - shownSkills.length
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "{0, plural, one {# more} other {# more}}"
+msgstr ""
+
+#. placeholder {0}: skillCount(install)
+#: src/components/integrations/skills-dialog.tsx
+msgid "{0, plural, one {# skill} other {# skills}}"
+msgstr ""
+
+#. placeholder {0}: availability.spaceIds.length
+#. placeholder {0}: chosen.length
+#: src/components/integrations/space-availability.tsx
+msgid "{0, plural, one {# space} other {# spaces}}"
+msgstr ""
+
+#. placeholder {0}: server.health.toolCount
+#: src/pages/McpServersOverlay.tsx
+msgid "{0, plural, one {# tool} other {# tools}}"
+msgstr ""
+
+#. placeholder {0}: Math.ceil(oauth.expiresInSeconds / 60)
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "{0, plural, one {Waiting for sign-in — the code expires in about # minute.} other {Waiting for sign-in — the code expires in about # minutes.}}"
+msgstr ""
+
+#. placeholder {0}: Math.ceil(oauth.expiresInSeconds / 60)
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "{0, plural, one {Waiting for sign-in — the link expires in about # minute.} other {Waiting for sign-in — the link expires in about # minutes.}}"
+msgstr ""
+
+#. placeholder {0}: file.name
+#: src/pages/shell/use-composer-actions.ts
+msgid "{0} (max {ATTACHMENT_MAX_COUNT} attachments)"
+msgstr ""
+
+#. placeholder {0}: file.name
+#. placeholder {1}: attachmentSizeLabel(attachmentMaxBytes(bootstrapMe))
+#: src/pages/shell/use-composer-actions.ts
+msgid "{0} (over {1})"
+msgstr ""
+
+#. placeholder {0}: preset.n
+#: src/lib/cron.ts
+msgid "{0} {unitLabel}"
+msgstr ""
+
+#. placeholder {0}: block.name
+#: src/pages/shell/message-cards.tsx
+msgid "{0} connection"
+msgstr ""
+
+#. placeholder {0}: parts.amount
+#: src/components/ArtifactFileCard.tsx
+msgid "{0} GB"
+msgstr ""
+
+#. placeholder {0}: sender.name
+#: src/pages/ExternalConversationSettings.tsx
+msgid "{0} handling"
+msgstr ""
+
+#. placeholder {0}: bot.name
+#: src/components/call/IncomingCall.tsx
+msgid "{0} is calling you"
+msgstr ""
+
+#. placeholder {0}: updated.name
+#: src/pages/McpServersOverlay.tsx
+msgid "{0} is not working"
+msgstr ""
+
+#. placeholder {0}: updated.name
+#: src/pages/McpServersOverlay.tsx
+msgid "{0} is running"
+msgstr ""
+
+#. placeholder {0}: parts.amount
+#: src/components/ArtifactFileCard.tsx
+msgid "{0} KB"
+msgstr ""
+
+#. placeholder {0}: parts.amount
+#: src/components/ArtifactFileCard.tsx
+msgid "{0} MB"
+msgstr ""
+
+#. placeholder {0}: sender.name
+#: src/pages/ExternalConversationSettings.tsx
+msgid "{0} rollup hours"
+msgstr ""
+
+#. placeholder {0}: parts.amount
+#: src/components/ArtifactFileCard.tsx
+msgid "{0} TB"
+msgstr ""
+
+#. placeholder {0}: schedule(routine.crons)
+#: src/components/bot-templates/bot-templates-dialog.tsx
+msgid "{0}, paused until you turn it on"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "{amount} / {period}"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "{botCount, plural, one {Delete {name} and its # bot?} other {Delete {name} and its # bots?}}"
+msgstr ""
+
+#: src/pages/shell/computer-view.tsx
+msgid "{botName}’s computer"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "{commandVariable} is reserved and cannot be used as a command variable. Choose another name."
+msgstr ""
+
+#: src/pages/PluginsOverlay.tsx
+msgid "{connectedCount, plural, one {# connected} other {# connected}}"
+msgstr ""
+
+#: src/pages/shell/message-view.tsx
+msgid "{count, plural, one {# message with {peer}} other {# messages with {peer}}}"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "{count, plural, one {# row} other {# rows}}"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "{count} days"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "{count} months"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "{count} more"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "{count} weeks"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "{count} years"
+msgstr ""
+
+#: src/lib/relative-time.ts
+msgid "{days}d ago"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "{from}–{to} of {total} rows"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "{fromName} to {toName}"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "{header}, column {index}"
+msgstr ""
+
+#: src/components/ToolActivityDisclosure.tsx
+msgid "{hidden, plural, one {+# earlier step} other {+# earlier steps}}"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+msgid "{hiddenSelectedCount, plural, one {# selected model is hidden by your search.} other {# selected models are hidden by your search.}}"
+msgstr ""
+
+#: src/lib/relative-time.ts
+msgid "{hours}h ago"
+msgstr ""
+
+#: src/pages/Invite.tsx
+msgid "{inviterName} invited you"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "{label}, empty"
+msgstr ""
+
+#: src/lib/relative-time.ts
+msgid "{minutes}m ago"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "{name} (same name as a built-in skill)"
+msgstr ""
+
+#: src/lib/activity-list-filters.ts
+msgid "{name} asked"
+msgstr ""
+
+#: src/lib/activity-list-filters.ts
+msgid "{name} asked: {text}"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/browser-notifications.ts
+msgid "{name} failed"
+msgstr "{name} failed"
+
+#. js-lingui-explicit-id
+#: src/lib/browser-notifications.ts
+msgid "{name} finished"
+msgstr "{name} finished"
+
+#: src/pages/ModelRoleSettings.tsx
+msgid "{name} options"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/browser-notifications.ts
+msgid "{name} stopped"
+msgstr "{name} stopped"
+
+#: src/pages/model-settings/space-bots-model.tsx
+msgid "{names} keep their own model"
+msgstr ""
+
+#: src/pages/model-settings/space-bots-model.tsx
+msgid "{names} keeps its own model"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} can't run this model."
+msgstr "{provider} can't run this model."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} couldn't be reached. Check that it's running."
+msgstr "{provider} couldn't be reached. Check that it's running."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} denied access to this model."
+msgstr "{provider} denied access to this model."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} is overloaded right now. Try again in a moment."
+msgstr "{provider} is overloaded right now. Try again in a moment."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} is rate limiting requests. Try again shortly."
+msgstr "{provider} is rate limiting requests. Try again shortly."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} key hit its daily limit."
+msgstr "{provider} key hit its daily limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} key hit its limit."
+msgstr "{provider} key hit its limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} key hit its monthly limit."
+msgstr "{provider} key hit its monthly limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} key hit its weekly limit."
+msgstr "{provider} key hit its weekly limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} reached its credit limit."
+msgstr "{provider} reached its credit limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} reached its daily credit limit."
+msgstr "{provider} reached its daily credit limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} reached its daily spending limit."
+msgstr "{provider} reached its daily spending limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} reached its monthly credit limit."
+msgstr "{provider} reached its monthly credit limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} reached its monthly spending limit."
+msgstr "{provider} reached its monthly spending limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} reached its spending limit."
+msgstr "{provider} reached its spending limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} reached its weekly credit limit."
+msgstr "{provider} reached its weekly credit limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} reached its weekly spending limit."
+msgstr "{provider} reached its weekly spending limit."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} rejected the API key. Check your connection settings."
+msgstr "{provider} rejected the API key. Check your connection settings."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{provider} took too long to respond. Try again."
+msgstr "{provider} took too long to respond. Try again."
+
+#: src/components/teach/TeachRecordingChrome.tsx
+msgid "{remaining} left"
+msgstr ""
+
+#: src/pages/BillingSettingsPanel.tsx
+msgid "{seats, plural, one {# seat} other {# seats}}"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "{shown} a day"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "{shown} a month"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "{shown} a week"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "{shown} in total"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "{shown} spent"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "{shown} spent this month"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "{shown} spent this week"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "{shown} spent today"
+msgstr ""
+
+#: src/components/ArtifactFileCard.tsx
+msgid "{size} B"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{summary} Backup models failed or were unavailable for this request."
+msgstr "{summary} Backup models failed or were unavailable for this request."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{summary} No backup model was usable for this request."
+msgstr "{summary} No backup model was usable for this request."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{summary} Resets {date}."
+msgstr "{summary} Resets {date}."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "{summary} Your backup models also failed."
+msgstr "{summary} Your backup models also failed."
+
+#: src/pages/ActivityList.tsx
+msgid "{title}, {label}"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "{title}, saved as {savedAs}"
+msgstr ""
+
+#: src/components/ToolActivityDisclosure.tsx
+#: src/pages/plugins/connector-detail.tsx
+msgid "{toolCount, plural, one {# tool} other {# tools}}"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "{vcpus} vCPU, {memoryGb} GB, {hours} computer hours a month"
+msgstr ""
+
+#. placeholder {0}: mention.name
+#: src/pages/shell/composer-parts.tsx
+msgid "@{0}"
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "**12 new since 8:00**\n"
+"\n"
+"**Reply needed**\n"
+"1. Priya wants to move Friday's review. Draft: \"Friday works if we start at 2.\"\n"
+"2. Your card expires on the 30th. Draft ready.\n"
+"3. Sam asked about the API limits. Draft ready.\n"
+"\n"
+"**For your information**: a shipping update and a calendar change\n"
+"\n"
+"**Low priority**: 7 newsletters and notifications"
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "**2 pull requests are waiting on you**\n"
+"\n"
+"**#482 Add retry to webhook delivery**\n"
+"- Retries on 404 too, so a deleted endpoint is retried five times. Retry only 5xx and timeouts?\n"
+"- No test for the backoff cap.\n"
+"\n"
+"Suggested review: request changes.\n"
+"\n"
+"**#479 Fix date parsing in reports**\n"
+"Looks good. Suggested review: approve."
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "**This week**\n"
+"\n"
+"**Open-source AI agents**\n"
+"- A major release adds scheduled tasks (3 days ago)\n"
+"- Two new comparisons; both call memory the main gap\n"
+"\n"
+"**competitor.example**\n"
+"- Pricing: the Team plan went from $20 to $25 per seat\n"
+"\n"
+"Nothing new on battery recycling."
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "**Thursday**\n"
+"\n"
+"**Calendar**\n"
+"- 10:00 Design review, moved to 11:30\n"
+"- 14:00 Call with Dana\n"
+"\n"
+"**Needs you**\n"
+"- Alex asked for the Q4 numbers by noon\n"
+"- A contract is waiting for your signature\n"
+"\n"
+"**Worth knowing**\n"
+"- Light rain after 4pm\n"
+"- Two stories on the topics you follow"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "/ month"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "1 hour"
+msgstr ""
+
+#: src/components/integrations/space-availability.tsx
+msgid "1 space"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "3 hours"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "A bit of everything"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "A command's output"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "A model approves routine actions and asks you about the rest."
+msgstr ""
+
+#. placeholder {0}: oauth.verificationUri.replace(/^https:\/\//, "")
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "A sign-in tab opened at <0>{0}</0>. Enter this code there — this window keeps waiting:"
+msgstr ""
+
+#: src/pages/model-settings/use-model-settings.ts
+msgid "A subscription credential is stored securely."
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "A weekly digest of what changed on topics you follow"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+msgid "About {kb} KB of memory no longer reaches the bot."
+msgstr ""
+
+#: src/components/InfoTooltip.tsx
+msgid "About {label}"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Access key ID"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Access key secret"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Access token (optional)"
+msgstr ""
+
+#: src/components/AccountMenu.tsx
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Account"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Account default"
+msgstr ""
+
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Account ID"
+msgstr ""
+
+#: src/pages/plugins/connector-detail.tsx
+msgid "Account label"
+msgstr ""
+
+#: src/components/SidebarFooter.tsx
+msgid "Account menu for {name}"
+msgstr ""
+
+#. placeholder {0}: bot.name
+#. placeholder {0}: group.spaceName
+#. placeholder {0}: page.title
+#: src/components/pages/PagesList.tsx
+#: src/pages/BotContextMenu.tsx
+#: src/pages/McpServersOverlay.tsx
+#: src/pages/shell/sidebar-roster.tsx
+msgid "Actions for {0}"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+#: src/pages/shell/archived-chats.tsx
+msgid "Actions for {name}"
+msgstr ""
+
+#: src/pages/shell/shell-dialogs.tsx
+msgid "Actions for space"
+msgstr ""
+
+#: src/pages/BillingSettingsPanel.tsx
+#: src/pages/RoutineEditor.tsx
+msgid "Active"
+msgstr ""
+
+#: src/pages/shell/sidebar-header.tsx
+msgid "Activity"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/components/SecretAskCard.tsx
+#: src/pages/McpServerForm.tsx
+#: src/pages/plugins/domain-search.tsx
+#: src/pages/plugins/parts.tsx
+#: src/pages/ScratchpadSection.tsx
+msgid "Add"
+msgstr ""
+
+#. placeholder {0}: bot.name
+#: src/pages/GroupPanel.tsx
+msgid "Add {0} to the group"
+msgstr ""
+
+#: src/lib/routine-draft.ts
+msgid "Add a command to run"
+msgstr ""
+
+#: src/lib/routine-draft.ts
+msgid "Add a file or folder to watch"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Add a model in Settings to use this."
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Add a note"
+msgstr ""
+
+#: src/components/PasskeyOffer.tsx
+msgid "Add a passkey for faster sign-in?"
+msgstr ""
+
+#: src/pages/shell/use-routine-editor.ts
+msgid "Add a run time for this one-shot."
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Add a server name."
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Add a stdio command."
+msgstr ""
+
+#: src/pages/shell/use-routine-editor.ts
+msgid "Add a trigger to run this routine."
+msgstr ""
+
+#: src/lib/tts.ts
+msgid "Add a voice provider key and pick a voice in Voice settings."
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Add an HTTPS server URL."
+msgstr ""
+
+#: src/pages/plugins/connector-detail.tsx
+msgid "Add another"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Add credits"
+msgstr ""
+
+#: src/pages/plugins/add-menu.tsx
+msgid "Add custom"
+msgstr ""
+
+#: src/pages/ModelRoleSettings.tsx
+msgid "Add fallback"
+msgstr ""
+
+#: src/components/vault/LoginFieldsInput.tsx
+msgid "Add field"
+msgstr ""
+
+#: src/components/ModelHeadersEditor.tsx
+msgid "Add header"
+msgstr ""
+
+#: src/pages/ScratchpadSection.tsx
+msgid "Add item"
+msgstr ""
+
+#: src/components/integrations/IntegrationSetup.tsx
+msgid "Add MCP server"
+msgstr ""
+
+#: src/pages/ScratchpadSection.tsx
+msgid "Add open work"
+msgstr ""
+
+#: src/components/PasskeyOffer.tsx
+#: src/components/PasskeySettings.tsx
+msgid "Add passkey"
+msgstr ""
+
+#: src/pages/model-settings/providers-section.tsx
+msgid "Add provider"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Add rule"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+#: src/pages/McpServersOverlay.tsx
+msgid "Add server"
+msgstr ""
+
+#: src/components/integrations/IntegrationSetup.tsx
+msgid "Add server URL"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Add skills"
+msgstr ""
+
+#: src/components/teach/SkillDraftCard.tsx
+msgid "Add to routine"
+msgstr ""
+
+#: src/pages/routine-editor/add-trigger-menu.tsx
+msgid "Add trigger"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Add workspace"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/pages/plugins/parts.tsx
+msgid "Added"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/pages/McpServerForm.tsx
+#: src/pages/plugins/connector-detail.tsx
+#: src/pages/plugins/parts.tsx
+msgid "Adding…"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Address"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Address line 2"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+msgid "Adds"
+msgstr ""
+
+#: src/lib/cron.ts
+#: src/pages/McpServerForm.tsx
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/routine-editor/model-settings.tsx
+#: src/pages/shell/bot-panel.tsx
+msgid "Advanced"
+msgstr ""
+
+#: src/pages/routine-editor/add-trigger-menu.tsx
+msgid "Advanced..."
+msgstr ""
+
+#: src/components/AccountDataSettings.tsx
+msgid "Agent from another app"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Ai7"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+#: src/pages/PluginsOverlay.tsx
+msgid "All"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "All {credit} goes to model usage."
+msgstr ""
+
+#: src/components/integrations/agent-access.tsx
+#: src/pages/Artifacts.tsx
+#: src/pages/shell/agent-import-plan.tsx
+msgid "All bots"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "All files"
+msgstr ""
+
+#: src/components/integrations/space-availability.tsx
+msgid "All spaces"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "All statuses"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "All time"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Allow"
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "Allow Ai7 to use Speech Recognition and the microphone in System Settings."
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Allow cross-space bot communication"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Allow in this space"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Allow once"
+msgstr ""
+
+#: src/pages/memory-providers/SerenitySettingsForm.tsx
+msgid "Allow writing"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Allowed in this space"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Allowed once"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Already connected"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Already have an account?"
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Always act"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Always allow"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Always allow {site}"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Always allow this tool"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Always allowed"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Always ask"
+msgstr ""
+
+#: src/components/markdown-link-prompt.tsx
+msgid "Always open {site}"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "Amount"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "An API key is stored for this provider, not a subscription sign-in."
+msgstr ""
+
+#: src/pages/memory-providers/HonchoSettingsForm.tsx
+msgid "An existing Honcho peer to read from. Ai7 never writes to it."
+msgstr ""
+
+#: src/lib/agent-import-errors.ts
+msgid "An imported API key could not be checked. Try again."
+msgstr ""
+
+#: src/lib/agent-import-errors.ts
+msgid "An imported API key could not be used. Untick it and try again."
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "An integration tool"
+msgstr ""
+
+#: src/lib/activity-list-filters.ts
+msgid "Another agent"
+msgstr ""
+
+#: src/pages/shell/agent-import.tsx
+msgid "Another assistant"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Answer"
+msgstr ""
+
+#: src/components/call/IncomingCall.tsx
+msgctxt "incoming call"
+msgid "Answer"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Answered"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Answered: {answer}"
+msgstr ""
+
+#: src/pages/onboarding/use-onboarding-model.ts
+msgid "Anthropic API"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+msgid "Anthropic Messages"
+msgstr ""
+
+#: src/pages/Paywall.tsx
+msgid "Any model, with your own key"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Anyone at @{ownerDomain}"
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+msgid "Anyone with the link"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+#: src/components/SecretAskCard.tsx
+#: src/components/vault/kinds.tsx
+#: src/lib/localized-provider-hint.ts
+#: src/pages/memory-providers/HonchoSettingsForm.tsx
+#: src/pages/model-settings/compatible-key-field.tsx
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "API key"
+msgstr ""
+
+#: src/pages/shell/import-status.ts
+msgid "API key for {provider}"
+msgstr ""
+
+#: src/pages/plugins/source-form.tsx
+msgid "API key header"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "API keys"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "API token"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "API URL"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Appearance"
+msgstr ""
+
+#: src/pages/shell/use-palette-actions.ts
+msgid "Appearance: {label}"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Apply"
+msgstr ""
+
+#: src/components/teach/SkillDraftCard.tsx
+msgid "Approval boundaries"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "Approval model"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Approvals"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+#: src/pages/PluginSubmissionsPanel.tsx
+#: src/pages/shell/message-cards.tsx
+msgid "Approve"
+msgstr ""
+
+#: src/lib/call-session.ts
+msgid "Approve or deny it on screen."
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Approve this server to let your agent use its tools."
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Approved"
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Approving…"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Apps"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "Archive"
+msgstr ""
+
+#: src/pages/shell/message-view.tsx
+msgid "archived"
+msgstr ""
+
+#: src/pages/shell/archived-chats.tsx
+msgid "Archived"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Arguments"
+msgstr ""
+
+#: src/components/SidebarFooter.tsx
+#: src/pages/Artifacts.tsx
+msgid "Artifacts"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Ask"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Asks before sending, spending or changing anything in your apps."
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Asks only before purchases and the first use of your computer. Only Block rules apply."
+msgstr ""
+
+#: src/pages/shell/computer-panel.tsx
+msgid "Asleep"
+msgstr ""
+
+#. placeholder {0}: preset.time
+#: src/lib/cron.ts
+msgid "at {0}"
+msgstr ""
+
+#: src/pages/RoutineSchedule.tsx
+msgid "at {timeSelect}"
+msgstr ""
+
+#: src/pages/shell/composer.tsx
+msgid "Attach file"
+msgstr ""
+
+#: src/pages/shell/chat-context.tsx
+#: src/pages/shell/chat-shared.ts
+msgid "Attachment"
+msgstr ""
+
+#: src/pages/plugins/source-form.tsx
+msgid "Authentication"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Authentication failed."
+msgstr ""
+
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Authorization code"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Authorization parameters (optional)"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Authorization server"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Authorization timed out. Please try again."
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Authorize"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Authorize this server so agents can use its tools. A popup opens."
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Auto"
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Automated senders"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Available after saving"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Available credits"
+msgstr ""
+
+#: src/components/integrations/space-availability.tsx
+msgid "Available in"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Available to shell commands as {commandVariable}"
+msgstr ""
+
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Avatar Studio"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/components/integrations/skills-dialog.tsx
+#: src/components/vault/VaultPageHeader.tsx
+#: src/pages/AdminAccessPage.tsx
+#: src/pages/AdminPluginsPage.tsx
+#: src/pages/Artifacts.tsx
+#: src/pages/Auth.tsx
+#: src/pages/Board.tsx
+#: src/pages/McpServerForm.tsx
+#: src/pages/NavLinkPage.tsx
+#: src/pages/plugins/connector-detail.tsx
+#: src/pages/plugins/parts.tsx
+#: src/pages/RoutineEditor.tsx
+#: src/pages/SettingsOverlay.tsx
+#: src/pages/shell/agent-import.tsx
+msgid "Back"
+msgstr ""
+
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "Back or forward"
+msgstr ""
+
+#: src/components/pages/PageNotice.tsx
+msgid "Back to chat"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Back to sign in"
+msgstr ""
+
+#: src/pages/memory-providers/ConnectionModeFields.tsx
+msgid "Base URL"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Basic auth"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+msgid "Basic auth ({username})"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+#: src/pages/memory-providers/SerenitySettingsForm.tsx
+#: src/pages/plugins/source-form.tsx
+msgid "Bearer token"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "Billing"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Billing address"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Billing period"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Block"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+#: src/lib/ticket-status.ts
+msgid "Blocked"
+msgstr ""
+
+#: src/components/SidebarFooter.tsx
+#: src/pages/Board.tsx
+msgid "Board"
+msgstr ""
+
+#: src/pages/shell/computer-view.tsx
+#: src/pages/shell/use-computer.tsx
+msgid "Booting live desktop…"
+msgstr ""
+
+#: src/pages/shell/message-view.tsx
+msgid "bot"
+msgstr ""
+
+#: src/lib/identity-display.ts
+#: src/pages/IntegrationSetup.tsx
+#: src/pages/MessagingSettingsPanel.tsx
+#: src/pages/Shell.tsx
+#: src/pages/shell/avatar-studio-popover.tsx
+#: src/pages/shell/message-view.tsx
+#: src/pages/SpaceSearch.tsx
+msgid "Bot"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/browser-notifications.ts
+msgid "Bot"
+msgstr "Bot"
+
+#: src/components/vault/BotEmailAddresses.tsx
+msgid "Bot email addresses"
+msgstr ""
+
+#: src/components/teach/TeachRecordingChrome.tsx
+msgid "Bot is watching, not acting"
+msgstr ""
+
+#: src/pages/shell/computer-overlay.tsx
+msgid "Bot screen"
+msgstr ""
+
+#: src/pages/shell/computer-panel.tsx
+msgid "Bot screen preview"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Bot style"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+#: src/pages/shell/use-palette-actions.ts
+msgid "Bot templates"
+msgstr ""
+
+#: src/pages/routine-editor/model-settings.tsx
+msgid "Bot's model"
+msgstr ""
+
+#: src/components/SignupSurvey.tsx
+msgid "Both"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Bots and browser automation"
+msgstr ""
+
+#: src/components/SharedSpaceRules.tsx
+msgid "Bots use the accounts of whoever messages them"
+msgstr ""
+
+#: src/pages/Paywall.tsx
+msgid "Bots with their own computer and browser"
+msgstr ""
+
+#: src/pages/model-settings/space-bots-model.tsx
+msgid "Bots with their own model"
+msgstr ""
+
+#: src/pages/memory-providers/SerenitySettingsForm.tsx
+msgid "Brain label"
+msgstr ""
+
+#: src/components/integrations/skills-dialog.tsx
+msgid "Browse"
+msgstr ""
+
+#: src/pages/plugins/add-menu.tsx
+#: src/pages/PluginsOverlay.tsx
+msgid "Browse MCP servers"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Built-in"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Button “{button}” · read from the page, not checked"
+msgstr ""
+
+#: src/pages/shell/chat-header.tsx
+msgid "Call"
+msgstr ""
+
+#: src/components/call/VoiceChatCard.tsx
+msgid "Call back"
+msgstr ""
+
+#. placeholder {0}: call.botName
+#: src/components/call/CallCard.tsx
+msgid "Call with {0}"
+msgstr ""
+
+#: src/components/call/VoiceChatCard.tsx
+msgid "Calling you…"
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+msgid "Calling…"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Calls"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "Calls, dictation, and replies read aloud."
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+msgid "Can view without signing in"
+msgstr ""
+
+#: src/App.tsx
+msgid "Can't reach the server."
+msgstr ""
+
+#: src/components/TextOnlyMark.tsx
+#: src/pages/shell/chat-model-picker.tsx
+msgid "Can't read images"
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/components/ConfirmDialog.tsx
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/components/markdown-link-prompt.tsx
+#: src/components/ModelCredits.tsx
+#: src/components/PasskeySettings.tsx
+#: src/components/SpendingLimitSettings.tsx
+#: src/components/teach/TeachComputerOverlay.tsx
+#: src/components/vault/VaultItemDetail.tsx
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/KnowledgeSection.tsx
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/PaymentWalletSettingsPanel.tsx
+#: src/pages/PluginSubmissionsPanel.tsx
+#: src/pages/shell/create-bot-dialog.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "Cancel"
+msgstr ""
+
+#: src/pages/shell/agent-import.tsx
+msgid "Cancel new bot"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "Cancel new group"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Cancel open invites"
+msgstr ""
+
+#: src/pages/shell/chat-context.tsx
+msgid "Cancel reply"
+msgstr ""
+
+#: src/pages/BillingSettingsPanel.tsx
+msgid "Canceled"
+msgstr ""
+
+#: src/components/CloudAgentCard.tsx
+msgid "cancelled"
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/pages/ActivityList.tsx
+msgid "Cancelled"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+#: src/pages/shell/composer-error.tsx
+msgid "Cancelled trials have no computer hours."
+msgstr ""
+
+#: src/components/vault/kinds.tsx
+msgid "Card"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Card number"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Card view"
+msgstr ""
+
+#: src/components/vault/kinds.tsx
+msgid "Cards"
+msgstr ""
+
+#: src/pages/ModelRoleSettings.tsx
+msgid "Change {name}"
+msgstr ""
+
+#: src/pages/ModelRoleSettings.tsx
+msgid "Change {title}"
+msgstr ""
+
+#: src/pages/shell/composer-error.tsx
+msgid "Change model"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Change password"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Change server"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Changing…"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Chart failed to render: {error}"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Chat"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+msgid "Chat Completions"
+msgstr ""
+
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "Chat details"
+msgstr ""
+
+#: src/pages/shell/composer-mentions.tsx
+msgid "Chat Settings"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Chat with your bot from Slack."
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "Chat with your bots from other apps."
+msgstr ""
+
+#: src/lib/localized-provider-hint.ts
+msgid "ChatGPT subscription"
+msgstr ""
+
+#: src/lib/identity-display.ts
+msgid "Chats"
+msgstr ""
+
+#: src/components/ComputersUnavailableHint.tsx
+#: src/pages/HostComputerPrompt.tsx
+msgid "Check again"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Check every"
+msgstr ""
+
+#. placeholder {0}: state.detail ?? ""
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Check failed: {0}"
+msgstr ""
+
+#: src/components/DesktopUpdates.tsx
+msgid "Check for updates"
+msgstr ""
+
+#: src/pages/shell/use-routine-editor.ts
+msgid "Check in."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Check the API key or sign-in, then test again."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Check the server URL and network, then test again."
+msgstr ""
+
+#: src/pages/shell/import-setup-card.tsx
+msgid "Check this yourself"
+msgstr ""
+
+#: src/components/pages/PageView.tsx
+#: src/components/pages/PageViewHost.tsx
+msgid "Check your connection and try again."
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Check your email"
+msgstr ""
+
+#: src/components/ComputersUnavailableHint.tsx
+msgid "Checking computer setup…"
+msgstr ""
+
+#: src/components/McpServerHealthLine.tsx
+msgid "Checking connection…"
+msgstr ""
+
+#: src/components/ComputersUnavailableHint.tsx
+#: src/components/DesktopUpdates.tsx
+#: src/pages/HostComputerPrompt.tsx
+msgid "Checking…"
+msgstr ""
+
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Choose a bot shape, color, or upload an image"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/shell/composer-error.tsx
+msgid "Choose a model"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "Choose a model that can see the screen"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Choose a new password"
+msgstr ""
+
+#: src/pages/onboarding/model-step.tsx
+msgid "Choose a provider"
+msgstr ""
+
+#: src/pages/shell/agent-import.tsx
+msgid "Choose backup"
+msgstr ""
+
+#: src/pages/shell/agent-import.tsx
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Choose file"
+msgstr ""
+
+#: src/pages/shell/agent-import.tsx
+msgid "Choose folder"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+#: src/components/SubscriptionGate.tsx
+msgid "Choose how to use Ai7"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "City"
+msgstr ""
+
+#: src/components/BotEmailAddressField.tsx
+msgid "Claim"
+msgstr ""
+
+#: src/lib/localized-provider-hint.ts
+msgid "Claude subscription"
+msgstr ""
+
+#: src/pages/shell/computer-panel.tsx
+msgid "Clean up"
+msgstr ""
+
+#: src/components/SecretAskCard.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "Clear"
+msgstr ""
+
+#. placeholder {0}: bot.name
+#: src/pages/shell/dialogs.tsx
+msgid "Clear {0}’s conversation?"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Clear conversation"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Clear filter {label}"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Clear filters"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Clearing…"
+msgstr ""
+
+#: src/components/ErrorBoundary.tsx
+#: src/pages/KnowledgeSection.tsx
+#: src/pages/MessagingSettingsPanel.tsx
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/PeerMessagesOverlay.tsx
+#: src/pages/RoutineEditor.tsx
+#: src/pages/shell/avatar-studio-popover.tsx
+#: src/pages/shell/chat-find-bar.tsx
+#: src/pages/WindowChrome.tsx
+msgid "Close"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+msgid "Close bot templates"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Close chart"
+msgstr ""
+
+#: src/pages/shell/computer-overlay.tsx
+msgid "Close computer"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Close image preview"
+msgstr ""
+
+#: src/pages/PluginsOverlay.tsx
+msgid "Close integrations"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Close MCP servers"
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+#: src/pages/SettingsOverlay.tsx
+msgid "Close memory settings"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/SettingsOverlay.tsx
+msgid "Close model settings"
+msgstr ""
+
+#: src/pages/shell/shell-sidebar.tsx
+msgid "Close navigation"
+msgstr ""
+
+#: src/components/pages/PageView.tsx
+msgid "Close page"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+#: src/pages/shell/side-panel.tsx
+msgid "Close panel"
+msgstr ""
+
+#: src/components/ArtifactFileCard.tsx
+msgid "Close preview"
+msgstr ""
+
+#: src/components/integrations/skills-dialog.tsx
+msgid "Close skills"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Close table"
+msgstr ""
+
+#: src/pages/SettingsOverlay.tsx
+msgid "Close user settings"
+msgstr ""
+
+#: src/pages/SettingsOverlay.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Close voice settings"
+msgstr ""
+
+#: src/pages/memory-providers/ConnectionModeFields.tsx
+msgid "Cloud"
+msgstr ""
+
+#: src/components/ConfirmIdentityDialog.tsx
+#: src/components/SecretAskCard.tsx
+msgid "Code"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgctxt "email sign-in"
+msgid "Code"
+msgstr ""
+
+#. placeholder {0}: headerName(group)
+#: src/pages/shell/sidebar-roster.tsx
+msgid "Collapse {0}"
+msgstr ""
+
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Color"
+msgstr ""
+
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Color {color}"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "column {index}"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Comfortable"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Command"
+msgstr ""
+
+#: src/pages/shell/command-palette.tsx
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "Command menu"
+msgstr ""
+
+#: src/components/SecretAskCard.tsx
+msgid "Command variable"
+msgstr ""
+
+#: src/pages/Board.tsx
+msgid "Comment"
+msgstr ""
+
+#: src/pages/plugins/use-catalog-browse.ts
+msgid "Communication"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Compact"
+msgstr ""
+
+#: src/pages/ScratchpadSection.tsx
+msgid "Complete"
+msgstr ""
+
+#: src/components/SubagentCard.tsx
+msgid "Completed"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+#: src/pages/shell/bot-panel.tsx
+#: src/pages/shell/bot-settings-sections.tsx
+#: src/pages/shell/message-view.tsx
+msgid "Computer"
+msgstr ""
+
+#: src/pages/shell/computer-view.tsx
+#: src/pages/shell/use-computer.tsx
+msgid "Computer failed to boot"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Computer hours left"
+msgstr ""
+
+#: src/pages/shell/computer-panel.tsx
+msgid "Computer is {percent}% full"
+msgstr ""
+
+#: src/pages/shell/computer-overlay.tsx
+msgid "Computer is asleep"
+msgstr ""
+
+#: src/pages/shell/computer-view.tsx
+msgid "Computer is asleep. Open it to wake."
+msgstr ""
+
+#: src/pages/shell/computer-overlay.tsx
+#: src/pages/shell/computer-view.tsx
+msgid "Computer is stopped"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "Computer-use model"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "Computer-use model…"
+msgstr ""
+
+#: src/components/ComputerDeviceSettings.tsx
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Computers"
+msgstr ""
+
+#: src/components/ComputersUnavailableHint.tsx
+msgid "Computers are available. Reload or open a bot to continue."
+msgstr ""
+
+#: src/components/ComputersUnavailableHint.tsx
+msgid "Computers are off on this server."
+msgstr ""
+
+#: src/pages/plugins/plugin-browse.tsx
+msgid "Configure a plugin catalog on the server to connect apps."
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+msgid "Confirm delete"
+msgstr ""
+
+#: src/components/ConfirmIdentityDialog.tsx
+msgid "Confirm it's you"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/Auth.tsx
+msgid "Confirm password"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Confirm removal"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Confirm the URL is reachable from this browser session, then test again."
+msgstr ""
+
+#: src/components/integrations/IntegrationSetup.tsx
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/pages/memory-providers/HonchoSettingsForm.tsx
+#: src/pages/memory-providers/SerenitySettingsForm.tsx
+#: src/pages/memory-providers/SupermemorySettingsForm.tsx
+#: src/pages/MessagingSettingsPanel.tsx
+#: src/pages/model-settings/role-model-picker.tsx
+#: src/pages/PaymentWalletSettingsPanel.tsx
+#: src/pages/shell/message-cards.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Connect"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "Connect {selectedProviderName}"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Connect a chat app"
+msgstr ""
+
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/shell/composer-error.tsx
+msgid "Connect a model"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "Connect a model in Settings before running bots."
+msgstr "Connect a model in Settings before running bots."
+
+#: src/pages/model-settings/connection-controls.tsx
+msgid "Connect API key"
+msgstr ""
+
+#: src/components/SidebarFooter.tsx
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+#: src/pages/shell/use-palette-actions.ts
+msgid "Connect apps"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Connect MCP server “{name}”"
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+msgid "Connect memory provider"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Connect my own"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Connect OAuth"
+msgstr ""
+
+#: src/lib/agent-import-errors.ts
+msgid "Connect this model's provider first."
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "Connect your own API key in Models or choose Ai7 credits in Billing."
+msgstr "Connect your own API key in Models or choose Ai7 credits in Billing."
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+#: src/components/ComputerDeviceSettings.tsx
+#: src/components/integrations/IntegrationSetup.tsx
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/pages/McpOAuthCallback.tsx
+#: src/pages/MemorySettingsOverlay.tsx
+#: src/pages/plugins/parts.tsx
+#: src/pages/shell/message-cards.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Connected"
+msgstr ""
+
+#. placeholder {0}: selected.name
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Connected {0}."
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/pages/McpServersOverlay.tsx
+#: src/pages/memory-providers/HonchoSettingsForm.tsx
+#: src/pages/memory-providers/SerenitySettingsForm.tsx
+#: src/pages/memory-providers/SupermemorySettingsForm.tsx
+#: src/pages/shell/message-cards.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Connecting…"
+msgstr ""
+
+#: src/pages/memory-providers/ConnectionModeFields.tsx
+msgid "Connection"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Connection test failed."
+msgstr ""
+
+#. placeholder {0}: item.name
+#: src/pages/plugins/use-plugin-connections.ts
+msgid "Connection to {0} is still pending. You can close this and check again."
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Connector"
+msgstr ""
+
+#: src/components/vault/kinds.tsx
+msgid "Contact"
+msgstr ""
+
+#: src/components/vault/kinds.tsx
+msgid "Contacts"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+#: src/pages/shell/import-status.ts
+msgid "Contains code to run"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Context limit"
+msgstr ""
+
+#: src/components/ConfirmIdentityDialog.tsx
+#: src/components/integrations/IntegrationSetup.tsx
+#: src/components/SecretAskCard.tsx
+#: src/components/SignupSurvey.tsx
+#: src/components/vault/VaultItemEditor.tsx
+#: src/pages/Auth.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/shell/agent-import.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "Continue"
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Continue in Background"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Continue to checkout"
+msgstr ""
+
+#. placeholder {0}: reset.sso.name
+#: src/pages/Auth.tsx
+msgid "Continue with {0}"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Conversations"
+msgstr ""
+
+#: src/components/BotEmailAddressField.tsx
+#: src/components/InviteDialog.tsx
+#: src/components/markdown-copy.tsx
+#: src/components/pages/PublicPageShell.tsx
+#: src/components/pages/SharePopover.tsx
+#: src/components/vault/BotEmailAddresses.tsx
+#: src/components/vault/VaultItemDetail.tsx
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/routine-editor/trigger-cards.tsx
+#: src/pages/shell/agent-import.tsx
+#: src/pages/shell/message-hover-actions.tsx
+msgid "Copied"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/shell/message-hover-actions.tsx
+msgid "Copy"
+msgstr ""
+
+#: src/components/BotEmailAddressField.tsx
+#: src/components/vault/BotEmailAddresses.tsx
+msgid "Copy {address}"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Copy {label}"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Copy code"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Copy diagram source"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Copy invite link"
+msgstr ""
+
+#: src/components/InviteDialog.tsx
+#: src/components/pages/PublicPageShell.tsx
+#: src/components/pages/SharePopover.tsx
+msgid "Copy link"
+msgstr ""
+
+#: src/pages/shell/agent-import.tsx
+msgid "Copy prompt"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Copy rows"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Cost"
+msgstr ""
+
+#: src/pages/ScratchpadSection.tsx
+msgid "Could not add"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Could not add MCP server"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Could not add skills"
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Could not approve plugin"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Could not approve this server"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Could not authorize this app"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Could not cancel invites"
+msgstr ""
+
+#: src/components/ComputerDeviceSettings.tsx
+msgid "Could not change"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Could not change password"
+msgstr ""
+
+#: src/components/integrations/space-availability.tsx
+msgid "Could not change where this is available"
+msgstr ""
+
+#: src/components/pages/PageViewHost.tsx
+msgid "Could not change who can view this page. Try again."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Could not check stored credentials."
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+msgid "Could not check teaching status. Refresh the view to continue."
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Could not clear conversation"
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Could not complete action"
+msgstr ""
+
+#: src/pages/McpOAuthCallback.tsx
+msgid "Could not complete OAuth"
+msgstr ""
+
+#: src/components/DesktopUpdates.tsx
+msgid "Could not complete the update. Try again."
+msgstr ""
+
+#: src/components/integrations/IntegrationSetup.tsx
+#: src/pages/plugins/use-plugin-connections.ts
+#: src/pages/SlackInstallCallback.tsx
+msgid "Could not connect"
+msgstr ""
+
+#. placeholder {0}: registration.name
+#: src/pages/MemorySettingsOverlay.tsx
+msgid "Could not connect {0}"
+msgstr ""
+
+#: src/pages/model-settings/use-model-settings.ts
+msgid "Could not connect this provider"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Could not connect this voice provider"
+msgstr ""
+
+#: src/pages/shell/use-computer.tsx
+msgid "Could not connect to the computer screen"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+#: src/components/AccountDataSettings.tsx
+#: src/components/ConfirmIdentityDialog.tsx
+#: src/components/PasskeyOffer.tsx
+#: src/components/PasskeySettings.tsx
+#: src/components/TrustedLinkSitesSettings.tsx
+#: src/lib/account-security.ts
+#: src/lib/sso-flow.ts
+#: src/lib/user-error.ts
+#: src/pages/Auth.tsx
+#: src/pages/shell/use-computer.tsx
+msgid "Could not continue"
+msgstr ""
+
+#: src/pages/shell/agent-import.tsx
+#: src/pages/shell/create-bot-dialog.tsx
+msgid "Could not create bot"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "Could not create group"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Could not create invite link"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Could not create section"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Could not create space"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+msgid "Could not create the bot"
+msgstr ""
+
+#: src/pages/shell/use-routine-editor.ts
+msgid "Could not create the webhook key"
+msgstr ""
+
+#: src/pages/Onboarding.tsx
+msgid "Could not create your bot"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Could not delete bot"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Could not delete group"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Could not delete MCP server"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Could not delete page"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Could not delete routine"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Could not delete section"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+msgid "Could not delete skill"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Could not delete space"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Could not delete this artifact."
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+msgid "Could not disconnect memory provider"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Could not disconnect OAuth"
+msgstr ""
+
+#: src/pages/model-settings/use-model-settings.ts
+msgid "Could not disconnect this provider"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Could not disconnect this voice provider"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Could not dismiss"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Could not dismiss this server"
+msgstr ""
+
+#. placeholder {0}: props.name
+#: src/components/ArtifactFileCard.tsx
+msgid "Could not download {0}. Try again."
+msgstr ""
+
+#: src/components/ArtifactFileCard.tsx
+msgid "Could not download {name}. Try again."
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Could not enable tools"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+msgid "Could not grant access"
+msgstr ""
+
+#: src/pages/PluginsOverlay.tsx
+msgid "Could not install connector"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Could not install plugin"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Could not leave space"
+msgstr ""
+
+#: src/components/ErrorBoundary.tsx
+#: src/components/PasskeySettings.tsx
+#: src/lib/user-devices.ts
+#: src/pages/KnowledgeSection.tsx
+msgid "Could not load"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Could not load activity"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Could not load approval rules"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Could not load artifacts."
+msgstr ""
+
+#: src/pages/BillingSettingsPanel.tsx
+msgid "Could not load billing"
+msgstr ""
+
+#: src/pages/IntegrationSetup.tsx
+msgid "Could not load bots. Reload to try again."
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Could not load computer settings"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+msgid "Could not load credentials."
+msgstr ""
+
+#: src/pages/plugins/use-plugin-connections.ts
+#: src/pages/PluginsOverlay.tsx
+msgid "Could not load integrations"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+#: src/pages/plugins/use-plugin-connections.ts
+msgid "Could not load MCP servers"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Could not load members"
+msgstr ""
+
+#: src/pages/model-settings/use-model-settings.ts
+msgid "Could not load model settings"
+msgstr ""
+
+#: src/pages/RoutineRunHistory.tsx
+msgid "Could not load run history"
+msgstr ""
+
+#: src/lib/account-security.ts
+#: src/pages/Auth.tsx
+msgid "Could not load sign-in options"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/pages/KnowledgeSection.tsx
+msgid "Could not load skill"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+msgid "Could not load templates"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Could not load this artifact."
+msgstr ""
+
+#: src/pages/PeerMessagesOverlay.tsx
+msgid "Could not load this chat."
+msgstr ""
+
+#: src/components/ArtifactFileCard.tsx
+msgid "Could not load this file."
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Could not load voice settings"
+msgstr ""
+
+#: src/lib/sign-out.ts
+msgid "Could not log out. Try again."
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+#: src/pages/BillingSettingsPanel.tsx
+#: src/pages/onboarding/use-onboarding-model.ts
+#: src/pages/Paywall.tsx
+msgid "Could not open billing"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+msgid "Could not open the bot"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+msgid "Could not pin this page. Try again."
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Could not play a test clip"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Could not preview plugin"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Could not reach the model server."
+msgstr ""
+
+#: src/components/AccountDataSettings.tsx
+#: src/components/PasskeyOffer.tsx
+#: src/components/PasskeySettings.tsx
+#: src/lib/computer-sandbox.ts
+#: src/lib/user-error.ts
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/Auth.tsx
+msgid "Could not reach the server"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+#: src/pages/shell/use-agent-import-source.ts
+msgid "Could not read these files"
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Could not reject plugin"
+msgstr ""
+
+#: src/components/ComputerDeviceSettings.tsx
+#: src/lib/user-devices.ts
+#: src/pages/KnowledgeSection.tsx
+#: src/pages/ScratchpadSection.tsx
+msgid "Could not remove"
+msgstr ""
+
+#: src/pages/PluginsOverlay.tsx
+msgid "Could not remove connector"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Could not remove member"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Could not remove plugin"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Could not remove rule"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Could not remove skills"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+msgid "Could not remove the credential"
+msgstr ""
+
+#: src/pages/model-settings/providers-section.tsx
+#: src/pages/plugins/use-plugin-connections.ts
+msgid "Could not rename connection"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Could not rename section"
+msgstr ""
+
+#: src/pages/SpaceSettingsPanel.tsx
+msgid "Could not rename space"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+#: src/components/pages/PageViewHost.tsx
+msgid "Could not rename this page. Try again."
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Could not render chart"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Could not reset password"
+msgstr ""
+
+#: src/pages/plugins/use-plugin-connections.ts
+msgid "Could not revoke connection"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+msgid "Could not revoke grant"
+msgstr ""
+
+#: src/pages/shell/use-routine-editor.ts
+msgid "Could not run routine"
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+#: src/pages/KnowledgeSection.tsx
+#: src/pages/McpServersOverlay.tsx
+#: src/pages/shell/bot-panel.tsx
+#: src/pages/shell/dialogs.tsx
+#: src/pages/shell/use-chat-snooze.ts
+#: src/pages/shell/use-space-roster.ts
+msgid "Could not save"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Could not save Auto Review"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Could not save computer settings"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "Could not save group"
+msgstr ""
+
+#: src/pages/onboarding/use-onboarding-model.ts
+msgid "Could not save model"
+msgstr ""
+
+#: src/pages/shell/use-routine-editor.ts
+msgid "Could not save routine"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Could not save rule"
+msgstr ""
+
+#: src/components/teach/SkillDraftCard.tsx
+#: src/pages/KnowledgeSection.tsx
+msgid "Could not save skill"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "Could not save spending limit"
+msgstr ""
+
+#: src/pages/HostComputerPrompt.tsx
+msgid "Could not save that choice"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Could not save that speech model"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Could not save that voice"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+msgid "Could not save the credential"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Could not save this choice"
+msgstr ""
+
+#: src/pages/plugins/domain-search.tsx
+msgid "Could not search catalog"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Could not send reset email"
+msgstr ""
+
+#: src/components/call/IncomingCall.tsx
+#: src/lib/call-session.ts
+msgid "Could not send that"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+msgid "Could not show the credential"
+msgstr ""
+
+#: src/pages/shell/use-routine-editor.ts
+msgid "Could not show the webhook key"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Could not sign in"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Could not start OAuth"
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+msgid "Could not start teaching"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Could not stop computer"
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/components/SecretAskCard.tsx
+msgid "Could not submit this answer"
+msgstr ""
+
+#: src/pages/model-settings/space-bots-model.tsx
+msgid "Could not switch {failedNames}. Try again."
+msgstr ""
+
+#: src/pages/shell/use-computer.tsx
+msgid "Could not take control"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Could not test MCP server"
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "Could not transcribe that recording."
+msgstr ""
+
+#: src/pages/ScratchpadSection.tsx
+msgid "Could not update"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Could not update billing"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Could not update bot access"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Could not update computer"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Could not update name"
+msgstr ""
+
+#: src/pages/shell/use-composer-actions.ts
+msgid "Could not update reaction"
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+msgid "Could not update the default memory scope"
+msgstr ""
+
+#: src/components/ComputersUnavailableHint.tsx
+msgid "Could not verify computer setup ({failureMessage}). Fix the connection, then check again."
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+msgid "Couldn't copy. Select the link and copy it."
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+msgid "Couldn't load grants"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Couldn't load messaging settings"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+msgid "Couldn't load pages."
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Couldn't load submissions"
+msgstr ""
+
+#: src/pages/SharedPage.tsx
+msgid "Couldn't load this page. Try again."
+msgstr ""
+
+#: src/pages/PaymentWalletSettingsPanel.tsx
+msgid "Couldn't load your wallet"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Couldn't update bot style"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Couldn't update messaging settings"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Couldn't update your timezone"
+msgstr ""
+
+#: src/pages/PaymentWalletSettingsPanel.tsx
+msgid "Couldn't update your wallet"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Country"
+msgstr ""
+
+#: src/components/CreateOrganizationDialog.tsx
+#: src/pages/Board.tsx
+#: src/pages/shell/agent-import-plan.tsx
+#: src/pages/shell/create-bot-dialog.tsx
+#: src/pages/shell/dialogs.tsx
+#: src/pages/shell/sidebar-header.tsx
+msgid "Create"
+msgstr ""
+
+#. placeholder {0}: bot.name
+#: src/pages/shell/dialogs.tsx
+msgid "Create a section and move {0} into it."
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Create account"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+msgid "Create bot"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "Create group"
+msgstr ""
+
+#: src/components/CreateOrganizationDialog.tsx
+#: src/pages/OrganizationSettingsPanel.tsx
+msgid "Create organization"
+msgstr ""
+
+#: src/pages/RoutineList.tsx
+msgid "Create routine"
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "Create space"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Create your Ai7"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Created"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+#: src/pages/GroupPanel.tsx
+#: src/pages/shell/agent-import-plan.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "Creating…"
+msgstr ""
+
+#: src/pages/plugins/source-form.tsx
+msgid "Credential"
+msgstr ""
+
+#: src/pages/plugins/source-form.tsx
+msgid "Credentials are encrypted and never sent to the model."
+msgstr ""
+
+#: src/pages/shell/import-status.ts
+msgid "Credentials: {names}"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Credit amount"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Credits"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+msgid "Credits ($)"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Cron"
+msgstr ""
+
+#: src/pages/RoutineSchedule.tsx
+msgid "Cron expression"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "Currency"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Current password"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Custom header"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Customer support"
+msgstr ""
+
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Customize"
+msgstr ""
+
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Customize {label}"
+msgstr ""
+
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Customize bot avatar"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "Daily"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Daily check-ins on unfinished work"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/shell/use-palette-actions.ts
+msgid "Dark"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/plugins/use-catalog-browse.ts
+msgid "Data"
+msgstr ""
+
+#: src/lib/billing.ts
+#: src/lib/cron.ts
+msgid "day"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Day-to-day work"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "days"
+msgstr ""
+
+#: src/components/call/IncomingCall.tsx
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Decline"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/model-settings/role-model-picker.tsx
+#: src/pages/ModelRoleSettings.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Default"
+msgstr ""
+
+#. placeholder {0}: thinkingLevelLabel(defaultThinkingLevel)
+#: src/pages/routine-editor/model-settings.tsx
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Default ({0})"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Default from Hermes"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Default from OpenClaw"
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+msgid "Default scope"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+#: src/components/pages/PagesList.tsx
+#: src/components/PasskeySettings.tsx
+#: src/pages/Artifacts.tsx
+#: src/pages/BotContextMenu.tsx
+#: src/pages/KnowledgeSection.tsx
+#: src/pages/McpServersOverlay.tsx
+#: src/pages/OrganizationSettingsPanel.tsx
+#: src/pages/RoutineEditor.tsx
+#: src/pages/shell/archived-chats.tsx
+#: src/pages/shell/dialogs.tsx
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Delete"
+msgstr ""
+
+#. placeholder {0}: passkeyLabel(deleting, t`Passkey`)
+#. placeholder {0}: pendingDelete.name
+#: src/components/PasskeySettings.tsx
+#: src/pages/Artifacts.tsx
+msgid "Delete \"{0}\"?"
+msgstr ""
+
+#. placeholder {0}: artifact.name
+#: src/pages/Artifacts.tsx
+msgid "Delete {0}"
+msgstr ""
+
+#. placeholder {0}: bot.name
+#. placeholder {0}: deleting.name
+#. placeholder {0}: item.name
+#: src/pages/McpServersOverlay.tsx
+#: src/pages/OrganizationSettingsPanel.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "Delete {0}?"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+#: src/components/AccountMenu.tsx
+msgid "Delete account"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "Delete group"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Delete memories too"
+msgstr ""
+
+#: src/pages/OrganizationSettingsPanel.tsx
+msgid "Delete organization"
+msgstr ""
+
+#: src/pages/shell/sidebar-roster.tsx
+msgid "Delete section"
+msgstr ""
+
+#: src/pages/shell/shell-dialogs.tsx
+#: src/pages/SpaceSettingsPanel.tsx
+msgid "Delete space"
+msgstr ""
+
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Delete this Space's credentials?"
+msgstr ""
+
+#: src/pages/shell/message-view.tsx
+msgid "deleted"
+msgstr ""
+
+#: src/components/PasskeySettings.tsx
+#: src/pages/Artifacts.tsx
+#: src/pages/OrganizationSettingsPanel.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "Deleting…"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+msgid "Deletion code"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Denied"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Deny"
+msgstr ""
+
+#: src/pages/Board.tsx
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Description"
+msgstr ""
+
+#: src/pages/plugins/use-catalog-browse.ts
+msgid "Design"
+msgstr ""
+
+#: src/components/DesktopUpdates.tsx
+msgid "Desktop app"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Desktop ID"
+msgstr ""
+
+#: src/components/DesktopUpdates.tsx
+msgid "Desktop update"
+msgstr ""
+
+#: src/pages/RoutineRunHistory.tsx
+#: src/pages/shell/composer-error.tsx
+msgid "Details"
+msgstr ""
+
+#: src/pages/plugins/use-catalog-browse.ts
+msgid "Developer"
+msgstr ""
+
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "Dictate"
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "Dictation ended unexpectedly."
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "Dictation failed: {code}"
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "Dictation failed."
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Did you mean <0>{emailSuggestion}</0>?"
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "Didn't catch that."
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Disable a tool"
+msgstr ""
+
+#: src/pages/plugins/parts.tsx
+msgid "Disabled"
+msgstr ""
+
+#: src/components/composer/HoldToTalk.tsx
+msgid "Discard recording"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+#: src/pages/MemorySettingsOverlay.tsx
+#: src/pages/MessagingSettingsPanel.tsx
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/PaymentWalletSettingsPanel.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Disconnect"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "Disconnect {disconnectName}?"
+msgstr ""
+
+#: src/pages/PaymentWalletSettingsPanel.tsx
+msgid "Disconnect {name}?"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Disconnect Self-hosted"
+msgstr ""
+
+#: src/pages/model-settings/use-model-settings.ts
+msgid "Disconnected {disconnectName}."
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Disconnecting…"
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/components/ComputerUpdateProgress.tsx
+#: src/components/PasskeyOffer.tsx
+#: src/components/SecretAskCard.tsx
+#: src/components/teach/TeachComputerOverlay.tsx
+#: src/components/vault/VaultItemEditor.tsx
+#: src/pages/shell/computer-panel.tsx
+#: src/pages/shell/message-cards.tsx
+msgid "Dismiss"
+msgstr ""
+
+#: src/pages/shell/composer-error.tsx
+msgid "Dismiss error"
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/components/SecretAskCard.tsx
+msgid "Dismissed"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Dismissed. Reconnect anytime from MCP settings."
+msgstr ""
+
+#: src/pages/HostComputerPrompt.tsx
+msgid "Docker"
+msgstr ""
+
+#: src/pages/HostComputerPrompt.tsx
+msgid "Docker limits access to your computer for added security. Using {hostLabel} lets bots work with your local files and tools."
+msgstr ""
+
+#: src/components/SidebarFooter.tsx
+msgid "Docs"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+msgid "Document changed. Reopen to edit the latest version."
+msgstr ""
+
+#: src/components/AccountDataSettings.tsx
+#: src/components/ToolActivityDisclosure.tsx
+#: src/lib/ticket-status.ts
+#: src/pages/ActivityList.tsx
+#: src/pages/shell/avatar-studio-popover.tsx
+#: src/pages/shell/import-setup-card.tsx
+#: src/pages/shell/message-view.tsx
+msgid "Done"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Downgrade at renewal"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+#: src/pages/KnowledgeSection.tsx
+msgid "Download"
+msgstr ""
+
+#. placeholder {0}: props.name
+#: src/components/ArtifactFileCard.tsx
+msgid "Download {0}"
+msgstr ""
+
+#: src/components/ArtifactFileCard.tsx
+msgid "Download {name}"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Download CSV"
+msgstr ""
+
+#: src/components/pages/DownloadPdfButton.tsx
+msgid "Download PDF"
+msgstr ""
+
+#: src/components/DesktopUpdates.tsx
+msgid "Downloading…"
+msgstr ""
+
+#: src/components/teach/SkillDraftCard.tsx
+msgid "Draft skill"
+msgstr ""
+
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Drag, drop, or paste an image"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "Duplicate"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Each name can be used once."
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/components/SpendingLimitSettings.tsx
+#: src/components/vault/VaultItemDetail.tsx
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/McpServersOverlay.tsx
+msgid "Edit"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Edit first"
+msgstr ""
+
+#: src/pages/shell/bot-panel.tsx
+msgid "Edit name"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "Edit Profile"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+#: src/pages/AdminAccessPage.tsx
+#: src/pages/Auth.tsx
+msgid "Email"
+msgstr ""
+
+#: src/pages/routine-editor/add-trigger-menu.tsx
+#: src/pages/RoutineList.tsx
+msgctxt "routine trigger"
+msgid "Email"
+msgstr ""
+
+#: src/components/BotEmailAddressField.tsx
+msgid "Email address"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Email is not allowed to register"
+msgstr ""
+
+#: src/components/ConfirmIdentityDialog.tsx
+msgid "Email me a code"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Email verification required"
+msgstr ""
+
+#. placeholder {0}: humanizeTool(toolName)
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Enable {0}"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "End user ID"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "Ends {day}"
+msgstr ""
+
+#: src/components/GitHubStarPrompt.tsx
+msgid "Enjoying Ai7?"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Enter a password"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Enter a valid email"
+msgstr ""
+
+#: src/pages/model-settings/use-model-settings.ts
+#: src/pages/onboarding/use-onboarding-model.ts
+msgid "Enter a whole number from 1 to {MAX_MODEL_CONTEXT_WINDOW} for the context limit."
+msgstr ""
+
+#: src/pages/model-settings/use-model-settings.ts
+#: src/pages/onboarding/use-onboarding-model.ts
+msgid "Enter a whole number from 1 to {MAX_MODEL_MAX_TOKENS} for maximum output tokens."
+msgstr ""
+
+#: src/pages/model-settings/use-model-settings.ts
+#: src/pages/onboarding/use-onboarding-model.ts
+msgid "Enter a whole number from 1 to 1000 for the image limit."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Enter an API key before testing."
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Environment ID"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Environment variables"
+msgstr ""
+
+#: src/pages/shell/import-status.ts
+msgid "Environment variables: {names}"
+msgstr ""
+
+#: src/lib/roster-status.ts
+#: src/pages/shell/sidebar-roster.tsx
+msgid "Error"
+msgstr ""
+
+#: src/lib/cron.ts
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Every"
+msgstr ""
+
+#. placeholder {0}: names[0] ?? ""
+#: src/lib/cron.ts
+msgid "Every {0}"
+msgstr ""
+
+#. placeholder {0}: names.slice(0, -1).join(", ")
+#. placeholder {1}: names.at(-1) ?? ""
+#: src/lib/cron.ts
+msgid "Every {0} and {1}"
+msgstr ""
+
+#: src/pages/RoutineSchedule.tsx
+msgid "every {intervalAmountSelect} {intervalUnitSelect}"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Every {n} hours at :{minute}"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+msgid "Every bot in this space reads these notes and keeps them up to date."
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Every day"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Every hour"
+msgstr ""
+
+#. placeholder {0}: String(minute).padStart(2, "0")
+#: src/lib/cron.ts
+msgid "Every hour at :{0}"
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Every message"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Every Monday"
+msgstr ""
+
+#: src/components/SharedSpaceRules.tsx
+msgid "Everyone here sees its chats, bots and memory"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Everyone in this bot's space can read the chats it gets from {linkApp}."
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Expand"
+msgstr ""
+
+#. placeholder {0}: headerName(group)
+#: src/pages/shell/sidebar-roster.tsx
+msgid "Expand {0}"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Expand table"
+msgstr ""
+
+#: src/components/CloudAgentCard.tsx
+msgid "expired"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+msgid "Expires"
+msgstr ""
+
+#: src/components/vault/kinds.tsx
+msgid "Expires {expiry}"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Expiry"
+msgstr ""
+
+#: src/components/AccountDataSettings.tsx
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Export"
+msgstr ""
+
+#: src/components/AccountDataSettings.tsx
+msgid "Export data"
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+msgid "Export this week's list from the CRM and drop it in the shared folder"
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "External conversation"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Extra high"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/model-catalog.ts
+msgid "Extra high"
+msgstr "Extra high"
+
+#: src/components/CloudAgentCard.tsx
+msgid "failed"
+msgstr ""
+
+#: src/components/SubagentCard.tsx
+#: src/pages/ActivityList.tsx
+msgid "Failed"
+msgstr ""
+
+#: src/pages/shell/use-composer-actions.ts
+msgid "Failed to send message"
+msgstr ""
+
+#: src/pages/shell/use-composer-actions.ts
+msgid "Failed to stop"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/browser-notifications.ts
+msgid "Failed."
+msgstr "Failed."
+
+#: src/components/teach/SkillDraftCard.tsx
+msgid "Failure handling"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Fields that mark a change"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Fields to compare, e.g. id, modifiedTime (optional)"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+#: src/pages/SpaceSearch.tsx
+msgid "File"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Files or folders on the computer"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Files or folders, one per line"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Files your bots create, like reports, docs and images, collect here."
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "Filter bots"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Filter by bot"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Filter by date"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Filter by who made it"
+msgstr ""
+
+#: src/pages/shell/shell-sidebar.tsx
+msgid "Filters"
+msgstr ""
+
+#: src/pages/plugins/use-catalog-browse.ts
+msgid "Finance"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+msgid "Find a page"
+msgstr ""
+
+#: src/pages/shell/chat-find-bar.tsx
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "Find in chat"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Find models"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Finding…"
+msgstr ""
+
+#: src/pages/shell/import-setup-card.tsx
+msgid "Finish setting up"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Finish subscription sign-in, then test again."
+msgstr ""
+
+#: src/components/CloudAgentCard.tsx
+msgid "finished"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/browser-notifications.ts
+msgid "Finished."
+msgstr "Finished."
+
+#: src/pages/McpOAuthCallback.tsx
+msgid "Finishing MCP connection…"
+msgstr ""
+
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "Focus message"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Forgot password?"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Free"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+msgid "Free access"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+msgid "Free months"
+msgstr ""
+
+#: src/pages/shell/shell-sidebar.tsx
+msgid "Free plan ends {day}"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Friday"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "From"
+msgstr ""
+
+#. placeholder {0}: filters.dateRange.from
+#: src/pages/ActivityList.tsx
+msgid "From {0}"
+msgstr ""
+
+#: src/components/integrations/skills-dialog.tsx
+#: src/pages/plugins/add-menu.tsx
+#: src/pages/plugins/github-import.tsx
+msgid "From GitHub"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Full name"
+msgstr ""
+
+#: src/pages/WindowChrome.tsx
+msgid "Fullscreen"
+msgstr ""
+
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Gateway ID"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Gateway token"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Gateway URL"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+#: src/pages/SettingsOverlay.tsx
+msgid "General"
+msgstr ""
+
+#: src/pages/shell/bot-panel.tsx
+msgid "Get an email address"
+msgstr ""
+
+#: src/components/SidebarFooter.tsx
+msgid "Get the mobile app"
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Getting ready"
+msgstr ""
+
+#: src/pages/routine-editor/add-trigger-menu.tsx
+#: src/pages/routine-editor/trigger-cards.tsx
+#: src/pages/RoutineList.tsx
+msgid "Git event"
+msgstr ""
+
+#: src/components/InviteDialog.tsx
+msgid "Give a friend {weeks} weeks free"
+msgstr ""
+
+#: src/pages/NotFound.tsx
+msgid "Go home"
+msgstr ""
+
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "Go to bot"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+msgid "Grant"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+msgid "Granting…"
+msgstr ""
+
+#: src/lib/identity-display.ts
+#: src/pages/MessagingSettingsPanel.tsx
+#: src/pages/shell/chat-header.tsx
+#: src/pages/shell/side-panel.tsx
+#: src/pages/SpaceSearch.tsx
+msgid "Group"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "Group settings"
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Group updates"
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+msgid "Hang up"
+msgstr ""
+
+#: src/lib/call-session.ts
+msgid "Hang up first, then enter the code on screen."
+msgstr ""
+
+#: src/lib/call-session.ts
+msgid "Hang up, then enter the code on screen."
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Header"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+msgid "Header \"{header}\""
+msgstr ""
+
+#: src/components/ModelHeadersEditor.tsx
+#: src/components/vault/VaultItemEditor.tsx
+#: src/pages/McpServerForm.tsx
+#: src/pages/plugins/source-form.tsx
+msgid "Header name"
+msgstr ""
+
+#: src/components/ModelHeadersEditor.tsx
+#: src/pages/McpServerForm.tsx
+msgid "Header value"
+msgstr ""
+
+#: src/components/ModelHeadersEditor.tsx
+msgid "Headers"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Hear a sample"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Hi, this is how I'll sound when I read replies out loud."
+msgstr ""
+
+#: src/components/vault/LoginFieldsInput.tsx
+msgid "Hidden"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+msgid "Hide"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Hide key"
+msgstr ""
+
+#: src/components/I18nBootstrap.tsx
+msgid "Hide password"
+msgstr ""
+
+#: src/components/call/VoiceChatCard.tsx
+msgid "Hide transcript"
+msgstr ""
+
+#: src/lib/ticket-priority.ts
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "High"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/model-catalog.ts
+msgid "High"
+msgstr "High"
+
+#: src/components/composer/HoldToTalk.tsx
+msgid "Hold to talk"
+msgstr ""
+
+#: src/components/composer/HoldToTalk.tsx
+msgid "Hold to talk, release to send"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Home"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "hour"
+msgstr ""
+
+#: src/lib/cron.ts
+#: src/pages/ExternalConversationSettings.tsx
+msgid "hours"
+msgstr ""
+
+#: src/components/SignupSurvey.tsx
+msgid "How big is your team?"
+msgstr ""
+
+#: src/components/SignupSurvey.tsx
+msgid "How did you hear about us?"
+msgstr ""
+
+#: src/pages/RoutineSchedule.tsx
+msgid "How often"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "How other bots see it"
+msgstr ""
+
+#: src/components/teach/SkillDraftCard.tsx
+msgid "How to check"
+msgstr ""
+
+#: src/components/SignupSurvey.tsx
+msgid "How will you use Ai7?"
+msgstr ""
+
+#: src/pages/shell/computer-release-actions.tsx
+msgid "I’m done"
+msgstr ""
+
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Icon set"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "If you heard that, voice is ready."
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Ignore"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "Image input is not configured for this model."
+msgstr "Image input is not configured for this model."
+
+#: src/lib/user-error.ts
+msgid "Image input is not configured for this model."
+msgstr ""
+
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Image upload area"
+msgstr ""
+
+#: src/components/AccountDataSettings.tsx
+msgid "Import"
+msgstr ""
+
+#: src/components/AccountDataSettings.tsx
+#: src/pages/shell/agent-import.tsx
+msgid "Import an agent"
+msgstr ""
+
+#: src/components/AccountDataSettings.tsx
+msgid "Import data"
+msgstr ""
+
+#: src/lib/ticket-status.ts
+msgid "In progress"
+msgstr ""
+
+#: src/lib/ticket-status.ts
+msgid "In review"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "In this bot"
+msgstr ""
+
+#: src/pages/BillingSettingsPanel.tsx
+msgid "Inactive"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Inbox & email"
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "Inbox triage"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Include API keys"
+msgstr ""
+
+#: src/components/call/VoiceChatCard.tsx
+msgid "Incoming call"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Inherit default"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Input"
+msgstr ""
+
+#: src/components/teach/SkillDraftCard.tsx
+msgid "Inputs"
+msgstr ""
+
+#: src/components/SidebarFooter.tsx
+msgid "Install update"
+msgstr ""
+
+#: src/components/McpServerHealthLine.tsx
+msgid "Installing…"
+msgstr ""
+
+#: src/pages/memory-providers/SupermemorySettingsForm.tsx
+msgid "Instance API key"
+msgstr ""
+
+#: src/pages/RoutineEditor.tsx
+msgid "Instruction"
+msgstr ""
+
+#: src/components/InstructionSettings.tsx
+msgid "Instruction history"
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/components/bot-templates/bot-templates-dialog.tsx
+#: src/components/InstructionSettings.tsx
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Instructions"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Instructions {position}"
+msgstr ""
+
+#: src/lib/agent-import-errors.ts
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Instructions are too long. Untick some files."
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Instructions for this room"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Instructions updated"
+msgstr ""
+
+#: src/pages/plugins/domain-search.tsx
+msgid "Integration domain"
+msgstr ""
+
+#: src/pages/PluginsOverlay.tsx
+msgid "Integrations"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Interval"
+msgstr ""
+
+#: src/pages/RoutineSchedule.tsx
+msgid "Interval amount"
+msgstr ""
+
+#: src/pages/RoutineSchedule.tsx
+msgid "Interval unit"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Invalid code"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Invite"
+msgstr ""
+
+#: src/pages/shell/chat-header.tsx
+msgid "Invite a friend"
+msgstr ""
+
+#: src/components/SidebarFooter.tsx
+msgid "Invite friends"
+msgstr ""
+
+#: src/components/InviteDialog.tsx
+#: src/components/SpaceMembersSettings.tsx
+msgid "Invite link"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Invite link copied"
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Isolated"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Isolated preview — no access to your account"
+msgstr ""
+
+#: src/components/pages/PageViewHost.tsx
+msgid "It may have been deleted, or it belongs to someone else."
+msgstr ""
+
+#: src/pages/shell/shell-dialogs.tsx
+msgid "Its bots and groups are kept and leave the section."
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Its conversation, files, and routines will be permanently deleted. Bots it created stay in your list."
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+msgid "Its shared link stops working and its cards in chat show it as deleted. This can't be undone."
+msgstr ""
+
+#: src/pages/Invite.tsx
+msgid "Join"
+msgstr ""
+
+#: src/pages/Invite.tsx
+msgid "Join {spaceName}"
+msgstr ""
+
+#: src/pages/shell/transcript.tsx
+msgid "Jump to latest"
+msgstr ""
+
+#: src/pages/shell/chat-context.tsx
+msgid "Jump to replied message: {excerpt}"
+msgstr ""
+
+#: src/lib/relative-time.ts
+msgid "just now"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Keep memories"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Keep tool results whole"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Key options"
+msgstr ""
+
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+#: src/pages/shell/use-palette-actions.ts
+msgid "Keyboard shortcuts"
+msgstr ""
+
+#: src/components/vault/kinds.tsx
+msgid "Keys"
+msgstr ""
+
+#: src/components/vault/LoginFieldsInput.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Label"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Language"
+msgstr ""
+
+#. placeholder {0}: new Date(state.checkedAt).toLocaleString()
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Last check {0}: changed"
+msgstr ""
+
+#. placeholder {0}: new Date(state.checkedAt).toLocaleString()
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Last check {0}: no changes"
+msgstr ""
+
+#: src/components/DesktopUpdates.tsx
+msgid "Later"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Leave"
+msgstr ""
+
+#. placeholder {0}: space.name
+#: src/components/SpaceMembersSettings.tsx
+msgid "Leave {0}?"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Leave space"
+msgstr ""
+
+#: src/components/ComputerDeviceSettings.tsx
+msgid "Let bots use this computer"
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+msgid "Lets bots save and recall facts by meaning, alongside MEMORY.md."
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/shell/use-palette-actions.ts
+msgid "Light"
+msgstr ""
+
+#: src/pages/SpaceSearch.tsx
+msgid "Link"
+msgstr ""
+
+#: src/components/pages/PublicPageShell.tsx
+#: src/components/pages/SharePopover.tsx
+msgid "Link copied"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Link DMs"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+msgid "Link SSO"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "List view"
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+msgid "Listening"
+msgstr ""
+
+#: src/components/composer/HoldToTalk.tsx
+msgid "Listening…"
+msgstr ""
+
+#: src/pages/shell/transcript.tsx
+msgid "Load earlier messages"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Load more"
+msgstr ""
+
+#: src/pages/RoutineRunHistory.tsx
+msgid "Load older runs"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Load web images automatically"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Loading activity…"
+msgstr ""
+
+#: src/pages/PluginsOverlay.tsx
+msgid "Loading integrations…"
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+msgid "Loading memory settings…"
+msgstr ""
+
+#: src/pages/ModelRoleSettings.tsx
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "Loading model catalog…"
+msgstr ""
+
+#: src/pages/plugins/plugin-browse.tsx
+msgid "Loading plugins…"
+msgstr ""
+
+#: src/components/ArtifactFileCard.tsx
+msgid "Loading preview…"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Loading voice providers…"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/components/integrations/skills-dialog.tsx
+#: src/components/PageLoading.tsx
+#: src/components/SpaceMembersSettings.tsx
+#: src/pages/AdminAccessPage.tsx
+#: src/pages/Artifacts.tsx
+#: src/pages/IntegrationSetup.tsx
+#: src/pages/Invite.tsx
+#: src/pages/PeerMessagesOverlay.tsx
+#: src/pages/PluginSubmissionsPanel.tsx
+#: src/pages/RoutineRunHistory.tsx
+#: src/pages/shell/transcript.tsx
+msgid "Loading…"
+msgstr ""
+
+#: src/pages/HostComputerPrompt.tsx
+msgid "Local access lets bots run commands without asking. Avoid it on shared or public servers."
+msgstr ""
+
+#: src/pages/HostComputerPrompt.tsx
+msgid "Local computer access requires the latest desktop app."
+msgstr ""
+
+#: src/components/AccountMenu.tsx
+#: src/components/SidebarFooter.tsx
+msgid "Log out"
+msgstr ""
+
+#: src/components/vault/kinds.tsx
+msgid "Login"
+msgstr ""
+
+#: src/components/vault/kinds.tsx
+msgid "Logins"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "Logins and keys your bots can use."
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Looks like it contains a key"
+msgstr ""
+
+#: src/lib/ticket-priority.ts
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Low"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/model-catalog.ts
+msgid "Low"
+msgstr "Low"
+
+#: src/pages/Artifacts.tsx
+msgid "Made by bots"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "Main model"
+msgstr ""
+
+#: src/pages/BillingSettingsPanel.tsx
+#: src/pages/SettingsOverlay.tsx
+msgid "Manage"
+msgstr ""
+
+#. placeholder {0}: option.name
+#. placeholder {0}: providerName(choice)
+#: src/pages/ModelRoleSettings.tsx
+#: src/pages/SettingsOverlay.tsx
+msgid "Manage {0}"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+#: src/pages/Paywall.tsx
+msgid "Manage billing"
+msgstr ""
+
+#: src/pages/plugins/add-menu.tsx
+#: src/pages/plugins/manage-view.tsx
+msgid "Manage MCP servers"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Manage other bots"
+msgstr ""
+
+#: src/pages/plugins/domain-search.tsx
+msgid "Manual"
+msgstr ""
+
+#: src/pages/plugins/domain-search.tsx
+msgid "Manual setup required"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "Mark as Read"
+msgstr ""
+
+#: src/pages/shell/message-hover-actions.tsx
+msgid "Mark as unread"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "Mark as Unread"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Markdown table"
+msgstr ""
+
+#: src/pages/plugins/use-catalog-browse.ts
+msgid "Marketing"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Max"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/model-catalog.ts
+msgid "Max"
+msgstr "Max"
+
+#: src/pages/Artifacts.tsx
+msgid "Maximize"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Maximum images per request"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Maximum output tokens"
+msgstr ""
+
+#: src/pages/memory-providers/SerenitySettingsForm.tsx
+msgid "MCP endpoint"
+msgstr ""
+
+#: src/pages/plugins/add-menu.tsx
+#: src/pages/plugins/source-form.tsx
+msgid "MCP server"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+#: src/pages/shell/agent-import-plan.tsx
+msgid "MCP servers"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Medium"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/model-catalog.ts
+msgid "Medium"
+msgstr "Medium"
+
+#: src/lib/identity-display.ts
+msgid "Member"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Members"
+msgstr ""
+
+#. placeholder {0}: selected.length
+#: src/pages/GroupPanel.tsx
+msgid "Members ({0})"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+#: src/pages/MemorySettingsOverlay.tsx
+#: src/pages/settings-nav.ts
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Memory"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Memory {position}"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Memory for {title}"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Memory scope"
+msgstr ""
+
+#: src/pages/shell/composer-parts.tsx
+msgid "Mentions"
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Mentions only"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Mentions OpenClaw features"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Mentions: {mentions}"
+msgstr ""
+
+#: src/pages/shell/chat-shared.ts
+#: src/pages/shell/composer.tsx
+#: src/pages/SpaceSearch.tsx
+msgid "Message"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/browser-notifications.ts
+msgid "Message"
+msgstr "Message"
+
+#: src/pages/shell/composer.tsx
+msgid "Message {activeName}"
+msgstr ""
+
+#: src/pages/shell/composer.tsx
+msgid "Message composer"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+#: src/pages/RoutineList.tsx
+msgid "Message event"
+msgstr ""
+
+#: src/pages/shell/message-view.tsx
+msgid "Message from {peer}"
+msgstr ""
+
+#: src/lib/activity-list-filters.ts
+msgid "Message from another agent"
+msgstr ""
+
+#: src/pages/shell/composer.tsx
+msgid "Message…"
+msgstr ""
+
+#: src/pages/shell/message-view.tsx
+msgid "Messaged {peer}"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Messages"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "Messaging"
+msgstr ""
+
+#: src/lib/call-session.ts
+#: src/lib/dictation.ts
+msgid "Microphone failed"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Minimal"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/model-catalog.ts
+msgid "Minimal"
+msgstr "Minimal"
+
+#: src/pages/WindowChrome.tsx
+msgid "Minimize"
+msgstr ""
+
+#: src/pages/shell/sidebar-header.tsx
+msgid "Minimize bots"
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+msgid "Minimize call"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "minute"
+msgstr ""
+
+#: src/lib/cron.ts
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "minutes"
+msgstr ""
+
+#: src/components/call/VoiceChatCard.tsx
+msgid "Missed call"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Mode"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/routine-editor/model-settings.tsx
+#: src/pages/shell/agent-import-plan.tsx
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Model"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Model \"{modelId}\" was not listed."
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Model connections"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Model id"
+msgstr ""
+
+#: src/components/FoundModelPicker.tsx
+#: src/pages/model-settings/role-model-picker.tsx
+msgid "Model options"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/settings-nav.ts
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Models"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Models at provider cost"
+msgstr ""
+
+#: src/components/FoundModelPicker.tsx
+#: src/pages/model-settings/compatible-model-fields.tsx
+msgid "Models from server"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Models list OK. {modelCount, plural, one {# model} other {# models}} available. Chat was not tested."
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Monday"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "month"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+#: src/components/SpendingLimitSettings.tsx
+#: src/lib/cron.ts
+msgid "Monthly"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Monthly credits"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Monthly credits expire at renewal. Top-ups do not expire."
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Monthly on the 1st"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+#: src/pages/plugins/plugin-browse.tsx
+#: src/pages/PluginsOverlay.tsx
+#: src/pages/shell/message-hover-actions.tsx
+msgid "More"
+msgstr ""
+
+#: src/pages/plugins/plugin-browse.tsx
+msgid "More apps"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "More computer actions"
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "Morning briefing"
+msgstr ""
+
+#: src/pages/ModelRoleSettings.tsx
+msgid "Move down"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "Move them to your shared memory."
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "Move to"
+msgstr ""
+
+#: src/pages/ModelRoleSettings.tsx
+msgid "Move up"
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+msgid "Mute"
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+msgid "Muted"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "My computers"
+msgstr ""
+
+#: src/components/CreateOrganizationDialog.tsx
+#: src/components/teach/SkillDraftCard.tsx
+#: src/components/vault/VaultItemEditor.tsx
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/Auth.tsx
+#: src/pages/GroupPanel.tsx
+#: src/pages/McpServerForm.tsx
+#: src/pages/model-settings/providers-section.tsx
+#: src/pages/OrganizationSettingsPanel.tsx
+#: src/pages/plugins/source-form.tsx
+#: src/pages/RoutineEditor.tsx
+#: src/pages/shell/agent-import-plan.tsx
+#: src/pages/shell/bot-panel.tsx
+#: src/pages/shell/create-bot-dialog.tsx
+#: src/pages/shell/dialogs.tsx
+#: src/pages/SpaceSettingsPanel.tsx
+msgid "Name"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Name on card"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Name this bot"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "Name this group"
+msgstr ""
+
+#: src/pages/RoutineEditor.tsx
+msgid "Name this routine"
+msgstr ""
+
+#: src/pages/shell/create-bot-dialog.tsx
+msgid "Name your Bot"
+msgstr ""
+
+#: src/lib/roster-status.ts
+msgid "Needs an answer"
+msgstr ""
+
+#: src/components/McpServerHealthLine.tsx
+#: src/lib/user-error.ts
+#: src/pages/plugins/parts.tsx
+msgid "Needs an OAuth client ID"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Needs attention"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Needs input"
+msgstr ""
+
+#: src/pages/plugins/parts.tsx
+msgid "Needs sign-in"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Needs takeover"
+msgstr ""
+
+#: src/lib/roster-status.ts
+#: src/pages/shell/computer-overlay.tsx
+#: src/pages/shell/message-view.tsx
+msgid "Needs you"
+msgstr ""
+
+#: src/pages/shell/import-status.ts
+msgid "Needs: {names}"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Never ask"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+#: src/pages/shell/chat-context.tsx
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "New"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+msgid "New API key"
+msgstr ""
+
+#: src/pages/Shell.tsx
+#: src/pages/shell/bot-picker.tsx
+#: src/pages/shell/create-bot-dialog.tsx
+#: src/pages/shell/use-palette-actions.ts
+msgid "New bot"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+msgid "New card"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "New computers run on"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+msgid "New contact"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "New group"
+msgstr ""
+
+#: src/pages/shell/bot-picker.tsx
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+#: src/pages/shell/use-palette-actions.ts
+msgid "New group chat"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+msgid "New login"
+msgstr ""
+
+#: src/pages/shell/chat-context.tsx
+msgid "New messages"
+msgstr ""
+
+#: src/pages/ScratchpadSection.tsx
+msgid "New open-work item"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/Auth.tsx
+msgid "New password"
+msgstr ""
+
+#: src/pages/shell/bot-picker.tsx
+#: src/pages/shell/use-palette-actions.ts
+msgid "New private space"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "New section"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+msgid "New skill"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "New space"
+msgstr ""
+
+#: src/pages/Board.tsx
+msgid "New ticket"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+msgid "New variable"
+msgstr ""
+
+#: src/pages/shell/chat-find-bar.tsx
+msgid "Next match"
+msgstr ""
+
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "Next or previous bot"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Next page"
+msgstr ""
+
+#: src/pages/SettingsOverlay.tsx
+msgid "Next settings sections"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "Next week"
+msgstr ""
+
+#: src/pages/plugins/plugin-browse.tsx
+msgid "No apps match your search."
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "No artifacts yet"
+msgstr ""
+
+#: src/pages/plugins/source-form.tsx
+msgid "No authentication"
+msgstr ""
+
+#: src/components/integrations/agent-access.tsx
+msgid "No bots"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+#: src/pages/shell/bot-picker.tsx
+msgid "No bots match"
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/components/SecretAskCard.tsx
+msgid "No longer active"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+#: src/components/VaultSettings.tsx
+msgid "No matches"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "No matching artifacts"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "No matching artifacts on this page."
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/model-settings/role-model-picker.tsx
+#: src/pages/shell/chat-model-picker.tsx
+msgid "No matching models"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "No members yet"
+msgstr ""
+
+#: src/pages/PeerMessagesOverlay.tsx
+msgid "No messages with {peerBotName} yet."
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "No model catalog is available."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "No models listed."
+msgstr ""
+
+#: src/pages/shell/use-agent-import-source.ts
+msgid "No OpenClaw, Hermes or agent document found."
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+msgid "No pages match “{query}”."
+msgstr ""
+
+#: src/components/integrations/IntegrationSetup.tsx
+msgid "No remote MCP servers found"
+msgstr ""
+
+#: src/pages/RoutineRunHistory.tsx
+msgid "No reply"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "No reset"
+msgstr ""
+
+#: src/pages/model-settings/providers-section.tsx
+#: src/pages/plugins/domain-search.tsx
+#: src/pages/shell/command-palette.tsx
+#: src/pages/SpaceSearch.tsx
+msgid "No results"
+msgstr ""
+
+#: src/pages/RoutineList.tsx
+msgid "No routines yet"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "No rows"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "No runs match these filters."
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "No runs yet"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+msgid "No skills yet"
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "No submissions"
+msgstr ""
+
+#: src/pages/Board.tsx
+msgid "No tickets yet"
+msgstr ""
+
+#: src/pages/RoutineList.tsx
+msgid "No trigger"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "None"
+msgstr ""
+
+#: src/lib/ticket-priority.ts
+msgid "Normal"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Not a valid skill"
+msgstr ""
+
+#. placeholder {0}: notAdded.join(", ")
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Not added: {0}"
+msgstr ""
+
+#: src/components/McpServerHealthLine.tsx
+msgid "Not checked yet"
+msgstr ""
+
+#: src/pages/plugins/parts.tsx
+msgid "Not connected"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Not imported"
+msgstr ""
+
+#: src/pages/shell/import-status.ts
+msgid "Not in Ai7's catalog"
+msgstr ""
+
+#: src/pages/plugins/plugin-browse.tsx
+msgid "Not in the plugin catalog"
+msgstr ""
+
+#: src/components/GitHubStarPrompt.tsx
+#: src/pages/shell/message-cards.tsx
+msgid "Not now"
+msgstr ""
+
+#: src/pages/shell/import-status.ts
+msgid "Not supported in Ai7"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Not supported in Rakazo"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Not used by Rakazo"
+msgstr ""
+
+#: src/components/McpServerHealthLine.tsx
+#: src/pages/plugins/parts.tsx
+msgid "Not working"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+msgid "Nothing remembered yet"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Notifications"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+msgid "Number"
+msgstr ""
+
+#: src/pages/McpOAuthCallback.tsx
+msgid "OAuth authorization was cancelled."
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "OAuth client ID (optional)"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "OAuth client secret (optional)"
+msgstr ""
+
+#: src/pages/McpOAuthCallback.tsx
+msgid "OAuth connection failed"
+msgstr ""
+
+#: src/components/ComputerDeviceSettings.tsx
+msgid "Offline"
+msgstr ""
+
+#: src/pages/routine-editor/add-trigger-menu.tsx
+#: src/pages/RoutineSchedule.tsx
+msgid "On a schedule"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "on day {day} at {time}"
+msgstr ""
+
+#. placeholder {0}: preset.time
+#: src/lib/cron.ts
+msgid "on the 1st at {0}"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "On the button"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "One-time"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "One-time purchase. Credits do not expire."
+msgstr ""
+
+#: src/components/SecretAskCard.tsx
+msgid "Only enter a code {codeHost} sent you."
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Only me"
+msgstr ""
+
+#: src/pages/shell/use-routine-editor.ts
+msgid "Only the bot's creator can see its webhook key."
+msgstr ""
+
+#: src/pages/shell/use-routine-editor.ts
+msgid "Only the bot's creator can set its webhook key."
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+msgid "Only you"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+#: src/components/markdown-link-prompt.tsx
+#: src/components/pages/PagesList.tsx
+#: src/pages/PaymentWalletSettingsPanel.tsx
+#: src/pages/shell/computer-panel.tsx
+#: src/pages/shell/import-setup-card.tsx
+#: src/pages/shell/message-view.tsx
+msgid "Open"
+msgstr ""
+
+#. placeholder {0}: headerName(group)
+#: src/pages/shell/sidebar-roster.tsx
+msgid "Open {0}"
+msgstr ""
+
+#: src/pages/shell/import-setup-card.tsx
+msgid "Open {name}"
+msgstr ""
+
+#: src/components/pages/PageCard.tsx
+msgid "Open {title}"
+msgstr ""
+
+#. placeholder {0}: oauth.verificationUri.replace(/^https:\/\//, "")
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Open <0>{0}</0> and enter this code:"
+msgstr ""
+
+#: src/components/pages/PublicPageShell.tsx
+#: src/pages/SharedPage.tsx
+msgid "Open Ai7"
+msgstr ""
+
+#: src/pages/shell/chat-header.tsx
+msgid "Open call"
+msgstr ""
+
+#. placeholder {0}: call.botName
+#: src/components/call/CallCard.tsx
+msgid "Open chat with {0}"
+msgstr ""
+
+#: src/components/ComputersUnavailableHint.tsx
+msgid "Open computer settings"
+msgstr ""
+
+#: src/components/markdown-link-prompt.tsx
+msgid "Open external link?"
+msgstr ""
+
+#: src/pages/shell/computer-panel.tsx
+msgid "Open in full window"
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+msgid "Open link"
+msgstr ""
+
+#: src/pages/shell/chat-header.tsx
+msgid "Open navigation"
+msgstr ""
+
+#: src/pages/Invite.tsx
+msgid "Open Rakazo"
+msgstr ""
+
+#: src/pages/ScratchpadSection.tsx
+msgid "Open work"
+msgstr ""
+
+#: src/pages/onboarding/use-onboarding-model.ts
+msgid "OpenAI API"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "OpenAI-compatible server URL"
+msgstr ""
+
+#: src/pages/shell/agent-import.tsx
+msgid "OpenClaw or Hermes"
+msgstr ""
+
+#: src/components/pages/DownloadPdfButton.tsx
+msgid "Opens your browser's print dialog. Choose Save as PDF as the destination."
+msgstr ""
+
+#: src/components/SignupSurvey.tsx
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Optional"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Optional header value"
+msgstr ""
+
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Or paste an API key"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+#: src/pages/settings-nav.ts
+msgid "Organization"
+msgstr ""
+
+#: src/pages/memory-providers/SupermemorySettingsForm.tsx
+msgid "Organization API key"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Original"
+msgstr ""
+
+#: src/pages/shell/chat-context.tsx
+msgid "Original message unavailable"
+msgstr ""
+
+#: src/components/FoundModelPicker.tsx
+#: src/pages/model-settings/compatible-model-fields.tsx
+msgid "Other model…"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Output"
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+#: src/components/SpaceMembersSettings.tsx
+#: src/lib/identity-display.ts
+#: src/pages/Board.tsx
+msgid "Owner"
+msgstr ""
+
+#: src/components/pages/PageCard.tsx
+#: src/components/pages/PageView.tsx
+msgid "Page"
+msgstr ""
+
+#: src/components/pages/PageCard.tsx
+msgid "Page · {when}"
+msgstr ""
+
+#: src/components/pages/PageCard.tsx
+msgid "Page · Deleted"
+msgstr ""
+
+#: src/components/pages/PageCard.tsx
+msgid "Page · Shared · {when}"
+msgstr ""
+
+#: src/components/pages/PageCard.tsx
+msgid "Page · Updated below"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Page {page} of {count}"
+msgstr ""
+
+#: src/components/pages/PublicPageShell.tsx
+msgid "Page actions"
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+msgid "Page link"
+msgstr ""
+
+#: src/pages/NotFound.tsx
+msgid "Page not found"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+#: src/components/pages/PageView.tsx
+msgid "Page title"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+#: src/pages/shell/bot-panel.tsx
+#: src/pages/shell/command-palette.tsx
+msgid "Pages"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+msgid "Pages this bot builds for you appear here. Ask for a dashboard, tracker or plan to make one."
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+msgid "Pages this group builds for you appear here. Ask for a dashboard, tracker or plan to make one."
+msgstr ""
+
+#: src/components/PasskeySettings.tsx
+msgid "Passkey"
+msgstr ""
+
+#: src/components/PasskeySettings.tsx
+msgid "Passkeys"
+msgstr ""
+
+#: src/components/ConfirmIdentityDialog.tsx
+#: src/components/SecretAskCard.tsx
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/Auth.tsx
+msgid "Password"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Password must be {MAX_PASSWORD_LENGTH} characters or fewer"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Password recovery is not configured for this server"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Password sign-in is turned off on this server"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/Auth.tsx
+msgid "Password updated"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/Auth.tsx
+msgid "Passwords do not match"
+msgstr ""
+
+#: src/pages/BillingSettingsPanel.tsx
+msgid "Past due"
+msgstr ""
+
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Paste a replacement key"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+msgid "Paste the OpenAI-compatible address from your server. Ai7 adds /v1 if needed."
+msgstr ""
+
+#: src/pages/shell/agent-import.tsx
+msgid "Paste the reply"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Paste your API key"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Paste your API key, then test again."
+msgstr ""
+
+#: src/pages/RoutineList.tsx
+#: src/pages/shell/import-status.ts
+msgid "Paused"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+#: src/pages/MessagingSettingsPanel.tsx
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Pending"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Permissions"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Persona"
+msgstr ""
+
+#: src/components/SignupSurvey.tsx
+msgid "Personal"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Phone"
+msgstr ""
+
+#: src/components/call/VoiceChatCard.tsx
+msgid "Phone call"
+msgstr ""
+
+#: src/pages/shell/chat-context.tsx
+#: src/pages/shell/chat-shared.ts
+msgid "Photo"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "Pick {GROUP_MEMBER_MIN}–{GROUP_MEMBER_MAX}"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Pick a model from the catalog."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Pick a model from the list or enter a model id served by this endpoint."
+msgstr ""
+
+#: src/lib/routine-draft.ts
+msgid "Pick a tool to check"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+#: src/pages/BotContextMenu.tsx
+msgid "Pin"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+#: src/pages/Shell.tsx
+msgid "Pinned"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Plan"
+msgstr ""
+
+#: src/components/ArtifactFileCard.tsx
+msgid "Play {name}"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Playing…"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+msgid "Plugin"
+msgstr ""
+
+#: src/components/integrations/skills-dialog.tsx
+#: src/pages/plugins/github-import.tsx
+msgid "Plugin GitHub URL"
+msgstr ""
+
+#: src/pages/AdminPluginsPage.tsx
+msgid "Plugin submissions"
+msgstr ""
+
+#: src/components/integrations/skills-dialog.tsx
+msgid "Plugins"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Post \"No changes\" in chat"
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "PR reviewer"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Preferences"
+msgstr ""
+
+#: src/components/integrations/skills-dialog.tsx
+#: src/pages/plugins/github-import.tsx
+msgid "Preview"
+msgstr ""
+
+#. placeholder {0}: props.name
+#: src/components/ArtifactFileCard.tsx
+msgid "Preview {0}"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Preview isn't available for this file type — download it to view it."
+msgstr ""
+
+#: src/pages/shell/chat-find-bar.tsx
+msgid "Previous match"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Previous page"
+msgstr ""
+
+#: src/pages/SettingsOverlay.tsx
+msgid "Previous settings sections"
+msgstr ""
+
+#: src/pages/Board.tsx
+msgid "Priority"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Private"
+msgstr ""
+
+#: src/pages/shell/bot-picker.tsx
+msgid "Private workspace with its own bots and groups."
+msgstr ""
+
+#: src/pages/plugins/use-catalog-browse.ts
+msgid "Productivity"
+msgstr ""
+
+#: src/pages/shell/import-status.ts
+msgid "Program: {name}"
+msgstr ""
+
+#: src/components/teach/TeachRecordingChrome.tsx
+msgid "Protected input"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+msgid "Protocol"
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Provider"
+msgstr ""
+
+#: src/pages/model-settings/providers-section.tsx
+msgid "Providers"
+msgstr ""
+
+#: src/components/CloudAgentCard.tsx
+msgid "Pull request"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Queued"
+msgstr ""
+
+#: src/pages/onboarding/use-onboarding-model.ts
+msgid "Rakazo credits"
+msgstr ""
+
+#: src/pages/memory-providers/HonchoSettingsForm.tsx
+msgid "rakazo-shared and IDs starting with bot- are reserved for Ai7."
+msgstr ""
+
+#: src/pages/shell/message-hover-actions.tsx
+msgid "React"
+msgstr ""
+
+#: src/pages/shell/message-hover-actions.tsx
+msgid "Reactions"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Read from the page, not checked"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Read replies aloud"
+msgstr ""
+
+#: src/pages/shell/import-status.ts
+msgid "Ready"
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Reason"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Reasoning effort"
+msgstr ""
+
+#: src/pages/memory-providers/SerenitySettingsForm.tsx
+msgid "Recall and write"
+msgstr ""
+
+#: src/pages/memory-providers/SerenitySettingsForm.tsx
+msgid "Recall only"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+msgid "Received"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Recent"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "Recent payments"
+msgstr ""
+
+#: src/pages/plugins/plugin-browse.tsx
+msgid "Recommended"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Reconnect"
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "Reconnect OAuth"
+msgstr ""
+
+#: src/App.tsx
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Reconnecting"
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+msgid "Recording may have started, but the view could not refresh"
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+msgid "Recording started. Refresh the view to continue."
+msgstr ""
+
+#. placeholder {0}: recording.goal
+#: src/components/teach/TeachRecordingChrome.tsx
+msgid "Recording: {0}"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Recover computer"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Recover computer?"
+msgstr ""
+
+#. placeholder {0}: update.name
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Recovering {0}’s Computer"
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Recovering Team Computer"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Recovering…"
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Recovery failed"
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Recovery is unavailable until the previous operation has stopped."
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Recovery restores the last saved workspace. Unsaved work may be lost."
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Recreate a computer that is not working."
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Recreating the computer"
+msgstr ""
+
+#: src/pages/plugins/use-catalog-browse.ts
+msgid "Recruiting & HR"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Redirect URI"
+msgstr ""
+
+#: src/App.tsx
+#: src/components/ErrorBoundary.tsx
+#: src/components/ModelCredits.tsx
+msgid "Refresh"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Refresh credits"
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+msgid "Refresh view"
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+msgid "Refreshing…"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Region"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Registration is closed"
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Reject"
+msgstr ""
+
+#. placeholder {0}: rejecting?.name
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Reject {0}"
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Rejected"
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Rejecting…"
+msgstr ""
+
+#: src/pages/shell/computer-release-actions.tsx
+msgid "Release control"
+msgstr ""
+
+#: src/components/InstructionSettings.tsx
+#: src/lib/client-update.ts
+msgid "Reload"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/components/SpaceMembersSettings.tsx
+#: src/components/SpendingLimitSettings.tsx
+#: src/components/TrustedLinkSitesSettings.tsx
+#: src/components/vault/LoginFieldsInput.tsx
+#: src/components/vault/VaultItemDetail.tsx
+#: src/pages/McpServerForm.tsx
+#: src/pages/ModelRoleSettings.tsx
+#: src/pages/plugins/connector-detail.tsx
+#: src/pages/plugins/manage-view.tsx
+#: src/pages/ScratchpadSection.tsx
+msgid "Remove"
+msgstr ""
+
+#. placeholder {0}: attachment.file.name
+#. placeholder {0}: device.name
+#: src/components/ComputerDeviceSettings.tsx
+#: src/pages/shell/composer-parts.tsx
+msgid "Remove {0}"
+msgstr ""
+
+#. placeholder {0}: bot.name
+#: src/pages/GroupPanel.tsx
+msgid "Remove {0} from the group"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Remove {label}"
+msgstr ""
+
+#: src/components/SpaceMembersSettings.tsx
+msgid "Remove {memberName}?"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+msgid "Remove {secretName}? Bots will no longer be able to use it."
+msgstr ""
+
+#: src/components/TrustedLinkSitesSettings.tsx
+msgid "Remove {site}"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Remove change trigger"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Remove email trigger"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/pages/KnowledgeSection.tsx
+#: src/pages/McpServersOverlay.tsx
+#: src/pages/plugins/manage-view.tsx
+msgid "Remove from every space?"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Remove Git event"
+msgstr ""
+
+#: src/components/ModelHeadersEditor.tsx
+msgid "Remove header"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Remove message trigger"
+msgstr ""
+
+#: src/pages/RoutineSchedule.tsx
+msgid "Remove schedule"
+msgstr ""
+
+#. placeholder {0}: selectedSkill.name
+#: src/pages/shell/composer.tsx
+msgid "Remove skill {0}"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Remove skills"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Remove webhook"
+msgstr ""
+
+#: src/pages/ScratchpadSection.tsx
+msgid "Removed, but list refresh failed"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/pages/plugins/connector-detail.tsx
+#: src/pages/plugins/manage-view.tsx
+msgid "Removing…"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+#: src/components/pages/PageView.tsx
+#: src/components/PasskeySettings.tsx
+msgid "Rename"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+#: src/pages/shell/dialogs.tsx
+#: src/pages/shell/sidebar-roster.tsx
+msgid "Rename section"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+#: src/pages/shell/composer-error.tsx
+msgid "Renew plan"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "Renews {day}"
+msgstr ""
+
+#: src/pages/ScratchpadSection.tsx
+msgid "Reopen"
+msgstr ""
+
+#: src/pages/model-settings/connection-controls.tsx
+msgid "Replace API key"
+msgstr ""
+
+#: src/pages/shell/composer-error.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Replace key"
+msgstr ""
+
+#. placeholder {0}: block.replaces.origin
+#. placeholder {0}: initial.replacedSite
+#: src/components/SecretAskCard.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Replaces the login saved for {0}"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Replies"
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Replies to"
+msgstr ""
+
+#: src/pages/shell/message-hover-actions.tsx
+#: src/pages/shell/quote-selection-button.tsx
+msgid "Reply"
+msgstr ""
+
+#: src/pages/shell/composer.tsx
+msgid "Reply cancelled"
+msgstr ""
+
+#. placeholder {0}: replyNameRef.current
+#: src/pages/shell/composer.tsx
+msgid "Replying to {0}"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Request a new code"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Requests"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Research & writing"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+#: src/pages/ExternalConversationSettings.tsx
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Reset"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Reset all"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Reset computer"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Reset computer?"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Reset password"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Reset your password"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "Resets"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Resetting…"
+msgstr ""
+
+#: src/pages/shell/sidebar-layout.tsx
+msgid "Resize bots sidebar"
+msgstr ""
+
+#: src/pages/ResizableSidePanel.tsx
+msgid "Resize panel"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+msgid "Responses"
+msgstr ""
+
+#: src/components/DesktopUpdates.tsx
+msgid "Restart to update"
+msgstr ""
+
+#: src/components/InstructionSettings.tsx
+#: src/pages/shell/archived-chats.tsx
+msgid "Restore"
+msgstr ""
+
+#: src/pages/shell/archived-chats.tsx
+msgid "Restore {name}"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Restore the last saved workspace."
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Restore the last saved workspace. Unsaved work on the computer is lost."
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Restored"
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Restoring your workspace"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+#: src/components/bot-templates/bot-templates-dialog.tsx
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/components/integrations/skills-dialog.tsx
+#: src/components/PasskeySettings.tsx
+#: src/pages/AdminAccessPage.tsx
+#: src/pages/Auth.tsx
+#: src/pages/Invite.tsx
+#: src/pages/ModelRoleSettings.tsx
+#: src/pages/plugins/manage-view.tsx
+#: src/pages/plugins/plugin-browse.tsx
+#: src/pages/PluginsOverlay.tsx
+#: src/pages/PluginSubmissionsPanel.tsx
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Retry"
+msgstr ""
+
+#: src/App.tsx
+#: src/pages/PeerMessagesOverlay.tsx
+msgid "Retry now"
+msgstr ""
+
+#: src/pages/shell/use-computer.tsx
+msgid "Retry screen"
+msgstr ""
+
+#: src/pages/McpOAuthCallback.tsx
+#: src/pages/SlackInstallCallback.tsx
+msgid "Return to Ai7"
+msgstr ""
+
+#. placeholder {0}: call.botName
+#: src/components/call/CallCard.tsx
+msgid "Return to call with {0}"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Review provider settings and test again."
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "Reviews pull requests waiting on you"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Revoke"
+msgstr ""
+
+#: src/pages/AdminAccessPage.tsx
+msgid "Revoked"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Root filesystem"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Rotate key"
+msgstr ""
+
+#: src/lib/identity-display.ts
+#: src/pages/RoutineEditor.tsx
+#: src/pages/shell/use-routine-editor.ts
+#: src/pages/SpaceSearch.tsx
+msgid "Routine"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+#: src/pages/shell/bot-panel.tsx
+msgid "Routines"
+msgstr ""
+
+#: src/pages/Paywall.tsx
+msgid "Routines that run while you're away"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Row"
+msgstr ""
+
+#: src/pages/RoutineEditor.tsx
+msgid "Run at"
+msgstr ""
+
+#: src/pages/RoutineRunHistory.tsx
+msgid "Run history"
+msgstr ""
+
+#: src/pages/RoutineEditor.tsx
+msgid "Run now"
+msgstr ""
+
+#: src/pages/shell/use-routine-editor.ts
+msgid "Run time must be in the future."
+msgstr ""
+
+#: src/components/CloudAgentCard.tsx
+msgid "running"
+msgstr ""
+
+#: src/components/SubagentCard.tsx
+#: src/pages/ActivityList.tsx
+#: src/pages/RoutineList.tsx
+msgid "Running"
+msgstr ""
+
+#: src/pages/shell/transcript.tsx
+msgid "Running {workingRoutine}…"
+msgstr ""
+
+#: src/pages/RoutineEditor.tsx
+msgid "Running…"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Runs"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Runs when this bot receives a verified message from this provider."
+msgstr ""
+
+#: src/pages/plugins/use-catalog-browse.ts
+msgid "Sales & CRM"
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Same as {botName}"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "Same as main model"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Saturday"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+#: src/components/PasskeySettings.tsx
+#: src/components/SecretAskCard.tsx
+#: src/components/SpendingLimitSettings.tsx
+#: src/components/teach/SkillDraftCard.tsx
+#: src/components/vault/VaultItemEditor.tsx
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/Board.tsx
+#: src/pages/ExternalConversationSettings.tsx
+#: src/pages/GroupPanel.tsx
+#: src/pages/KnowledgeSection.tsx
+#: src/pages/McpServerForm.tsx
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/model-settings/providers-section.tsx
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/RoutineEditor.tsx
+#: src/pages/shell/bot-panel.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "Save"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Save the workspace and install current software."
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Save to Vault"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+#: src/components/SecretAskCard.tsx
+#: src/components/teach/SkillDraftCard.tsx
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Saved"
+msgstr ""
+
+#: src/pages/ScratchpadSection.tsx
+msgid "Saved, but list refresh failed"
+msgstr ""
+
+#: src/pages/model-settings/use-model-settings.ts
+msgid "Saved."
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Saving your workspace"
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Saving..."
+msgstr ""
+
+#: src/components/SecretAskCard.tsx
+#: src/components/teach/SkillDraftCard.tsx
+#: src/components/vault/VaultItemEditor.tsx
+#: src/pages/GroupPanel.tsx
+#: src/pages/McpServerForm.tsx
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/model-settings/providers-section.tsx
+#: src/pages/ModelSettingsOverlay.tsx
+#: src/pages/RoutineEditor.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "Saving…"
+msgstr ""
+
+#: src/lib/call-session.ts
+msgid "Say yes or no, or answer in a sentence."
+msgstr ""
+
+#: src/pages/RoutineEditor.tsx
+msgid "Schedule delayed"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Scheduled routines"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Scopes (optional)"
+msgstr ""
+
+#: src/pages/shell/use-computer.tsx
+msgid "Screen not connected"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+#: src/components/FoundModelPicker.tsx
+#: src/components/VaultSettings.tsx
+#: src/pages/Artifacts.tsx
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/model-settings/providers-section.tsx
+#: src/pages/model-settings/role-model-picker.tsx
+#: src/pages/plugins/domain-search.tsx
+#: src/pages/shell/bot-picker.tsx
+#: src/pages/shell/chat-model-picker.tsx
+#: src/pages/shell/command-palette.tsx
+#: src/pages/shell/shell-sidebar.tsx
+#: src/pages/shell/sidebar-header.tsx
+msgid "Search"
+msgstr ""
+
+#: src/components/integrations/IntegrationSetup.tsx
+#: src/pages/PluginsOverlay.tsx
+msgid "Search apps"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Search artifacts"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Search artifacts…"
+msgstr ""
+
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "Search bots"
+msgstr ""
+
+#: src/pages/shell/command-palette.tsx
+msgid "Search bots, actions, and settings"
+msgstr ""
+
+#: src/pages/plugins/add-menu.tsx
+#: src/pages/plugins/domain-search.tsx
+msgid "Search by domain"
+msgstr ""
+
+#: src/components/integrations/IntegrationSetup.tsx
+msgid "Search integrations.sh"
+msgstr ""
+
+#: src/pages/plugins/plugin-browse.tsx
+msgid "Search MCP servers for “{query}”"
+msgstr ""
+
+#: src/components/FoundModelPicker.tsx
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/model-settings/role-model-picker.tsx
+#: src/pages/shell/chat-model-picker.tsx
+msgid "Search models"
+msgstr ""
+
+#: src/pages/shell/shell-sidebar.tsx
+msgid "Search runs"
+msgstr ""
+
+#: src/components/integrations/skills-dialog.tsx
+msgid "Search skills"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+msgid "Search tools"
+msgstr ""
+
+#: src/components/VaultSettings.tsx
+msgid "Search Vault"
+msgstr ""
+
+#. placeholder {0}: filters.query.trim()
+#: src/pages/ActivityList.tsx
+msgid "Search: {0}"
+msgstr ""
+
+#: src/pages/plugins/domain-search.tsx
+#: src/pages/SpaceSearch.tsx
+msgid "Searching…"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Secret"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Security"
+msgstr ""
+
+#: src/pages/plugins/use-catalog-browse.ts
+msgid "Security & Ops"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Security code"
+msgstr ""
+
+#: src/pages/shell/chat-header.tsx
+msgid "Select a bot"
+msgstr ""
+
+#: src/pages/memory-providers/ConnectionModeFields.tsx
+msgid "Self-hosted"
+msgstr ""
+
+#: src/pages/shell/composer-parts.tsx
+msgid "Send"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Send <0>{linkCode}</0> from {linkApp} within 10 minutes."
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Send <0>{linkCode}</0> to <1>{linkAddress}</1> from {linkApp} within 10 minutes."
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Send answer"
+msgstr ""
+
+#: src/pages/shell/composer-error.tsx
+msgid "Send as file"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+msgid "Send deletion code"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Send it"
+msgstr ""
+
+#: src/components/composer/HoldToTalk.tsx
+msgid "Send recording"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Send reset link"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Send with Enter"
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/components/SecretAskCard.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Sending…"
+msgstr ""
+
+#: src/components/AskCard.tsx
+#: src/components/SecretAskCard.tsx
+msgid "Sent"
+msgstr ""
+
+#: src/pages/memory-providers/SerenitySettingsForm.tsx
+msgid "Serenity endpoint is required."
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Server name"
+msgstr ""
+
+#: src/components/integrations/IntegrationSetup.tsx
+#: src/pages/McpServerForm.tsx
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Server URL"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "Set"
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+#: src/components/SidebarFooter.tsx
+#: src/pages/MessagingSettingsPanel.tsx
+#: src/pages/SettingsOverlay.tsx
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+#: src/pages/shell/shell-dialogs.tsx
+msgid "Settings"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Settings updated"
+msgstr ""
+
+#: src/pages/shell/use-palette-actions.ts
+msgid "Settings: {label}"
+msgstr ""
+
+#: src/pages/shell/composer-mentions.tsx
+msgid "Settings: General"
+msgstr ""
+
+#: src/pages/shell/composer-mentions.tsx
+msgid "Settings: Usage"
+msgstr ""
+
+#: src/pages/shell/import-setup-card.tsx
+msgid "Setup complete"
+msgstr ""
+
+#: src/components/ComputersUnavailableHint.tsx
+#: src/pages/model-settings/compatible-model-fields.tsx
+msgid "Setup help"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Shape"
+msgstr ""
+
+#. placeholder {0}: index + 1
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Shape {0}"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+#: src/components/pages/SharePopover.tsx
+msgid "Share"
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+msgid "Share “{title}”"
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+msgid "Share, anyone with the link can view"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+#: src/pages/MemorySettingsOverlay.tsx
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Shared"
+msgstr ""
+
+#: src/pages/KnowledgeSection.tsx
+msgid "Shared memory"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/VaultSettings.tsx
+msgid "Show"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+#: src/pages/GroupPanel.tsx
+msgid "Show all"
+msgstr ""
+
+#: src/pages/shell/sidebar-header.tsx
+msgid "Show bots"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Show key"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Show list"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+#: src/pages/KnowledgeSection.tsx
+#: src/pages/plugins/plugin-browse.tsx
+#: src/pages/ScratchpadSection.tsx
+msgid "Show more"
+msgstr ""
+
+#: src/components/I18nBootstrap.tsx
+msgid "Show password"
+msgstr ""
+
+#: src/pages/GroupPanel.tsx
+msgid "Show selected"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Show tool activity"
+msgstr ""
+
+#: src/components/call/VoiceChatCard.tsx
+msgid "Show transcript"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Sidebar density"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/lib/localized-provider-hint.ts
+#: src/pages/Auth.tsx
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/use-onboarding-model.ts
+#: src/pages/plugins/manage-view.tsx
+msgid "Sign in"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+#: src/components/ConfirmIdentityDialog.tsx
+#: src/lib/passkeys.ts
+#: src/lib/user-error.ts
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/model-settings/providers-section.tsx
+msgid "Sign in again"
+msgstr ""
+
+#. placeholder {0}: new URL(oauth.verificationUri).hostname
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Sign in at <0>{0}</0>, then paste the code here."
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Sign in to Ai7"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Sign in to your existing account to link SSO"
+msgstr ""
+
+#: src/components/PasskeySignIn.tsx
+msgid "Sign in with passkey"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Sign in with the subscription, or test the API key instead."
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Sign-in cancelled. Try again."
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Site"
+msgstr ""
+
+#: src/pages/shell/computer-overlay.tsx
+msgid "Sites you sign in to stay signed in for everyone in this space"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+msgid "Skill"
+msgstr ""
+
+#. placeholder {0}: skill.name
+#: src/pages/shell/composer-parts.tsx
+msgid "Skill {0}"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Skill {position}"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+#: src/components/integrations/skills-dialog.tsx
+#: src/components/SidebarFooter.tsx
+#: src/pages/shell/agent-import-plan.tsx
+#: src/pages/shell/use-palette-actions.ts
+msgid "Skills"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Skills join the library all your bots share."
+msgstr ""
+
+#: src/pages/shell/computer-release-actions.tsx
+msgid "Skip"
+msgstr ""
+
+#: src/lib/localized-provider-hint.ts
+msgid "Skip or deploy key"
+msgstr ""
+
+#: src/pages/shell/message-view.tsx
+msgid "Skipped"
+msgstr ""
+
+#. placeholder {0}: skipped.join(", ")
+#: src/pages/shell/use-composer-actions.ts
+msgid "Skipped {0}"
+msgstr ""
+
+#: src/pages/routine-editor/add-trigger-menu.tsx
+#: src/pages/routine-editor/trigger-cards.tsx
+#: src/pages/RoutineList.tsx
+msgid "Slack message"
+msgstr ""
+
+#: src/pages/routine-editor/add-trigger-menu.tsx
+msgid "Slack not enabled"
+msgstr ""
+
+#: src/components/composer/HoldToTalk.tsx
+msgid "Slide up to lock"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "Snooze"
+msgstr ""
+
+#: src/pages/shell/snoozed-chats.tsx
+msgid "Snoozed"
+msgstr ""
+
+#: src/components/integrations/skills-dialog.tsx
+#: src/pages/plugins/plugin-browse.tsx
+msgid "Some plugins could not be loaded."
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Some settings are not imported"
+msgstr ""
+
+#: src/App.tsx
+#: src/lib/user-error.ts
+msgid "Something went wrong. Try again."
+msgstr ""
+
+#: src/lib/agent-import-errors.ts
+msgid "Something with the same name was just added. Try again."
+msgstr ""
+
+#: src/lib/agent-import-errors.ts
+msgid "Something you chose cannot work here. Untick it and try again."
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Sort by {column}"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Sort cleared"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Sorted by {column}, ascending"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Sorted by {column}, descending"
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "Sorts new email and drafts the replies"
+msgstr ""
+
+#: src/lib/identity-display.ts
+#: src/pages/SettingsOverlay.tsx
+msgid "Space"
+msgstr ""
+
+#: src/pages/shell/bot-panel.tsx
+msgid "Space default"
+msgstr ""
+
+#: src/pages/SettingsOverlay.tsx
+msgid "Spaces"
+msgstr ""
+
+#: src/pages/shell/message-view.tsx
+msgid "Speak"
+msgstr ""
+
+#: src/pages/shell/message-view.tsx
+msgid "Speak this reply"
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+msgid "Speaking"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Speech model"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "Spending limit"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+msgid "SSO"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "SSO is temporarily unavailable. Try again."
+msgstr ""
+
+#: src/components/GitHubStarPrompt.tsx
+msgid "Star on GitHub"
+msgstr ""
+
+#: src/pages/shell/computer-overlay.tsx
+msgid "Start"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+#: src/pages/Paywall.tsx
+msgid "Start {trialDays}-day free trial"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Start plan"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+#: src/pages/shell/composer-error.tsx
+msgid "Start plan now"
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+msgid "Start recording"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Start your plan now?"
+msgstr ""
+
+#: src/pages/RoutineRunHistory.tsx
+msgid "Started {count}d late"
+msgstr ""
+
+#: src/pages/RoutineRunHistory.tsx
+msgid "Started {count}h late"
+msgstr ""
+
+#: src/pages/RoutineRunHistory.tsx
+msgid "Started {count}m late"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Starting"
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+#: src/lib/roster-status.ts
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Starting…"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "State or region"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+#: src/pages/Board.tsx
+msgid "Status"
+msgstr ""
+
+#: src/components/teach/SkillDraftCard.tsx
+msgid "Steps"
+msgstr ""
+
+#: src/components/SubagentCard.tsx
+#: src/pages/RoutineList.tsx
+#: src/pages/shell/composer-parts.tsx
+#: src/pages/shell/computer-overlay.tsx
+#: src/pages/shell/message-view.tsx
+msgid "Stop"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Stop computer"
+msgstr ""
+
+#: src/pages/shell/message-view.tsx
+msgid "Stop speaking"
+msgstr ""
+
+#: src/components/teach/TeachRecordingChrome.tsx
+msgid "Stop teaching"
+msgstr ""
+
+#: src/components/SubagentCard.tsx
+msgid "Stopped"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/browser-notifications.ts
+msgid "Stopped."
+msgstr "Stopped."
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Stopping…"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Stored encrypted"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Stream replies"
+msgstr ""
+
+#: src/lib/identity-display.ts
+msgid "subagent"
+msgstr ""
+
+#: src/pages/model-settings/connection-controls.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Submit"
+msgstr ""
+
+#: src/pages/plugins/plugin-browse.tsx
+msgid "Submit a plugin"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+#: src/pages/Paywall.tsx
+msgid "Subscribe"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Subscribe for {annualPrice} / year"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Subscribe for {price} / month"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Subscribe to credits"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Subscribe with your own AI"
+msgstr ""
+
+#: src/pages/Paywall.tsx
+msgid "Subscription required"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Sunday"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Supports images"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Supports thinking"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Switch"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Switch to {tierTargetName}?"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Switch to yearly"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Switch to yearly?"
+msgstr ""
+
+#: src/pages/model-settings/space-bots-model.tsx
+msgid "Switching…"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/shell/use-palette-actions.ts
+msgid "System"
+msgstr ""
+
+#: src/components/markdown-copy.tsx
+msgid "Table"
+msgstr ""
+
+#: src/pages/shell/computer-overlay.tsx
+msgid "Take control"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Target"
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+msgid "Teach a task"
+msgstr ""
+
+#: src/pages/Shell.tsx
+msgid "Teaching in progress. Stop teaching before sending a new message."
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Team"
+msgstr ""
+
+#: src/pages/shell/computer-view.tsx
+msgid "Team Computer"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+#: src/pages/RoutineList.tsx
+msgid "Teams message"
+msgstr ""
+
+#: src/components/ComputerProviderSettings.tsx
+msgid "Template"
+msgstr ""
+
+#: src/components/integrations/skills-dialog.tsx
+#: src/pages/PluginsOverlay.tsx
+msgid "Templates"
+msgstr ""
+
+#: src/components/teach/SkillDraftCard.tsx
+msgid "Test"
+msgstr ""
+
+#: src/components/ModelConnectionPreflightNotice.tsx
+msgid "Test API key"
+msgstr ""
+
+#: src/components/ModelConnectionPreflightNotice.tsx
+#: src/pages/McpServersOverlay.tsx
+msgid "Test connection"
+msgstr ""
+
+#: src/pages/PluginSubmissionsPanel.tsx
+msgid "Testing"
+msgstr ""
+
+#: src/components/ModelConnectionPreflightNotice.tsx
+msgid "Testing…"
+msgstr ""
+
+#: src/components/BotEmailAddressField.tsx
+msgid "That address isn't available"
+msgstr ""
+
+#: src/pages/shell/composer-error.tsx
+msgid "The bot can use the file but won't see the picture."
+msgstr ""
+
+#: src/components/SecretAskCard.tsx
+msgid "The bot's browser stays signed in for everyone in this space"
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "The browser keeps dropping the microphone. Start dictation again to retry."
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "The computer your bots work on."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "The connection timed out."
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "The model hit its output limit before finishing its reply."
+msgstr "The model hit its output limit before finishing its reply."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "The model provider returned an error."
+msgstr "The model provider returned an error."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "The model returned an unusable response. Try again."
+msgstr "The model returned an unusable response. Try again."
+
+#: src/pages/SharedPage.tsx
+msgid "The owner may have turned off its link or deleted it."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "The provider is rate-limiting requests."
+msgstr ""
+
+#: src/lib/computer-screen.ts
+msgid "The screen connection closed."
+msgstr ""
+
+#: src/lib/computer-screen.ts
+msgid "The screen did not respond."
+msgstr ""
+
+#: src/lib/computer-screen.ts
+msgid "The screen link expired."
+msgstr ""
+
+#: src/pages/MemorySettingsOverlay.tsx
+msgid "The selected memory provider is not available in this build."
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+msgid "The shared link stops working"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "The unused difference is credited to your next invoice."
+msgstr ""
+
+#: src/pages/shell/use-agent-import-source.ts
+msgid "These files are too large to import."
+msgstr ""
+
+#: src/lib/agent-import-errors.ts
+msgid "These files or choices no longer match. Choose the files again."
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/VaultSettings.tsx
+msgid "These saved settings can't be read. Remove it and add it again."
+msgstr ""
+
+#: src/components/InviteDialog.tsx
+msgid "They get {weeks} weeks free."
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+#: src/pages/ModelRoleSettings.tsx
+#: src/pages/routine-editor/model-settings.tsx
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Thinking"
+msgstr ""
+
+#. placeholder {0}: thinkingLevelLabel(choice.thinkingLevel)
+#: src/pages/ModelRoleSettings.tsx
+msgid "Thinking: {0}"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "This account is deactivated"
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "This app needs its own sign-in setup to connect."
+msgstr ""
+
+#: src/pages/shell/use-agent-import-source.ts
+msgid "This backup could not be read."
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "This bot"
+msgstr ""
+
+#: src/pages/shell/computer-view.tsx
+msgid "This bot runs on this computer, not a Linux desktop. Shell and files use your home folder."
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "This browser can't detect when you stop talking. Use Chrome, the desktop app, or hold-to-talk in the composer."
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "This browser has no on-device dictation. Connect a voice provider with transcription, or use Chrome / the desktop app."
+msgstr ""
+
+#: src/components/call/IncomingCall.tsx
+#: src/lib/user-error.ts
+msgid "This call is no longer ringing."
+msgstr ""
+
+#: src/components/PasskeySettings.tsx
+#: src/pages/Artifacts.tsx
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "This can't be undone."
+msgstr ""
+
+#: src/pages/OrganizationSettingsPanel.tsx
+#: src/pages/shell/dialogs.tsx
+msgid "This cannot be undone."
+msgstr ""
+
+#: src/pages/HostComputerPrompt.tsx
+msgid "this computer"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "This connection's request limit is too small. Choose another model."
+msgstr "This connection's request limit is too small. Choose another model."
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "This conversation is too long for the model. Retrying won't help. Start a new chat or shorten your message."
+msgstr "This conversation is too long for the model. Retrying won't help. Start a new chat or shorten your message."
+
+#. placeholder {0}: pendingDelete.versionCount
+#: src/pages/Artifacts.tsx
+msgid "This deletes all {0} versions of this artifact. This can't be undone."
+msgstr ""
+
+#: src/components/ArtifactFileCard.tsx
+msgid "This file is not valid UTF-8 text."
+msgstr ""
+
+#: src/lib/agent-import-errors.ts
+msgid "This import was already used. Choose the files again."
+msgstr ""
+
+#: src/pages/Invite.tsx
+msgid "This invite link is no longer valid."
+msgstr ""
+
+#: src/pages/HostComputerPrompt.tsx
+msgid "this Mac"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "This model cannot read images. Choose a model that supports images."
+msgstr "This model cannot read images. Choose a model that supports images."
+
+#: src/lib/user-error.ts
+msgid "This model cannot read images. Choose a model that supports images."
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "This model's context window is too small. Choose another model."
+msgstr "This model's context window is too small. Choose another model."
+
+#: src/pages/Artifacts.tsx
+msgid "This month"
+msgstr ""
+
+#: src/pages/shell/composer-error.tsx
+msgid "This month's computer hours are used up."
+msgstr ""
+
+#: src/lib/pages.ts
+msgid "This page couldn't be shown."
+msgstr ""
+
+#: src/components/pages/PageCard.tsx
+#: src/components/pages/PageView.tsx
+#: src/components/pages/PageViewHost.tsx
+msgid "This page couldn't load"
+msgstr ""
+
+#: src/components/pages/PageViewHost.tsx
+#: src/pages/SharedPage.tsx
+msgid "This page isn't available"
+msgstr ""
+
+#: src/components/AccountAccess.tsx
+msgid "This permanently deletes your account and data."
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "This permanently removes every message and stops current work. The chat remains available."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "This provider cannot be tested without saving."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "This provider is not connected yet."
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "This removes the connection from every space."
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "This reset link is invalid or expired"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "This server cannot be assigned without a bot."
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "This server did not request browser authorization."
+msgstr ""
+
+#: src/pages/McpServersOverlay.tsx
+msgid "This server is already connected. Disconnect it first to authorize again."
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "This server's tool result does not fit the model. Turn off Keep tool results whole for that server, or choose another model."
+msgstr "This server's tool result does not fit the model. Turn off Keep tool results whole for that server, or choose another model."
+
+#: src/pages/model-settings/connection-controls.tsx
+msgid "This subscription sign-in is not available in Ai7 yet. Use a deployment credential or choose another provider."
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+msgid "This template was just updated. Check it again."
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "This week"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Thursday"
+msgstr ""
+
+#: src/pages/RoutineSchedule.tsx
+msgid "Time of day"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Timezone"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Timing may differ"
+msgstr ""
+
+#: src/pages/Board.tsx
+msgid "Title"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "To"
+msgstr ""
+
+#. placeholder {0}: filters.dateRange.to
+#: src/pages/ActivityList.tsx
+msgid "To {0}"
+msgstr ""
+
+#: src/lib/ticket-status.ts
+msgid "To do"
+msgstr ""
+
+#: src/pages/shell/bot-picker.tsx
+msgid "To:"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+#: src/pages/shell/chat-context.tsx
+msgid "Today"
+msgstr ""
+
+#: src/pages/shell/keyboard-shortcuts-dialog.tsx
+msgid "Toggle sidebar"
+msgstr ""
+
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Tokens"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+msgid "Tomorrow"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Tool arguments (JSON)"
+msgstr ""
+
+#: src/lib/routine-draft.ts
+msgid "Tool arguments must be a JSON object"
+msgstr ""
+
+#: src/lib/routine-draft.ts
+msgid "Tool arguments must be JSON"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Tool name"
+msgstr ""
+
+#: src/components/ApprovalRulesSettings.tsx
+#: src/pages/plugins/connector-detail.tsx
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "Tools"
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "Topic watch"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Total"
+msgstr ""
+
+#: src/components/composer/HoldToTalk.tsx
+msgid "Transcribing…"
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+msgid "Transcript"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Transcription model"
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "Transcription request timed out."
+msgstr ""
+
+#: src/lib/dictation.ts
+msgid "Transcription response is too large."
+msgstr ""
+
+#: src/pages/ExternalConversationSettings.tsx
+msgid "Treat like a person"
+msgstr ""
+
+#: src/pages/BillingSettingsPanel.tsx
+msgid "Trial"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "Trial ends {day}"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Trials get fewer hours to prevent abuse."
+msgstr ""
+
+#: src/components/ErrorNotice.tsx
+msgid "Troubleshoot"
+msgstr ""
+
+#: src/components/TrustedLinkSitesSettings.tsx
+msgid "Trusted sites"
+msgstr ""
+
+#: src/components/pages/PageNotice.tsx
+#: src/components/pages/PagesList.tsx
+#: src/pages/ActivityList.tsx
+#: src/pages/onboarding/first-bot.tsx
+#: src/pages/SharedPage.tsx
+#: src/pages/SpaceSearch.tsx
+msgid "Try again"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Try the test again."
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Tuesday"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Turn off"
+msgstr ""
+
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Turn on"
+msgstr ""
+
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Type"
+msgstr ""
+
+#: src/pages/OrganizationSettingsPanel.tsx
+msgid "Type {name} to confirm"
+msgstr ""
+
+#: src/components/teach/TeachRecordingChrome.tsx
+msgid "Type without recording"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Type your answer"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+#: src/pages/Shell.tsx
+msgid "Unassigned"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Undo"
+msgstr ""
+
+#: src/pages/plugins/connector-detail.tsx
+msgid "Uninstall"
+msgstr ""
+
+#: src/pages/MessagingSettingsPanel.tsx
+msgid "Unlink"
+msgstr ""
+
+#: src/components/call/CallCard.tsx
+msgid "Unmute"
+msgstr ""
+
+#: src/components/pages/PagesList.tsx
+#: src/pages/BotContextMenu.tsx
+msgid "Unpin"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Unread"
+msgstr ""
+
+#: src/pages/BotContextMenu.tsx
+#: src/pages/shell/snoozed-chats.tsx
+msgid "Unsnooze"
+msgstr ""
+
+#. placeholder {0}: chat.name
+#: src/pages/shell/snoozed-chats.tsx
+msgid "Unsnooze {0}"
+msgstr ""
+
+#. placeholder {0}: pending.file.name
+#: src/pages/shell/use-composer-actions.ts
+msgid "Unsupported file type: {0}"
+msgstr ""
+
+#: src/components/DesktopUpdates.tsx
+msgid "Up to date"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Update"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Update computer"
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Update failed"
+msgstr ""
+
+#: src/lib/activity-list-filters.ts
+msgid "Update from {name}"
+msgstr ""
+
+#: src/lib/activity-list-filters.ts
+msgid "Update from {name}: {text}"
+msgstr ""
+
+#: src/components/AskCard.tsx
+msgid "Update instructions?"
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Update progress"
+msgstr ""
+
+#: src/lib/client-update.ts
+msgid "Update required"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "Updates"
+msgstr ""
+
+#. placeholder {0}: update.name
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Updating {0}’s Computer"
+msgstr ""
+
+#: src/components/ComputerUpdateProgress.tsx
+msgid "Updating Team Computer"
+msgstr ""
+
+#: src/components/ComputerMaintenanceActions.tsx
+msgid "Updating…"
+msgstr ""
+
+#: src/pages/shell/composer-error.tsx
+#: src/pages/shell/shell-sidebar.tsx
+#: src/pages/shell/use-computer.tsx
+msgid "Upgrade"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Upgrade now"
+msgstr ""
+
+#: src/pages/shell/avatar-studio-popover.tsx
+msgid "Upload"
+msgstr ""
+
+#: src/lib/ticket-priority.ts
+msgid "Urgent"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "URL"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "Usage"
+msgstr ""
+
+#. Switches the saved timezone to this device's, e.g. 'Use Pacific/Auckland'
+#. placeholder {0}: deviceTimezone.replaceAll("_", " ")
+#: src/pages/AccountSettingsOverlay.tsx
+msgid "Use {0}"
+msgstr ""
+
+#: src/pages/HostComputerPrompt.tsx
+msgid "Use {hostLabel}"
+msgstr ""
+
+#: src/pages/McpServerForm.tsx
+msgid "Use {oauthEnvReference} for the access token."
+msgstr ""
+
+#: src/components/BotEmailAddressField.tsx
+msgid "Use 2 to 64 characters"
+msgstr ""
+
+#: src/pages/model-settings/compatible-model-fields.tsx
+#: src/pages/onboarding/model-step.tsx
+msgid "Use a found model"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Use Ai7 credits"
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Use Connect to verify the key."
+msgstr ""
+
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Use defaults"
+msgstr ""
+
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Use defaults for {label}"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "Use in this bot"
+msgstr ""
+
+#: src/components/BotEmailAddressField.tsx
+msgid "Use letters, numbers, dots, dashes or underscores"
+msgstr ""
+
+#: src/pages/model-settings/space-bots-model.tsx
+msgid "Use main model"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Use my subscription or API key"
+msgstr ""
+
+#: src/components/teach/TeachRecordingChrome.tsx
+msgid "Use Protected input for passwords."
+msgstr ""
+
+#: src/pages/memory-providers/HonchoSettingsForm.tsx
+msgid "Use up to 512 letters, digits, _ or -."
+msgstr ""
+
+#: src/pages/memory-providers/HonchoSettingsForm.tsx
+msgid "User peer"
+msgstr ""
+
+#: src/components/SecretAskCard.tsx
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Username"
+msgstr ""
+
+#: src/pages/shell/import-status.ts
+msgid "Uses files that are not imported"
+msgstr ""
+
+#: src/pages/shell/import-status.ts
+msgid "Uses paths on your computer"
+msgstr ""
+
+#: src/pages/ModelSettingsOverlay.tsx
+msgid "Uses this server's own {hostCredentialSource} credentials to access {selectedProviderName}."
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Using your API key"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Using your API key. Free plan ends {freeUntil}."
+msgstr ""
+
+#: src/components/vault/LoginFieldsInput.tsx
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+#: src/pages/McpServerForm.tsx
+msgid "Value"
+msgstr ""
+
+#: src/components/vault/kinds.tsx
+#: src/components/vault/VaultItemDetail.tsx
+msgid "Variable"
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "Variable name"
+msgstr ""
+
+#: src/components/vault/kinds.tsx
+msgid "Variables"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Vault"
+msgstr ""
+
+#: src/pages/plugins/source-form.tsx
+msgid "Verify and add"
+msgstr ""
+
+#: src/pages/plugins/source-form.tsx
+msgid "Verifying…"
+msgstr ""
+
+#: src/pages/Artifacts.tsx
+msgid "Version"
+msgstr ""
+
+#: src/pages/plugins/plugin-browse.tsx
+msgid "View all"
+msgstr ""
+
+#: src/components/integrations/plugin-marketplace.tsx
+msgid "View source"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+#: src/pages/shell/bot-settings-sections.tsx
+#: src/pages/SpaceSettingOverrides.tsx
+#: src/pages/VoiceSettingsOverlay.tsx
+msgid "Voice"
+msgstr ""
+
+#: src/lib/tts.ts
+msgid "Voice request timed out."
+msgstr ""
+
+#: src/lib/model-connection-preflight.ts
+msgid "Wait a moment and test again."
+msgstr ""
+
+#: src/lib/roster-status.ts
+msgid "Waiting in line…"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "Waiting…"
+msgstr ""
+
+#: src/pages/shell/computer-panel.tsx
+msgid "Wake"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "Wallet"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Web, desktop and mobile"
+msgstr ""
+
+#: src/pages/Paywall.tsx
+msgid "Web, desktop and mobile apps"
+msgstr ""
+
+#: src/pages/routine-editor/add-trigger-menu.tsx
+msgid "Webhook"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Wednesday"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "week"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Weekdays"
+msgstr ""
+
+#: src/lib/cron.ts
+msgid "Weekends"
+msgstr ""
+
+#: src/components/SpendingLimitSettings.tsx
+msgid "Weekly"
+msgstr ""
+
+#: src/components/SignupSurvey.tsx
+msgid "Welcome to Ai7"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "What about its memories?"
+msgstr ""
+
+#: src/pages/shell/dialogs.tsx
+msgid "What can this space use?"
+msgstr ""
+
+#: src/components/SignupSurvey.tsx
+msgid "What do you most want Ai7 to help with?"
+msgstr ""
+
+#: src/pages/shell/message-cards.tsx
+msgid "What do you want me on first?"
+msgstr ""
+
+#: src/components/teach/TeachComputerOverlay.tsx
+msgid "What result will you demonstrate?"
+msgstr ""
+
+#: src/pages/RoutineEditor.tsx
+msgid "What should this routine do each time it runs?"
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "What this bot is for"
+msgstr ""
+
+#: src/components/teach/SkillDraftCard.tsx
+msgid "What to return"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "What to watch"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "What your bots remember between chats."
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+#: src/pages/RoutineList.tsx
+msgid "When a webhook fires"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "When an email arrives"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "When bots check with you before acting."
+msgstr ""
+
+#: src/pages/shell/bot-settings-sections.tsx
+msgid "When it finishes or needs input"
+msgstr ""
+
+#: src/pages/routine-editor/add-trigger-menu.tsx
+#: src/pages/routine-editor/trigger-cards.tsx
+#: src/pages/RoutineList.tsx
+msgid "When something changes"
+msgstr ""
+
+#: src/pages/RoutineEditor.tsx
+msgid "When to run"
+msgstr ""
+
+#: src/components/teach/SkillDraftCard.tsx
+#: src/components/vault/VaultItemDetail.tsx
+#: src/components/vault/VaultItemEditor.tsx
+msgid "When to use"
+msgstr ""
+
+#: src/pages/HostComputerPrompt.tsx
+msgid "Where should bots run?"
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "Where your bots pay from."
+msgstr ""
+
+#: src/pages/settings-nav.ts
+msgid "Which LLMs your bots use."
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+msgid "Who can open this page"
+msgstr ""
+
+#: src/pages/routine-editor/trigger-cards.tsx
+msgid "Who can start it"
+msgstr ""
+
+#: src/pages/shell/sidebar-roster.tsx
+msgid "Woke"
+msgstr ""
+
+#: src/lib/ticket-status.ts
+msgid "Won't do"
+msgstr ""
+
+#: src/components/SignupSurvey.tsx
+msgid "Work"
+msgstr ""
+
+#: src/pages/ActivityList.tsx
+msgid "Working"
+msgstr ""
+
+#: src/pages/shell/agent-import-plan.tsx
+msgid "Working instructions"
+msgstr ""
+
+#: src/components/ToolActivityDisclosure.tsx
+#: src/lib/roster-status.ts
+#: src/pages/Auth.tsx
+#: src/pages/shell/transcript.tsx
+msgid "Working…"
+msgstr ""
+
+#: src/components/bot-templates/bot-templates-dialog.tsx
+msgid "Works with"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Works with your ChatGPT or Claude plan."
+msgstr ""
+
+#: src/pages/memory-providers/HonchoSettingsForm.tsx
+msgid "Workspace"
+msgstr ""
+
+#: src/lib/billing.ts
+msgid "year"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Yearly"
+msgstr ""
+
+#: src/pages/shell/chat-context.tsx
+#: src/pages/shell/sidebar-roster.tsx
+msgid "Yesterday"
+msgstr ""
+
+#: src/components/pages/SharePopover.tsx
+#: src/pages/AccountSettingsOverlay.tsx
+#: src/pages/Shell.tsx
+#: src/pages/shell/message-view.tsx
+#: src/pages/shell/shell-sidebar.tsx
+msgid "You"
+msgstr ""
+
+#: src/pages/McpOAuthCallback.tsx
+msgid "You can close this tab if it does not redirect automatically."
+msgstr ""
+
+#: src/pages/IntegrationCallback.tsx
+#: src/pages/McpOAuthCallback.tsx
+msgid "You can close this window."
+msgstr ""
+
+#: src/components/call/VoiceChatCard.tsx
+msgid "You declined"
+msgstr ""
+
+#: src/components/InviteDialog.tsx
+msgid "You get a free month when they start their trial with a new card."
+msgstr ""
+
+#: src/pages/shell/computer-overlay.tsx
+msgid "You have control"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "Your Anthropic"
+msgstr "Your Anthropic"
+
+#: src/pages/plugins/manage-view.tsx
+msgid "Your apps"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Your card is charged {annualPrice} today, less the unused part of this month."
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Your card is charged the prorated difference today."
+msgstr ""
+
+#: src/pages/Shell.tsx
+msgid "Your computer's disk is nearly full. Free up space by removing build output and caches you no longer need."
+msgstr ""
+
+#: src/components/AccountDataSettings.tsx
+msgid "Your data"
+msgstr ""
+
+#: src/components/bot-templates/bot-template-copy.ts
+msgid "Your day at a glance, every weekday morning"
+msgstr ""
+
+#: src/pages/SpaceSettingOverrides.tsx
+msgid "Your defaults"
+msgstr ""
+
+#: src/pages/Auth.tsx
+msgid "Your email address"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "Your model provider"
+msgstr "Your model provider"
+
+#: src/pages/Auth.tsx
+msgid "Your name"
+msgstr ""
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "Your OpenAI"
+msgstr "Your OpenAI"
+
+#. js-lingui-explicit-id
+#: src/lib/run-error.ts
+msgid "Your OpenRouter"
+msgstr "Your OpenRouter"
+
+#: src/components/SharedSpaceRules.tsx
+msgid "Your other spaces stay private"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Your plan becomes {annualPrice} / year when your trial ends."
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Your plan becomes {tierTargetLabel} when your trial ends."
+msgstr ""
+
+#: src/components/integrations/skills-dialog.tsx
+msgid "Your skills"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Your subscription or API key"
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Your trial ends and your card is charged {price} today."
+msgstr ""
+
+#: src/components/ModelCredits.tsx
+msgid "Your trial ends and your card is charged today."
+msgstr ""
+
+#: src/pages/shell/composer-error.tsx
+msgid "Your trial's computer hours are used up."
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Your voice provider is out of credit."
+msgstr ""
+
+#: src/lib/user-error.ts
+msgid "Your voice provider key was rejected."
+msgstr ""
+
+#: src/components/vault/VaultItemEditor.tsx
+msgid "ZIP or postal code"
+msgstr ""
