@@ -184,6 +184,7 @@ export const HE_MESSAGES: Record<string, string> = {
   "Next Bot": "הבוט הבא",
   "Previous Bot": "הבוט הקודם",
   "Command Menu…": "תפריט פקודות…",
+  "Open Browser": "פתיחת דפדפן",
   "Toggle Sidebar": "הצגה/הסתרה של סרגל הצד",
   "Find…": "חיפוש…",
   "Search Bots…": "חיפוש בוטים…",

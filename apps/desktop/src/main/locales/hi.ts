@@ -183,6 +183,7 @@ export const HI_MESSAGES: Record<string, string> = {
   "Next Bot": "अगला बॉट",
   "Previous Bot": "पिछला बॉट",
   "Command Menu…": "कमांड मेन्यू…",
+  "Open Browser": "ब्राउज़र खोलें",
   "Toggle Sidebar": "साइडबार दिखाएँ/छिपाएँ",
   "Find…": "खोजें…",
   "Search Bots…": "बॉट खोजें…",

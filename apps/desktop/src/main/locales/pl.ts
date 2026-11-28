@@ -203,6 +203,7 @@ export const PL_MESSAGES: Record<string, string> = {
   "Next Bot": "Następny bot",
   "Previous Bot": "Poprzedni bot",
   "Command Menu…": "Menu poleceń…",
+  "Open Browser": "Otwórz przeglądarkę",
   "Toggle Sidebar": "Pokaż lub ukryj pasek boczny",
   "Find…": "Znajdź…",
   "Search Bots…": "Szukaj botów…",

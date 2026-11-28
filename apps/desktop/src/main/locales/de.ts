@@ -193,6 +193,7 @@ export const DE_MESSAGES: Record<string, string> = {
   "Next Bot": "Nächster Bot",
   "Previous Bot": "Vorheriger Bot",
   "Command Menu…": "Befehlsmenü …",
+  "Open Browser": "Browser öffnen",
   "Toggle Sidebar": "Seitenleiste ein-/ausblenden",
   "Find…": "Suchen …",
   "Search Bots…": "Bots suchen …",

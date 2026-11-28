@@ -31,6 +31,7 @@ import { chooseLinuxKeyring, deviceTokenCipher } from "./auth/device-token-ciphe
 import { associatedPasskeyRpIds } from "./auth/passkeys.js";
 import { installSessionPermissions } from "./auth/session-permissions.js";
 import { createUserDeviceAccess, deviceName } from "./auth/user-device.js";
+import { maybeAutoOpenBrowser, registerBrowserIpc } from "./browser/browser-service.js";
 import { appWindowTargets, desktop, permissionTarget } from "./desktop-state.js";
 import { createLocaleHandler, errorDetail, startDesktopLocale, t, withDetail } from "./i18n.js";
 import type { IpcCaller } from "./ipc/ipc.js";
@@ -559,6 +560,11 @@ function reopenAppWindow() {
 }
 // A second launch on Linux/Windows would rerun host-computer setup, overwrite
 // the saved token and restart the local stack under the running instance.
+// Dev convenience: isolate the dev instance's userData (and single-instance
+// lock) so `electron .` can run beside an installed Rakazo.
+if (!app.isPackaged && process.env.RAKAZO_DEV_USERDATA) {
+  app.setPath("userData", process.env.RAKAZO_DEV_USERDATA);
+}
 const hasSingleInstanceLock = app.requestSingleInstanceLock();
 const deepLinks = hasSingleInstanceLock
   ? registerDeepLinkHandlers(app, {
@@ -572,6 +578,8 @@ app.whenReady().then(async () => {
   if (!hasSingleInstanceLock) return;
   if (app.isPackaged) app.setAsDefaultProtocolClient(DEEP_LINK_SCHEME);
   installSessionPermissions(session.defaultSession, permissionTarget);
+  registerBrowserIpc();
+  maybeAutoOpenBrowser();
   const userDataDir = app.getPath("userData");
   startDesktopLocale(
     await readUiLocale(userDataDir),

@@ -175,6 +175,7 @@ export const ZH_TW_MESSAGES: Record<string, string> = {
   "Next Bot": "下一個機器人",
   "Previous Bot": "上一個機器人",
   "Command Menu…": "指令選單…",
+  "Open Browser": "開啟瀏覽器",
   "Toggle Sidebar": "切換側邊欄",
   "Find…": "尋找…",
   "Search Bots…": "搜尋機器人…",
