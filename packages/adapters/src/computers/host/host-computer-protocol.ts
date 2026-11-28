@@ -65,7 +65,27 @@ export const hostComputerRequest = z.discriminatedUnion("method", [
   z.object({ ...base, method: z.literal("writeFile"), file }),
   z.object({ ...base, method: z.literal("screenObserve"), ...hostScreenMethods.screenObserve }),
   z.object({ ...base, method: z.literal("screenAct"), ...hostScreenMethods.screenAct }),
+  // One built-in browser tool call (namespace fixed to the desktop app's browser).
+  z.object({
+    ...base,
+    method: z.literal("browserTool"),
+    call: z.object({
+      threadId: z.string().min(1).max(256),
+      turnId: z.string().min(1).max(256),
+      callId: z.string().min(1).max(256),
+      tool: z.string().min(1).max(64),
+      arguments: z.unknown(),
+    }),
+  }),
 ]);
+/** A browserTool call payload, shared by the server bridge and the desktop executor. */
+export interface HostBrowserToolCall {
+  threadId: string;
+  turnId: string;
+  callId: string;
+  tool: string;
+  arguments: unknown;
+}
 export type HostComputerRequest = z.infer<typeof hostComputerRequest>;
 export interface HostComputerEnvironment {
   platform: string;
@@ -95,5 +115,7 @@ export function hostComputerFileTooLargeLimit(message: string): number | undefin
 export function hostComputerDeadlineMs(request: HostComputerRequest) {
   if (request.method === "execute")
     return boundedSandboxCommandTimeoutMs(request.command.timeoutMs) + 30_000;
+  // run_script allows up to 120s; leave room for load waits and the round trip.
+  if (request.method === "browserTool") return 3 * 60_000;
   return request.method.startsWith("screen") ? 2 * 60_000 : 10 * 60_000;
 }
