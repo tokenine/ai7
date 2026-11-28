@@ -1,7 +1,7 @@
 import { useLingui } from "@lingui/react/macro";
 import type { Bot } from "@rakazo/contracts";
 import { Button, Popover, PopoverContent, PopoverTrigger } from "@rakazo/ui-web";
-import { Bell, PanelLeft, PanelLeftClose, Plus, Search } from "lucide-react";
+import { Bell, Globe, PanelLeft, PanelLeftClose, Plus, Search } from "lucide-react";
 import { IconTooltip } from "../../../components/IconTooltip";
 import { WindowChrome } from "../../../components/WindowChrome";
 import { desktopBridge, windowChromeKind } from "../../../lib/platform/desktop";
@@ -124,6 +124,19 @@ export function SidebarHeader({
             </Button>
           </IconTooltip>
         )}
+        {desktopBridge()?.browser?.open ? (
+          <IconTooltip label={t`Open Browser`} side={labelSide}>
+            <Button
+              variant={mini ? "ghost" : "floating"}
+              size="icon"
+              aria-label={t`Open Browser`}
+              onClick={() => void desktopBridge()!.browser!.open()}
+              className={`app-no-drag ${mini ? railTile : ""}`}
+            >
+              <Globe className={ICON} strokeWidth={STROKE} aria-hidden="true" />
+            </Button>
+          </IconTooltip>
+        ) : null}
         <Popover open={createMenuOpen} onOpenChange={setCreateMenuOpen}>
           <IconTooltip label={t`Create`} side={labelSide}>
             <PopoverTrigger
