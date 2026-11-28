@@ -4,9 +4,16 @@
     "outDir": "dist",
     "noEmit": true,
     "lib": ["ES2023"],
-    "types": ["node"]
+    "types": ["node"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "paths": {
+      "@openbot/contracts/*": ["../../packages/desktop-browser/src/contracts/*"],
+      "@openbot/logging": ["../../packages/desktop-browser/src/support/logging.ts"],
+      "@openbot/i18n/source": ["../../packages/desktop-browser/src/support/i18n.ts"]
+    }
   },
-  "include": ["src/**/*.ts"],
+  "include": ["src/**/*.ts", "../desktop-browser/src/backend/electron-native-popup.d.ts"],
   "exclude": [
     "src/main/system/tray-quick-ask.test.ts",
     "src/main/windows/app-document-state.test.ts",

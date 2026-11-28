@@ -1,5 +1,6 @@
 import type { DesktopMenuCommand, DesktopSetup, DesktopUpdateState } from "@rakazo/contracts";
 import { app, dialog, Menu } from "electron";
+import { openBrowserWindow } from "../browser/browser-service.js";
 import { desktop } from "../desktop-state.js";
 import { desktopLocale, t } from "../i18n.js";
 import {
@@ -306,6 +307,24 @@ export function applicationMenuInstaller({
     const viewMenu: Electron.MenuItemConstructorOptions = {
       label: t("View"),
       submenu: [
+        {
+          label: t("Open Browser"),
+          accelerator: "CmdOrCtrl+Alt+B",
+          click: () => {
+            try {
+              openBrowserWindow();
+            } catch (error) {
+              const message = {
+                type: "error" as const,
+                message: "The browser is not available yet.",
+                detail: String(error),
+              };
+              void (desktop.mainWindow && !desktop.mainWindow.isDestroyed()
+                ? dialog.showMessageBox(desktop.mainWindow, message)
+                : dialog.showMessageBox(message));
+            }
+          },
+        },
         command(t("Toggle Sidebar"), "CmdOrCtrl+B", "toggle-sidebar"),
         command(t("Chat Details"), "CmdOrCtrl+Shift+,", "chat-panel"),
         { type: "separator" },

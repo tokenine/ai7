@@ -178,6 +178,7 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "Next Bot": "下一个 Bot",
   "Previous Bot": "上一个 Bot",
   "Command Menu…": "命令菜单…",
+  "Open Browser": "打开浏览器",
   "Toggle Sidebar": "切换侧边栏",
   "Find…": "查找…",
   "Search Bots…": "搜索 Bot…",
