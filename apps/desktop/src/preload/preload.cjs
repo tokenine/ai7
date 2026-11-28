@@ -43,6 +43,9 @@ contextBridge.exposeInMainWorld("rakazoDesktop", {
       },
     },
   }),
+  browser: {
+    open: () => ipcRenderer.invoke("desktop.browser.open"),
+  },
   computer: {
     managesHostChoice: true,
     requestAccess: () => ipcRenderer.invoke("desktop.computer.requestAccess"),

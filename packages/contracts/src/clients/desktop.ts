@@ -212,6 +212,10 @@ export interface RakazoDesktop {
      */
     onOAuthCallback: (listener: (callback: RakazoDesktopMcpOAuthCallback) => void) => () => void;
   };
+  /** Opens the app's built-in browser window. Optional for older desktops. */
+  browser?: {
+    open: () => Promise<void>;
+  };
   platform: string;
   /** Absent on older frameless releases, which still need in-app controls. */
   nativeWindowFrame?: boolean;
