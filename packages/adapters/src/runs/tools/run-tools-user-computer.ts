@@ -8,6 +8,10 @@ import { z } from "zod";
 import type { HostComputerEnvironment } from "../../computers/host/host-computer-protocol.js";
 import { nativeShellCommandArgv } from "../../computers/host/native-shell.js";
 import {
+  USER_BROWSER_APPROVAL_TOOL,
+  USER_BROWSER_TOOLS,
+} from "../../computers/host/user-browser-tools.js";
+import {
   hasScreenControl,
   USER_COMPUTER_ACT_TOOL,
   USER_COMPUTER_OBSERVE_TOOL,
@@ -93,6 +97,20 @@ export async function userComputerGate(
   const { deps, run } = ctx;
   const pairedSince = await deps.userDevices?.pairedSince(run.userId);
   if (!pairedSince) return "ask";
+  // The built-in browser: one approval stands for the whole family, like the shell's.
+  if (USER_BROWSER_TOOLS.has(name)) {
+    const allowed = await deps.prisma.externalEffect.findFirst({
+      where: {
+        spaceId: run.spaceId,
+        status: { in: ["approved", "executing", "completed", "uncertain"] },
+        createdAt: { gte: pairedSince },
+        kind: USER_BROWSER_APPROVAL_TOOL,
+        run: { userId: run.userId },
+      },
+      select: { id: true },
+    });
+    return allowed ? "allow" : "ask";
+  }
   const where = {
     spaceId: run.spaceId,
     status: { in: ["approved", "executing", "completed", "uncertain"] },
@@ -148,7 +166,7 @@ export function userComputerCwd(environment: HostComputerEnvironment, cwd: unkno
   return resolved;
 }
 
-async function lastValue<T>(values: AsyncIterable<T>): Promise<T> {
+export async function lastValue<T>(values: AsyncIterable<T>): Promise<T> {
   let result: { value: T } | undefined;
   for await (const value of values) result = { value };
   if (!result) throw new Error("no response");
@@ -156,7 +174,7 @@ async function lastValue<T>(values: AsyncIterable<T>): Promise<T> {
 }
 
 /** Checked again at execution: the desktop can disconnect or be revoked after the offer. */
-async function connectedUserComputer(ctx: RunContext, computerId?: string) {
+export async function connectedUserComputer(ctx: RunContext, computerId?: string) {
   const owner = ctx.source.userComputerOwner;
   const devices = ctx.deps.userDevices;
   if (!owner || !devices) return undefined;
@@ -176,6 +194,8 @@ function userComputerMismatch(
   name: string,
   device: { platform?: string; screenOnly?: boolean },
 ): string | undefined {
+  // The built-in browser runs inside any paired desktop app, screen control or not.
+  if (USER_BROWSER_TOOLS.has(name)) return undefined;
   if (USER_COMPUTER_SCREEN_TOOLS.has(name))
     return hasScreenControl(device.platform) ? undefined : NO_SCREEN_CONTROL;
   return device.screenOnly ? SCREEN_ONLY : undefined;
@@ -200,14 +220,17 @@ export async function userComputerCallRefusal(
 
 const LOOKUP_FAILED = "Could not reach the user's computer just now. Try again shortly.";
 
-const TARGET_UNAVAILABLE =
+export const TARGET_UNAVAILABLE =
   "The selected computer is disconnected or not allowed for this user. Use user_computer_list to see available computers.";
 const SCREEN_ONLY =
   "That computer allows screen control only. Use the screen tools, or pass another computerId from user_computer_list.";
 const NO_SCREEN_CONTROL =
   "That computer has no screen control. Use user_computer_list and pass the computerId of a Mac or Windows computer.";
 
-function requestedComputer(args: Record<string, unknown>): { computerId?: string; error?: string } {
+export function requestedComputer(args: Record<string, unknown>): {
+  computerId?: string;
+  error?: string;
+} {
   if (args.computerId === undefined) return {};
   if (typeof args.computerId !== "string" || !args.computerId.trim() || args.computerId.length > 64)
     return { error: "computerId must be a non-empty computer id from user_computer_list." };
