@@ -28,6 +28,7 @@ import { installSessionPermissions } from "./auth/session-permissions.js";
 import {
   handleAgentToolCall,
   maybeAutoOpenBrowser,
+  openBrowserWindow,
   registerBrowserIpc,
 } from "./browser/browser-service.js";
 import { appWindowTargets, desktop, permissionTarget } from "./desktop-state.js";
@@ -899,6 +900,10 @@ app.whenReady().then(async () => {
   registerPageApps(userDataDir);
   handleIpc("desktop.monitoring.enabled", () => reportsErrors);
   registerMenuIpc(() => installApplicationMenu());
+  handleIpc("desktop.browser.open", () => {
+    openBrowserWindow();
+    return undefined;
+  });
   registerWindowControls();
   const updateState = () => desktop.desktopUpdater.state();
   handleIpc("desktop.update.state", updateState, updateState);

@@ -2622,6 +2622,9 @@ msgstr "Geblokkeerd"
 #: apps/web/src/pages/space/Board.tsx
 #: apps/web/src/pages/space/Collections.tsx
 #: packages/i18n/src/workspace-apps.ts
+msgid "Open Browser"
+msgstr "Browser openen"
+
 msgid "Board"
 msgstr "Bord"
 

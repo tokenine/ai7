@@ -47,6 +47,9 @@ contextBridge.exposeInMainWorld("rakazoDesktop", {
     quitAndStopAvailable: () => ipcRenderer.invoke("desktop.bots.quitAndStopAvailable"),
     quitAndStop: () => ipcRenderer.invoke("desktop.bots.quitAndStop"),
   },
+  browser: {
+    open: () => ipcRenderer.invoke("desktop.browser.open"),
+  },
   computer: {
     managesHostChoice: true,
     requestAccess: () => ipcRenderer.invoke("desktop.computer.requestAccess"),

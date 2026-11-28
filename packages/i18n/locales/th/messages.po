@@ -2616,6 +2616,9 @@ msgstr "ถูกบล็อก"
 #: apps/web/src/pages/space/Board.tsx
 #: apps/web/src/pages/space/Collections.tsx
 #: packages/i18n/src/workspace-apps.ts
+msgid "Open Browser"
+msgstr "เปิดเบราว์เซอร์"
+
 msgid "Board"
 msgstr "บอร์ด"
 

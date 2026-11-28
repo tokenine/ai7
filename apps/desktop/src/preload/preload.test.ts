@@ -58,6 +58,7 @@ describe("desktop preload bridge", () => {
       "appIcon",
       "badge",
       "bots",
+      "browser",
       "clipboard",
       "computer",
       "device",

@@ -2622,6 +2622,9 @@ msgstr "ブロック中"
 #: apps/web/src/pages/space/Board.tsx
 #: apps/web/src/pages/space/Collections.tsx
 #: packages/i18n/src/workspace-apps.ts
+msgid "Open Browser"
+msgstr "ブラウザを開く"
+
 msgid "Board"
 msgstr "ボード"
 
