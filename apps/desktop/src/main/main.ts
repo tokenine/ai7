@@ -34,6 +34,7 @@ import { createUserDeviceAccess, deviceName } from "./auth/user-device.js";
 import {
   handleAgentToolCall,
   maybeAutoOpenBrowser,
+  openBrowserWindow,
   registerBrowserIpc,
 } from "./browser/browser-service.js";
 import { appWindowTargets, desktop, permissionTarget } from "./desktop-state.js";
@@ -907,6 +908,10 @@ app.whenReady().then(async () => {
   handleIpc("desktop.passkeys.rpIds", () => passkeyRpIds);
   registerPageApps(userDataDir);
   handleIpc("desktop.monitoring.enabled", () => reportsErrors);
+  handleIpc("desktop.browser.open", () => {
+    openBrowserWindow();
+    return undefined;
+  });
   handleIpc("desktop.server.change", () => {
     showSetupWindow();
   });

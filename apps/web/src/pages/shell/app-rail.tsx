@@ -1,6 +1,6 @@
 import { useLingui } from "@lingui/react/macro";
 import { buttonVariants } from "@rakazo/ui-web";
-import { MessagesSquare, SquareKanban } from "lucide-react";
+import { Globe, MessagesSquare, SquareKanban } from "lucide-react";
 import type { ReactNode } from "react";
 import { createContext, Suspense, use } from "react";
 import { Link, Outlet, useMatch } from "react-router-dom";
@@ -38,6 +38,7 @@ function AppRail() {
   const { t } = useLingui();
   // Matched like the route itself, so a trailing slash still marks the Board.
   const onBoard = useMatch("/app/board") !== null;
+  const openBrowser = desktopBridge()?.browser?.open;
   return (
     <nav
       data-testid="app-rail"
@@ -51,6 +52,22 @@ function AppRail() {
       <RailLink to="/app/board" label={t`Board`} active={onBoard}>
         <SquareKanban strokeWidth={1.75} />
       </RailLink>
+      {openBrowser ? (
+        <IconTooltip label={t`Open Browser`} side="inline-end">
+          <button
+            type="button"
+            aria-label={t`Open Browser`}
+            onClick={() => void openBrowser()}
+            className={buttonVariants({
+              variant: "ghost",
+              size: "icon-lg",
+              className: "app-no-drag text-muted-foreground",
+            })}
+          >
+            <Globe strokeWidth={1.75} />
+          </button>
+        </IconTooltip>
+      ) : null}
     </nav>
   );
 }
