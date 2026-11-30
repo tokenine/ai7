@@ -1,12 +1,9 @@
 import { useLingui } from "@lingui/react/macro";
 import type { Bot } from "@rakazo/contracts";
 import { Button, Popover, PopoverContent, PopoverTrigger } from "@rakazo/ui-web";
-<<<<<<< HEAD
 import { Bell, PanelLeft, PanelLeftClose, Plus, Search } from "lucide-react";
 import type { ComponentProps } from "react";
-=======
 import { Bell, Globe, PanelLeft, PanelLeftClose, Plus, Search } from "lucide-react";
->>>>>>> 4b8d67736 (feat(web): Open Browser button in the sidebar header icon row)
 import { IconTooltip } from "../../../components/IconTooltip";
 import { WindowChrome } from "../../../components/WindowChrome";
 import { desktopBridge, windowChromeKind } from "../../../lib/platform/desktop";
