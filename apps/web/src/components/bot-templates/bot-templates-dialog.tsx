@@ -22,10 +22,13 @@ import {
   ChevronDown,
   ChevronLeft,
   Clock,
-  GitPullRequest,
   Inbox,
   LayoutTemplate,
+  Megaphone,
+  Palette,
+  PenLine,
   ScrollText,
+  ScanSearch,
   Sun,
   Telescope,
   X,
@@ -40,8 +43,11 @@ import { useBotTemplateCopy } from "./bot-template-copy";
 const ICONS: Record<string, LucideIcon> = {
   "morning-briefing": Sun,
   "inbox-triage": Inbox,
-  "pr-reviewer": GitPullRequest,
   "topic-watch": Telescope,
+  "ads-market-scout": ScanSearch,
+  "ads-content-writer": PenLine,
+  "ads-creative": Palette,
+  "ads-launcher": Megaphone,
 };
 
 function TemplateIcon({ id, large = false }: { id: string; large?: boolean }) {
