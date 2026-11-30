@@ -14,6 +14,7 @@ const SYMBOLS: Record<string, TemplateSymbol> = {
   "ads-content-writer": { ios: "text.bubble", android: "chatbubble-ellipses-outline" },
   "ads-creative": { ios: "paintpalette", android: "color-palette-outline" },
   "ads-launcher": { ios: "megaphone", android: "megaphone-outline" },
+  domecloud: { ios: "desktopcomputer", android: "server-outline" },
 };
 
 /** The mark for bot templates as a whole. */
