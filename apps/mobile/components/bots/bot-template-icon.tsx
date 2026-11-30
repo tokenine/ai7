@@ -25,6 +25,7 @@ const SYMBOLS: Record<string, TemplateSymbol> = {
   "deck-builder": { ios: "play.rectangle", android: "easel-outline" },
   "morning-markets": { ios: "chart.line.uptrend.xyaxis", android: "trending-up-outline" },
   "company-wiki": { ios: "books.vertical", android: "library-outline" },
+  "tiktok-cat": { ios: "pawprint", android: "paw-outline" },
 };
 
 /** The mark for bot templates as a whole. */
