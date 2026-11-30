@@ -127,7 +127,7 @@ describe("this computer's screen on the desktop app's own server", () => {
           HOST_COMPUTER_DEVICE_ID,
         ),
       ),
-    ).rejects.toThrow("Only screen control");
+    ).rejects.toThrow("Only screen and browser control reach this computer this way");
   });
 
   it("refuses the screen once bots stop running on this computer", async () => {
