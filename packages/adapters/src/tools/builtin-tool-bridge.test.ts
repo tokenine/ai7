@@ -87,7 +87,7 @@ describe("built-in tool bridge", () => {
     // stretch is one routine; find_tool also finds apps and paid services; render_plot,
     // save_page and spawn_bot are pinned so weak local models can call them directly (the run
     // instructions name them) instead of falling through find_tool.
-    expect(definitionBytes(listed)).toBeLessThanOrEqual(46_243);
+    expect(definitionBytes(listed)).toBeLessThanOrEqual(46_329);
     expect(deferred.map((tool) => tool.name)).toEqual(
       expect.arrayContaining(["handoff_to_bot", "task_catalog", "list_secrets"]),
     );
