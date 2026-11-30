@@ -15,6 +15,16 @@ const SYMBOLS: Record<string, TemplateSymbol> = {
   "ads-creative": { ios: "paintpalette", android: "color-palette-outline" },
   "ads-launcher": { ios: "megaphone", android: "megaphone-outline" },
   domecloud: { ios: "desktopcomputer", android: "server-outline" },
+  "meeting-notes": { ios: "doc.text", android: "document-text-outline" },
+  "task-chaser": { ios: "bell.badge", android: "notifications-outline" },
+  "doc-reader": { ios: "doc.text.magnifyingglass", android: "document-attach-outline" },
+  "excel-report": { ios: "tablecells", android: "grid-outline" },
+  "email-drafter": { ios: "envelope", android: "mail-outline" },
+  "quotation-maker": { ios: "doc.plaintext", android: "receipt-outline" },
+  "hr-buddy": { ios: "graduationcap", android: "school-outline" },
+  "deck-builder": { ios: "play.rectangle", android: "easel-outline" },
+  "morning-markets": { ios: "chart.line.uptrend.xyaxis", android: "trending-up-outline" },
+  "company-wiki": { ios: "books.vertical", android: "library-outline" },
 };
 
 /** The mark for bot templates as a whole. */
