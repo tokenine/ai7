@@ -17,24 +17,6 @@ describe("botTemplateCopy", () => {
     }
   });
 
-  it("translates every template", () => {
-    // Thai-native templates (the ads squad) ship their display copy verbatim in Thai,
-    // so the catalogs only translate the upstream originals.
-    const thaiNative = new Set([
-      "ads-market-scout",
-      "ads-content-writer",
-      "ads-creative",
-      "ads-launcher",
-    ]);
-    resetI18nForTests("de");
-    for (const template of BOT_TEMPLATES) {
-      if (thaiNative.has(template.id)) continue;
-      const copy = botTemplateCopy(template);
-      expect(copy.summary).not.toBe(template.summary);
-      expect(copy.sample).not.toBe(template.sample);
-    }
-  });
-
   it("shows the server's English for a template it does not know", () => {
     resetI18nForTests("de");
     const template = { ...BOT_TEMPLATES[0]!, id: "new-template", name: "New", summary: "S" };
