@@ -29,6 +29,7 @@ import {
   Palette,
   PenLine,
   ScrollText,
+  Server,
   ScanSearch,
   Sun,
   Telescope,
@@ -49,6 +50,7 @@ const ICONS: Record<string, LucideIcon> = {
   "ads-content-writer": PenLine,
   "ads-creative": Palette,
   "ads-launcher": Megaphone,
+  domecloud: Server,
 };
 
 function TemplateIcon({ id, large = false }: { id: string; large?: boolean }) {
