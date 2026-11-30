@@ -75,7 +75,8 @@ Looks good. Suggested review: approve.`,
 Nothing new on battery recycling.`,
         };
       default:
-        return template;
+        // Thai-native templates (the ads squad) have no case here; serve their server copy.
+        return { name: template.name, summary: template.summary, sample: template.sample };
     }
   };
 }

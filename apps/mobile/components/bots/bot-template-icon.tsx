@@ -9,8 +9,11 @@ type TemplateSymbol = { ios: string; android: ComponentProps<typeof Ionicons>["n
 const SYMBOLS: Record<string, TemplateSymbol> = {
   "morning-briefing": { ios: "sun.max", android: "sunny-outline" },
   "inbox-triage": { ios: "tray", android: "file-tray-outline" },
-  "pr-reviewer": { ios: "arrow.triangle.pull", android: "git-pull-request-outline" },
   "topic-watch": { ios: "binoculars", android: "telescope-outline" },
+  "ads-market-scout": { ios: "magnifyingglass", android: "search" },
+  "ads-content-writer": { ios: "text.bubble", android: "chatbubble-ellipses-outline" },
+  "ads-creative": { ios: "paintpalette", android: "color-palette-outline" },
+  "ads-launcher": { ios: "megaphone", android: "megaphone-outline" },
 };
 
 /** The mark for bot templates as a whole. */

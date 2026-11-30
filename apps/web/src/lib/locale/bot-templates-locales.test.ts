@@ -53,10 +53,14 @@ describe("bot template translations", () => {
   });
 
   it("translates the server's English for every template", () => {
+    // Thai-native templates (the ads squad) ship their display copy verbatim in Thai,
+    // so only the upstream originals are expected in the catalogs.
+    const catalogTranslated = new Set(["morning-briefing", "inbox-triage", "topic-watch"]);
     const ids = new Set(catalog("en").map((entry) => entry.id));
-    const missing = BOT_TEMPLATES.flatMap((template) =>
-      [template.name, template.summary, template.sample ?? ""].filter((text) => !ids.has(text)),
-    );
+    const missing = BOT_TEMPLATES.filter((template) => catalogTranslated.has(template.id))
+      .flatMap((template) =>
+        [template.name, template.summary, template.sample ?? ""].filter((text) => !ids.has(text)),
+      );
     expect(missing).toEqual([]);
   });
 });
