@@ -2,33 +2,33 @@ import type { BotTemplate, ConnectionCatalogItem } from "@rakazo/contracts";
 import { matchConnectedAppCatalog } from "../integrations/app-connect.js";
 
 /**
- * Reviewed, ready-made bots, written Thai-first for this deployment: bot-facing content
- * (instructions, skills, routines) is Thai, and the templates' display copy is translated
- * through the locale catalogs like upstream. Skill names stay English because routine
- * skill mentions (`@Name`) only parse ASCII names. Bump a template's `version` whenever
- * any of its content changes: a create from an older preview is refused, so what was
- * shown is what gets made.
+ * Reviewed, ready-made bots, written Thai-first for this deployment: every template's
+ * display copy (name, summary, sample) and bot-facing content (instructions, skills,
+ * routines) is Thai, served verbatim regardless of the app's UI language. Skill names
+ * stay English because routine skill mentions (`@Name`) only parse ASCII names. Bump a
+ * template's `version` whenever any of its content changes: a create from an older
+ * preview is refused, so what was shown is what gets made.
  */
 export const BOT_TEMPLATES: readonly BotTemplate[] = [
   {
     id: "morning-briefing",
-    version: 1,
-    name: "Morning briefing",
-    summary: "Your day at a glance, every weekday morning",
+    version: 2,
+    name: "สรุปเช้า",
+    summary: "สรุปวันของคุณทุกเช้าวันธรรมดา ตื่นมาอ่านจบในหนึ่งเดียว",
     sample: [
-      "**Thursday**",
+      "**พฤหัสบดี**",
       "",
-      "**Calendar**",
-      "- 10:00 Design review, moved to 11:30",
-      "- 14:00 Call with Dana",
+      "**ปฏิทิน**",
+      "- 10:00 รีวิวดีไซน์ ย้ายเป็น 11:30",
+      "- 14:00 โทรคุยกับดา",
       "",
-      "**Needs you**",
-      "- Alex asked for the Q4 numbers by noon",
-      "- A contract is waiting for your signature",
+      "**รอคุณตัดสินใจ**",
+      "- Alex ขอตัวเลข Q4 ภายในเที่ยง",
+      "- สัญญารอลงนามอยู่หนึ่งฉบับ",
       "",
-      "**Worth knowing**",
-      "- Light rain after 4pm",
-      "- Two stories on the topics you follow",
+      "**ควรรู้**",
+      "- ฝนเบา ๆ หลัง 16:00",
+      "- สองข่าวจากหัวข้อที่คุณติดตาม",
     ].join("\n"),
     description: "สรุปประจำวัน",
     instructions: [
@@ -69,20 +69,20 @@ export const BOT_TEMPLATES: readonly BotTemplate[] = [
   },
   {
     id: "inbox-triage",
-    version: 1,
-    name: "Inbox triage",
-    summary: "Sorts new email and drafts the replies",
+    version: 2,
+    name: "คัดอีเมล",
+    summary: "คัดเมลใหม่เป็นกลุ่ม พร้อมร่างตอบทุกฉบับที่ต้องตอบ",
     sample: [
-      "**12 new since 8:00**",
+      "**ใหม่ 12 ฉบับตั้งแต่ 8:00**",
       "",
-      "**Reply needed**",
-      '1. Priya wants to move Friday\'s review. Draft: "Friday works if we start at 2."',
-      "2. Your card expires on the 30th. Draft ready.",
-      "3. Sam asked about the API limits. Draft ready.",
+      "**ต้องตอบ**",
+      '1. พรียาขอเลื่อนรีวิววันศุกร์ ร่าง: "ศุกร์เริ่ม 14:00 ได้"',
+      "2. บัตรจะหมดอายุวันที่ 30 ร่างพร้อม",
+      "3. Sam ถามเรื่องลิมิต API ร่างพร้อม",
       "",
-      "**For your information**: a shipping update and a calendar change",
+      "**ไว้รู้ไว้**: อัปเดตการจัดส่ง 1 ฉบับ และปฏิทินเปลี่ยน 1 รายการ",
       "",
-      "**Low priority**: 7 newsletters and notifications",
+      "**ต่ำความสำคัญ**: newsletter และแจ้งเตือน 7 ฉบับ",
     ].join("\n"),
     description: "คัดอีเมล",
     instructions: [
@@ -123,20 +123,20 @@ export const BOT_TEMPLATES: readonly BotTemplate[] = [
   },
   {
     id: "topic-watch",
-    version: 1,
-    name: "Topic watch",
-    summary: "A weekly digest of what changed on topics you follow",
+    version: 2,
+    name: "ติดตามหัวข้อ",
+    summary: "สรุปรายสัปดาห์ว่าหัวข้อและเว็บที่ติดตามมีอะไรเปลี่ยน",
     sample: [
-      "**This week**",
+      "**สัปดาห์นี้**",
       "",
-      "**Open-source AI agents**",
-      "- A major release adds scheduled tasks (3 days ago)",
-      "- Two new comparisons; both call memory the main gap",
+      "**AI agent โอเพนซอร์ส**",
+      "- release ใหญ่เพิ่มงานตามเวลา (3 วันก่อน)",
+      "- บทเปรียบเทียบใหม่ 2 ชิ้น ชี้ตรงกันว่า memory ยังเป็นช่องโหว่",
       "",
       "**competitor.example**",
-      "- Pricing: the Team plan went from $20 to $25 per seat",
+      "- ราคา: แผน Team ขึ้นจาก $20 เป็น $25 ต่อที่นั่ง",
       "",
-      "Nothing new on battery recycling.",
+      "หัวข้อแบตเตอรี่รีไซเคิลไม่มีอะไรใหม่",
     ].join("\n"),
     description: "สรุปรายสัปดาห์",
     instructions: [
