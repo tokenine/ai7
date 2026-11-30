@@ -18,6 +18,7 @@ import { useQuery } from "@tanstack/react-query";
 import type { LucideIcon } from "lucide-react";
 import {
   Bot as BotIcon,
+  Cat,
   Check,
   ChevronDown,
   ChevronLeft,
@@ -70,6 +71,7 @@ const ICONS: Record<string, LucideIcon> = {
   "deck-builder": Presentation,
   "morning-markets": TrendingUp,
   "company-wiki": BookOpen,
+  "tiktok-cat": Cat,
 };
 
 function TemplateIcon({ id, large = false }: { id: string; large?: boolean }) {
