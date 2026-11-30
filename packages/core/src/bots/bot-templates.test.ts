@@ -13,7 +13,7 @@ describe("bot templates", () => {
     }
     const ids = BOT_TEMPLATES.map((template) => template.id);
     expect(new Set(ids).size).toBe(ids.length);
-    expect(findBotTemplate("morning-briefing")?.name).toBe("Morning briefing");
+    expect(findBotTemplate("morning-briefing")?.name).toBe("สรุปเช้า");
     expect(findBotTemplate("missing")).toBeUndefined();
   });
 
