@@ -20,6 +20,7 @@ import type { LucideIcon } from "lucide-react";
 import {
   ArrowLeft,
   Bot as BotIcon,
+  Cat,
   Check,
   ChevronDown,
   Clock,
@@ -71,6 +72,7 @@ const ICONS: Record<string, LucideIcon> = {
   "deck-builder": Presentation,
   "morning-markets": TrendingUp,
   "company-wiki": BookOpen,
+  "tiktok-cat": Cat,
 };
 
 function TemplateIcon({ id, large = false }: { id: string; large?: boolean }) {
