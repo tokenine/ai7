@@ -5,7 +5,7 @@ services:
   api:
     ports: !override
       - "127.0.0.1:3101:3100"
-    mem_limit: 1g
+    mem_limit: 1536m
   worker:
     mem_limit: 1g
   web:
