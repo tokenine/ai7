@@ -3,6 +3,7 @@ export const NL_MESSAGES: Record<string, string> = {
   "Check for Updates…": "Zoek naar updates…",
   "Computer Access…": "Computertoegang…",
   "Revoke Local Computer Access": "Toegang tot lokale computer intrekken",
+  "Change Ai7 Server…": "Ai7-server wijzigen…",
   "Change Rakazo Server…": "Rakazo-server wijzigen…",
   "Switch Server": "Server wisselen",
   "Add Server…": "Server toevoegen…",
@@ -10,6 +11,7 @@ export const NL_MESSAGES: Record<string, string> = {
   "Hide Others": "Verberg andere",
   "Show All": "Toon alles",
   "Quick Ask": "Snel iets vragen",
+  "Open Ai7": "Ai7 openen",
   "Open Rakazo": "Rakazo openen",
   "Recent Bots": "Recente bots",
   "{name}, unread": "{name}, ongelezen",
@@ -47,13 +49,13 @@ export const NL_MESSAGES: Record<string, string> = {
   "Checking for Updates…": "Zoeken naar updates…",
   "Downloading Update…": "Update downloaden…",
   "Restart to Update…": "Herstart om bij te werken…",
-  "Downloading Rakazo {version}…": "Rakazo {version} downloaden…",
-  "Rakazo {version} is ready to install.": "Rakazo {version} is klaar om te installeren.",
+  "Downloading Ai7 {version}…": "Ai7 {version} downloaden…",
+  "Ai7 {version} is ready to install.": "Ai7 {version} is klaar om te installeren.",
   Restart: "Herstart",
   Later: "Later",
   "Could not install the update.": "De update kon niet worden geïnstalleerd.",
   "Could not check for updates.": "Er kon niet worden gezocht naar updates.",
-  "Rakazo is up to date.": "Rakazo is up-to-date.",
+  "Ai7 is up to date.": "Ai7 is up-to-date.",
   "Version {version}": "Versie {version}",
   "Automatic updates are turned off for this install.":
     "Automatische updates zijn uitgeschakeld voor deze installatie.",
@@ -61,11 +63,11 @@ export const NL_MESSAGES: Record<string, string> = {
     "Automatische updates werken alleen in een geïnstalleerde versie.",
   "No desktop releases are published for this build yet.":
     "Er zijn nog geen desktopversies gepubliceerd voor deze build.",
-  "Move Rakazo to Applications to install updates.":
-    "Verplaats Rakazo naar Apps om updates te installeren.",
+  "Move Ai7 to Applications to install updates.":
+    "Verplaats Ai7 naar Apps om updates te installeren.",
   "Free up disk space to install updates.": "Maak schijfruimte vrij om updates te installeren.",
-  "This update could not be verified. Reinstall Rakazo from a trusted download.":
-    "Deze update kon niet worden geverifieerd. Installeer Rakazo opnieuw vanaf een vertrouwde download.",
+  "This update could not be verified. Reinstall Ai7 from a trusted download.":
+    "Deze update kon niet worden geverifieerd. Installeer Ai7 opnieuw vanaf een vertrouwde download.",
   "The update could not be completed. Try again later.":
     "De update kon niet worden voltooid. Probeer het later opnieuw.",
   "Could not reach the update server.": "De updateserver is niet bereikbaar.",
@@ -86,14 +88,14 @@ export const NL_MESSAGES: Record<string, string> = {
     "Er loopt al een inlogpoging. Annuleer die en probeer het opnieuw.",
   "Could not open browser sign-in. Close other sign-in attempts and retry.":
     "Inloggen via de browser kon niet worden geopend. Sluit andere inlogpogingen en probeer het opnieuw.",
-  "Sign-in callback rejected. Return to Rakazo to retry.":
-    "Het inlogantwoord is geweigerd. Ga terug naar Rakazo om het opnieuw te proberen.",
-  "You can close this tab and return to Rakazo.":
-    "Je kunt dit tabblad sluiten en teruggaan naar Rakazo.",
-  "Set up Rakazo": "Rakazo instellen",
-  "Quit Rakazo": "Stop Rakazo",
-  "Welcome to Rakazo": "Welkom bij Rakazo",
-  "Choose where Rakazo runs.": "Kies waar Rakazo draait.",
+  "Sign-in callback rejected. Return to Ai7 to retry.":
+    "Het inlogantwoord is geweigerd. Ga terug naar Ai7 om het opnieuw te proberen.",
+  "You can close this tab and return to Ai7.":
+    "Je kunt dit tabblad sluiten en teruggaan naar Ai7.",
+  "Set up Ai7": "Ai7 instellen",
+  "Quit Ai7": "Stop Ai7",
+  "Welcome to Ai7": "Welkom bij Ai7",
+  "Choose where Ai7 runs.": "Kies waar Ai7 draait.",
   Instance: "Instantie",
   "This computer": "Deze computer",
   "Existing instance": "Bestaande instantie",
@@ -106,15 +108,15 @@ export const NL_MESSAGES: Record<string, string> = {
   Continue: "Doorgaan",
   Retry: "Opnieuw proberen",
   "Getting ready…": "Voorbereiden…",
-  "Downloading Rakazo…": "Rakazo downloaden…",
-  "Starting Rakazo…": "Rakazo starten…",
+  "Downloading Ai7…": "Ai7 downloaden…",
+  "Starting Ai7…": "Ai7 starten…",
   "Almost ready…": "Bijna klaar…",
-  "Rakazo is ready.": "Rakazo is klaar.",
+  "Ai7 is ready.": "Ai7 is klaar.",
   "{size} downloaded": "{size} gedownload",
   "{done} of {total}": "{done} van {total}",
   "Connecting…": "Verbinden…",
   "Checking…": "Controleren…",
-  "Rakazo answered at {url}.": "Rakazo antwoordde op {url}.",
+  "Ai7 answered at {url}.": "Ai7 antwoordde op {url}.",
   "Enter a server address first.": "Voer eerst een serveradres in.",
   "Could not save that address.": "Dat adres kon niet worden bewaard.",
   "Could not save that address. Try again.":
@@ -126,17 +128,17 @@ export const NL_MESSAGES: Record<string, string> = {
   "Could not run the connection check. Try again.":
     "De verbindingscontrole kon niet worden uitgevoerd. Probeer het opnieuw.",
   "Setup bridge unavailable.": "De installatiebrug is niet beschikbaar.",
-  "Setup could not start. Quit Rakazo and try again.":
-    "De installatie kon niet starten. Stop Rakazo en probeer het opnieuw.",
+  "Setup could not start. Quit Ai7 and try again.":
+    "De installatie kon niet starten. Stop Ai7 en probeer het opnieuw.",
   "Enter a server address.": "Voer een serveradres in.",
   "Enter a valid http:// or https:// address.": "Voer een geldig http://- of https://-adres in.",
   "Enter a valid server address. Public servers require HTTPS; a new local instance must use localhost.":
     "Voer een geldig serveradres in. Openbare servers vereisen HTTPS; een nieuwe lokale instantie moet localhost gebruiken.",
   "Invalid custom headers": "Ongeldige aangepaste headers",
-  "That address redirects elsewhere. Enter the final Rakazo server address.":
-    "Dat adres verwijst door naar een andere plek. Voer het uiteindelijke adres van de Rakazo-server in.",
-  "That address did not respond like a Rakazo server.":
-    "Dat adres antwoordde niet als een Rakazo-server.",
+  "That address redirects elsewhere. Enter the final Ai7 server address.":
+    "Dat adres verwijst door naar een andere plek. Voer het uiteindelijke adres van de Ai7-server in.",
+  "That address did not respond like a Ai7 server.":
+    "Dat adres antwoordde niet als een Ai7-server.",
   "The server answered with HTTP {status}.": "De server antwoordde met HTTP {status}.",
   "Timed out reaching that address.": "Time-out bij het bereiken van dat adres.",
   "Nothing is listening at that address yet.": "Er luistert nog niets op dat adres.",
@@ -162,8 +164,8 @@ export const NL_MESSAGES: Record<string, string> = {
     "De installatie kon niet worden bewaard. De vorige instantie is hersteld.",
   "Connected, but could not save setup for the next launch. Try Continue again.":
     "Verbonden, maar de installatie kon niet worden bewaard voor de volgende start. Klik nogmaals op Doorgaan.",
-  "The app-managed Rakazo services are not ready. Retry setup.":
-    "De Rakazo-services die de app beheert, zijn niet klaar. Start de installatie opnieuw.",
+  "The app-managed Ai7 services are not ready. Retry setup.":
+    "De Ai7-services die de app beheert, zijn niet klaar. Start de installatie opnieuw.",
   "Docker is installed, but Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin.":
     "Docker is geïnstalleerd, maar Docker Compose ontbreekt. Installeer Docker Desktop of de docker-compose-plugin.",
   "Could not check Docker Compose. Check the output below, then retry.":
@@ -184,10 +186,10 @@ export const NL_MESSAGES: Record<string, string> = {
     "Docker reageert niet meer. Start Docker en probeer het opnieuw.",
   "Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin, then retry.":
     "Docker Compose ontbreekt. Installeer Docker Desktop of de docker-compose-plugin en probeer het opnieuw.",
-  "Downloading Rakazo images failed. Check the output below, then retry.":
-    "Het downloaden van de Rakazo-images is mislukt. Bekijk de uitvoer hieronder en probeer het opnieuw.",
-  "Rakazo services did not start. Check the output below, then retry.":
-    "De Rakazo-services zijn niet gestart. Bekijk de uitvoer hieronder en probeer het opnieuw.",
+  "Downloading Ai7 images failed. Check the output below, then retry.":
+    "Het downloaden van de Ai7-images is mislukt. Bekijk de uitvoer hieronder en probeer het opnieuw.",
+  "Ai7 services did not start. Check the output below, then retry.":
+    "De Ai7-services zijn niet gestart. Bekijk de uitvoer hieronder en probeer het opnieuw.",
   "The stack started but the web app did not answer. Retry, and check the output below.":
     "De stack is gestart, maar de web-app reageerde niet. Probeer het opnieuw en bekijk de uitvoer hieronder.",
   "Could not prepare the local stack. Retry.":
@@ -213,15 +215,15 @@ export const NL_MESSAGES: Record<string, string> = {
   "Chat Details": "Chatdetails",
   Help: "Help",
   "Keyboard Shortcuts": "Sneltoetsen",
-  "Downloading Rakazo failed. Check the internet connection, then retry.":
-    "Rakazo downloaden is mislukt. Controleer de internetverbinding en probeer het opnieuw.",
+  "Downloading Ai7 failed. Check the internet connection, then retry.":
+    "Ai7 downloaden is mislukt. Controleer de internetverbinding en probeer het opnieuw.",
   "Could not move your data from Docker. Check the output below, then retry.":
     "Je gegevens konden niet uit Docker worden overgezet. Bekijk de uitvoer hieronder en probeer het opnieuw.",
   "The computer runtime already running is too old. Update or quit it, then retry.":
     "De computerruntime die al draait is te oud. Werk hem bij of sluit hem af en probeer het opnieuw.",
-  "Your Rakazo data is in a different computer runtime. Quit the one running, then retry.":
-    "Je Rakazo-gegevens staan in een andere computerruntime. Sluit de runtime die draait af en probeer het opnieuw.",
-  "Run Rakazo without Docker?": "Rakazo zonder Docker gebruiken?",
+  "Your Ai7 data is in a different computer runtime. Quit the one running, then retry.":
+    "Je Ai7-gegevens staan in een andere computerruntime. Sluit de runtime die draait af en probeer het opnieuw.",
+  "Run Ai7 without Docker?": "Ai7 zonder Docker gebruiken?",
   "Your bots and data move over. Docker is stopped, not removed.":
     "Je bots en gegevens gaan mee. Docker wordt gestopt, niet verwijderd.",
   Move: "Overzetten",
@@ -230,12 +232,12 @@ export const NL_MESSAGES: Record<string, string> = {
   "Your data stays on this computer.": "Je gegevens blijven op deze computer.",
   "Connect to a server you or your team already run.":
     "Maak verbinding met een server die jij of je team al draait.",
-  "Rakazo needs Docker Desktop to run on this computer.":
-    "Rakazo heeft Docker Desktop nodig om op deze computer te draaien.",
-  "Rakazo needs Docker to run on this computer.":
-    "Rakazo heeft Docker nodig om op deze computer te draaien.",
-  "Docker Desktop is a free app that runs Rakazo in the background. Install it and open it once.":
-    "Docker Desktop is een gratis app die Rakazo op de achtergrond draait. Installeer en open het één keer.",
+  "Ai7 needs Docker Desktop to run on this computer.":
+    "Ai7 heeft Docker Desktop nodig om op deze computer te draaien.",
+  "Ai7 needs Docker to run on this computer.":
+    "Ai7 heeft Docker nodig om op deze computer te draaien.",
+  "Docker Desktop is a free app that runs Ai7 in the background. Install it and open it once.":
+    "Docker Desktop is een gratis app die Ai7 op de achtergrond draait. Installeer en open het één keer.",
   "Install Docker Engine and start it.": "Installeer Docker Engine en start het.",
   "Download Docker Desktop": "Docker Desktop downloaden",
   "Install Docker": "Docker installeren",
@@ -244,19 +246,19 @@ export const NL_MESSAGES: Record<string, string> = {
   "Starting {app}…": "{app} wordt gestart…",
   "Docker is installed but not running. Start the Docker service to continue.":
     "Docker is geïnstalleerd maar draait niet. Start de Docker-service om door te gaan.",
-  "Rakazo stopped unexpectedly.": "Rakazo is onverwacht gestopt.",
+  "Ai7 stopped unexpectedly.": "Ai7 is onverwacht gestopt.",
   Reload: "Opnieuw laden",
   "Mac app control": "Mac-appbediening",
   "Set up Mac app control": "Mac-appbediening instellen",
-  "Commands already work. To use apps, allow Accessibility and Screen Recording for Rakazo in System Settings, then restart Rakazo.":
-    "Opdrachten werken al. Geef Rakazo toestemming voor Toegankelijkheid en Schermopname in Systeeminstellingen om apps te gebruiken en start Rakazo daarna opnieuw.",
+  "Commands already work. To use apps, allow Accessibility and Screen Recording for Ai7 in System Settings, then restart Ai7.":
+    "Opdrachten werken al. Geef Ai7 toestemming voor Toegankelijkheid en Schermopname in Systeeminstellingen om apps te gebruiken en start Ai7 daarna opnieuw.",
   "Open System Settings": "Systeeminstellingen openen",
-  "Restart Rakazo": "Rakazo opnieuw starten",
+  "Restart Ai7": "Ai7 opnieuw starten",
   "Not Now": "Niet nu",
-  "Restart Rakazo to finish setup": "Start Rakazo opnieuw om de configuratie te voltooien",
+  "Restart Ai7 to finish setup": "Start Ai7 opnieuw om de configuratie te voltooien",
   // Page apps
   "Keep on Top": "Altijd bovenop",
-  "Open in Rakazo": "Open in Rakazo",
+  "Open in Ai7": "Open in Ai7",
   "Uninstall…": "Verwijder…",
   "Uninstall {name}?": "{name} verwijderen?",
   Uninstall: "Verwijder",

@@ -234,7 +234,7 @@ async function probeServer(
         ok: false,
         status: response.status,
         url,
-        error: t("That address redirects elsewhere. Enter the final Rakazo server address."),
+        error: t("That address redirects elsewhere. Enter the final Ai7 server address."),
       };
     }
     if (!response.ok) {
@@ -251,7 +251,7 @@ async function probeServer(
         ok: false,
         status: response.status,
         url,
-        error: t("That address did not respond like a Rakazo server."),
+        error: t("That address did not respond like a Ai7 server."),
       };
     }
     return {
@@ -280,7 +280,7 @@ async function offerDockerMove(userStackDir: string): Promise<StackChoice> {
     return "docker";
   const options: Electron.MessageBoxOptions = {
     type: "question",
-    message: t("Run Rakazo without Docker?"),
+    message: t("Run Ai7 without Docker?"),
     detail: t("Your bots and data move over. Docker is stopped, not removed."),
     buttons: [t("Move"), t("Keep Docker")],
     defaultId: 0,
@@ -572,7 +572,7 @@ function reopenAppWindow(focusComposer = false, afterOpen?: (win: BrowserWindow)
 }
 // A duplicate launch could overwrite host-computer pairing and restart the running app's stack.
 // Dev convenience: isolate the dev instance's userData (and single-instance
-// lock) so `electron .` can run beside an installed Rakazo.
+// lock) so `electron .` can run beside an installed Ai7.
 if (!app.isPackaged && process.env.RAKAZO_DEV_USERDATA) {
   app.setPath("userData", process.env.RAKAZO_DEV_USERDATA);
 }
@@ -629,16 +629,16 @@ app.whenReady().then(async () => {
         type: "info",
         title: t("Mac app control"),
         message: readyForRestart
-          ? t("Restart Rakazo to finish setup")
+          ? t("Restart Ai7 to finish setup")
           : t("Set up Mac app control"),
         detail: readyForRestart
           ? undefined
           : t(
-              "Commands already work. To use apps, allow Accessibility and Screen Recording for Rakazo in System Settings, then restart Rakazo.",
+              "Commands already work. To use apps, allow Accessibility and Screen Recording for Ai7 in System Settings, then restart Ai7.",
             ),
         buttons: readyForRestart
-          ? [t("Restart Rakazo"), t("Not Now")]
-          : [t("Open System Settings"), t("Restart Rakazo"), t("Not Now")],
+          ? [t("Restart Ai7"), t("Not Now")]
+          : [t("Open System Settings"), t("Restart Ai7"), t("Not Now")],
         defaultId: 0,
         cancelId: readyForRestart ? 1 : 2,
         noLink: true,
