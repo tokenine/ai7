@@ -1,9 +1,9 @@
 {
   "name": "@rakazo/desktop",
-  "productName": "Rakazo",
-  "version": "0.25.0",
+  "productName": "Ai7",
+  "version": "0.20.0",
   "author": {
-    "name": "Rakazo"
+    "name": "Ai7"
   },
   "license": "Apache-2.0",
   "type": "module",
@@ -45,7 +45,7 @@
     "appId": "dev.rakazo.desktop",
     "protocols": [
       {
-        "name": "Rakazo",
+        "name": "Ai7",
         "schemes": [
           "rakazo"
         ]
@@ -88,8 +88,8 @@
       "entitlements": "assets/entitlements.mac.plist",
       "entitlementsInherit": "assets/entitlements.mac.plist",
       "extendInfo": {
-        "NSMicrophoneUsageDescription": "Rakazo uses the microphone for dictation and voice calls with your bots.",
-        "NSSpeechRecognitionUsageDescription": "Rakazo turns what you say into text for dictation and voice calls with your bots."
+        "NSMicrophoneUsageDescription": "Ai7 uses the microphone for dictation and voice calls with your bots.",
+        "NSSpeechRecognitionUsageDescription": "Ai7 turns what you say into text for dictation and voice calls with your bots."
       },
       "extraResources": [
         {
@@ -178,8 +178,8 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "elie222",
-        "repo": "rakazo"
+        "owner": "tokenine",
+        "repo": "ai7"
       }
     ]
   }
