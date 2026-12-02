@@ -144,7 +144,7 @@ export function AuthPage({
     ) : presented && mode === "in" ? (
       <Trans>Welcome back</Trans>
     ) : mode === "in" ? (
-      <Trans>Sign in to Rakazo</Trans>
+      <Trans>Sign in to Ai7</Trans>
     ) : mode === "up" ? (
       <Trans>Create your account</Trans>
     ) : (

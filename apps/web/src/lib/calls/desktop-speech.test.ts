@@ -152,7 +152,7 @@ describe("Dictation on the desktop app", () => {
     desktop.emit({ session: desktop.session(), type: "error", error: "not-allowed" });
     expect(dictation.state.permissionDenied).toBe(true);
     expect(dictation.state.error).toBe(
-      "Allow Rakazo to use Speech Recognition and the microphone in System Settings.",
+      "Allow Ai7 to use Speech Recognition and the microphone in System Settings.",
     );
   });
 });

@@ -24,7 +24,7 @@ describe("pageAppMenu", () => {
     expect(appMenu).toEqual([
       "about",
       "separator",
-      "Open in Rakazo",
+      "Open in Ai7",
       "Uninstall…",
       "separator",
       "quit",

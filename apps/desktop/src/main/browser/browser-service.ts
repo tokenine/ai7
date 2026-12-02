@@ -112,7 +112,7 @@ export function openBrowserWindow(): void {
     minWidth: 720,
     minHeight: 480,
     show: false,
-    title: "Rakazo Browser",
+    title: "Ai7 Browser",
     backgroundColor: "#111415",
     webPreferences: {
       preload: join(distDir, "browser-chrome-preload.cjs"),

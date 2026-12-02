@@ -103,7 +103,7 @@ export function InvitePage() {
         }}
       >
         <Button type="submit" size="xl" className={submitClass}>
-          {state.kind === "invalid" ? <Trans>Open Rakazo</Trans> : <Trans>Retry</Trans>}
+          {state.kind === "invalid" ? <Trans>Open Ai7</Trans> : <Trans>Retry</Trans>}
         </Button>
       </AuthFrame>
     );
