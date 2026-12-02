@@ -350,8 +350,8 @@ export function createPageAppInstaller(options: {
   }
 
   /**
-   * Makes each installed app again from this Rakazo when it was made from another version, so
-   * apps get Rakazo's fixes. An app that is running is left for the next start.
+   * Makes each installed app again from this Ai7 when it was made from another version, so
+   * apps get Ai7's fixes. An app that is running is left for the next start.
    */
   async function refresh() {
     await exclusive(async () => {

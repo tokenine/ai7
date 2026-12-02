@@ -3,12 +3,12 @@ export const JA_MESSAGES: Record<string, string> = {
   "Check for Updates…": "アップデートを確認…",
   "Computer Access…": "コンピュータへのアクセス…",
   "Revoke Local Computer Access": "ローカルコンピュータへのアクセスを取り消す",
-  "Change Rakazo Server…": "Rakazoサーバを変更…",
+  "Change Ai7 Server…": "Ai7サーバを変更…",
   "Hide {name}": "{name}を非表示",
   "Hide Others": "ほかを非表示",
   "Show All": "すべてを表示",
   "Quick Ask": "すぐに質問",
-  "Open Rakazo": "Rakazoを開く",
+  "Open Ai7": "Ai7を開く",
   "1 unread chat": "未読のチャットが1件",
   "{count} unread chats": "未読のチャットが{count}件",
   "Quit {name}": "{name}を終了",
@@ -43,13 +43,13 @@ export const JA_MESSAGES: Record<string, string> = {
   "Checking for Updates…": "アップデートを確認中…",
   "Downloading Update…": "アップデートをダウンロード中…",
   "Restart to Update…": "再起動してアップデート…",
-  "Downloading Rakazo {version}…": "Rakazo {version}をダウンロード中…",
-  "Rakazo {version} is ready to install.": "Rakazo {version}をインストールする準備ができました。",
+  "Downloading Ai7 {version}…": "Ai7 {version}をダウンロード中…",
+  "Ai7 {version} is ready to install.": "Ai7 {version}をインストールする準備ができました。",
   Restart: "再起動",
   Later: "あとで",
   "Could not install the update.": "アップデートをインストールできませんでした。",
   "Could not check for updates.": "アップデートを確認できませんでした。",
-  "Rakazo is up to date.": "Rakazoは最新です。",
+  "Ai7 is up to date.": "Ai7は最新です。",
   "Version {version}": "バージョン{version}",
   "Automatic updates are turned off for this install.":
     "このインストールでは自動アップデートがオフになっています。",
@@ -57,12 +57,12 @@ export const JA_MESSAGES: Record<string, string> = {
     "自動アップデートはインストール済みのビルドでのみ動作します。",
   "No desktop releases are published for this build yet.":
     "このビルド向けのデスクトップ版はまだ公開されていません。",
-  "Move Rakazo to Applications to install updates.":
-    "アップデートをインストールするには、Rakazoを「アプリケーション」に移動してください。",
+  "Move Ai7 to Applications to install updates.":
+    "アップデートをインストールするには、Ai7を「アプリケーション」に移動してください。",
   "Free up disk space to install updates.":
     "アップデートをインストールするには、ディスクの空き容量を増やしてください。",
-  "This update could not be verified. Reinstall Rakazo from a trusted download.":
-    "このアップデートを検証できませんでした。信頼できるダウンロード元からRakazoを再インストールしてください。",
+  "This update could not be verified. Reinstall Ai7 from a trusted download.":
+    "このアップデートを検証できませんでした。信頼できるダウンロード元からAi7を再インストールしてください。",
   "The update could not be completed. Try again later.":
     "アップデートを完了できませんでした。しばらくしてからもう一度お試しください。",
   "Could not reach the update server.": "アップデートサーバに接続できませんでした。",
@@ -81,13 +81,13 @@ export const JA_MESSAGES: Record<string, string> = {
     "サインインはすでに進行中です。キャンセルしてからもう一度お試しください。",
   "Could not open browser sign-in. Close other sign-in attempts and retry.":
     "ブラウザでのサインインを開けませんでした。ほかのサインインを閉じてからもう一度お試しください。",
-  "Sign-in callback rejected. Return to Rakazo to retry.":
-    "サインインの応答が拒否されました。Rakazoに戻ってもう一度お試しください。",
-  "You can close this tab and return to Rakazo.": "このタブを閉じてRakazoに戻ってください。",
-  "Set up Rakazo": "Rakazoを設定",
-  "Quit Rakazo": "Rakazoを終了",
-  "Welcome to Rakazo": "Rakazoへようこそ",
-  "Choose where Rakazo runs.": "Rakazoを動かす場所を選んでください。",
+  "Sign-in callback rejected. Return to Ai7 to retry.":
+    "サインインの応答が拒否されました。Ai7に戻ってもう一度お試しください。",
+  "You can close this tab and return to Ai7.": "このタブを閉じてAi7に戻ってください。",
+  "Set up Ai7": "Ai7を設定",
+  "Quit Ai7": "Ai7を終了",
+  "Welcome to Ai7": "Ai7へようこそ",
+  "Choose where Ai7 runs.": "Ai7を動かす場所を選んでください。",
   Instance: "インスタンス",
   "This computer": "このコンピュータ",
   "Existing instance": "既存のインスタンス",
@@ -100,15 +100,15 @@ export const JA_MESSAGES: Record<string, string> = {
   Continue: "続ける",
   Retry: "再試行",
   "Getting ready…": "準備しています…",
-  "Downloading Rakazo…": "Rakazoをダウンロードしています…",
-  "Starting Rakazo…": "Rakazoを起動しています…",
+  "Downloading Ai7…": "Ai7をダウンロードしています…",
+  "Starting Ai7…": "Ai7を起動しています…",
   "Almost ready…": "まもなく完了…",
-  "Rakazo is ready.": "Rakazoの準備ができました。",
+  "Ai7 is ready.": "Ai7の準備ができました。",
   "{size} downloaded": "{size}ダウンロード済み",
   "{done} of {total}": "{done} / {total}",
   "Connecting…": "接続しています…",
   "Checking…": "確認しています…",
-  "Rakazo answered at {url}.": "Rakazoが{url}で応答しました。",
+  "Ai7 answered at {url}.": "Ai7が{url}で応答しました。",
   "Enter a server address first.": "先にサーバのアドレスを入力してください。",
   "Could not save that address.": "そのアドレスを保存できませんでした。",
   "Could not save that address. Try again.":
@@ -120,18 +120,18 @@ export const JA_MESSAGES: Record<string, string> = {
   "Could not run the connection check. Try again.":
     "接続を確認できませんでした。もう一度お試しください。",
   "Setup bridge unavailable.": "設定用のブリッジを利用できません。",
-  "Setup could not start. Quit Rakazo and try again.":
-    "設定を開始できませんでした。Rakazoを終了してからもう一度お試しください。",
+  "Setup could not start. Quit Ai7 and try again.":
+    "設定を開始できませんでした。Ai7を終了してからもう一度お試しください。",
   "Enter a server address.": "サーバのアドレスを入力してください。",
   "Enter a valid http:// or https:// address.":
     "有効なhttp://またはhttps://のアドレスを入力してください。",
   "Enter a valid server address. Public servers require HTTPS; a new local instance must use localhost.":
     "有効なサーバのアドレスを入力してください。公開サーバにはHTTPSが必要です。新しいローカルインスタンスにはlocalhostを使ってください。",
   "Invalid custom headers": "カスタムヘッダーが無効です",
-  "That address redirects elsewhere. Enter the final Rakazo server address.":
-    "そのアドレスは別の場所にリダイレクトされます。最終的なRakazoサーバのアドレスを入力してください。",
-  "That address did not respond like a Rakazo server.":
-    "そのアドレスはRakazoサーバとして応答しませんでした。",
+  "That address redirects elsewhere. Enter the final Ai7 server address.":
+    "そのアドレスは別の場所にリダイレクトされます。最終的なAi7サーバのアドレスを入力してください。",
+  "That address did not respond like a Ai7 server.":
+    "そのアドレスはAi7サーバとして応答しませんでした。",
   "The server answered with HTTP {status}.": "サーバがHTTP {status}で応答しました。",
   "Timed out reaching that address.": "そのアドレスへの接続がタイムアウトしました。",
   "Nothing is listening at that address yet.": "そのアドレスではまだ何も待ち受けていません。",
@@ -156,8 +156,8 @@ export const JA_MESSAGES: Record<string, string> = {
     "設定を保存できませんでした。以前のインスタンスを復元しました。",
   "Connected, but could not save setup for the next launch. Try Continue again.":
     "接続しましたが、次回の起動用に設定を保存できませんでした。もう一度「続ける」をクリックしてください。",
-  "The app-managed Rakazo services are not ready. Retry setup.":
-    "アプリが管理するRakazoサービスの準備ができていません。設定をやり直してください。",
+  "The app-managed Ai7 services are not ready. Retry setup.":
+    "アプリが管理するAi7サービスの準備ができていません。設定をやり直してください。",
   "Docker is installed, but Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin.":
     "Dockerはインストールされていますが、Docker Composeがありません。Docker Desktopまたはdocker-compose-pluginをインストールしてください。",
   "Could not check Docker Compose. Check the output below, then retry.":
@@ -178,10 +178,10 @@ export const JA_MESSAGES: Record<string, string> = {
     "Dockerが応答しなくなりました。Dockerを起動してから再試行してください。",
   "Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin, then retry.":
     "Docker Composeがありません。Docker Desktopまたはdocker-compose-pluginをインストールしてから再試行してください。",
-  "Downloading Rakazo images failed. Check the output below, then retry.":
-    "Rakazoのイメージをダウンロードできませんでした。下の出力を確認してから再試行してください。",
-  "Rakazo services did not start. Check the output below, then retry.":
-    "Rakazoのサービスが起動しませんでした。下の出力を確認してから再試行してください。",
+  "Downloading Ai7 images failed. Check the output below, then retry.":
+    "Ai7のイメージをダウンロードできませんでした。下の出力を確認してから再試行してください。",
+  "Ai7 services did not start. Check the output below, then retry.":
+    "Ai7のサービスが起動しませんでした。下の出力を確認してから再試行してください。",
   "The stack started but the web app did not answer. Retry, and check the output below.":
     "スタックは起動しましたが、Webアプリが応答しませんでした。再試行して、下の出力を確認してください。",
   "Could not prepare the local stack. Retry.":
@@ -206,15 +206,15 @@ export const JA_MESSAGES: Record<string, string> = {
   "Chat Details": "チャットの詳細",
   Help: "ヘルプ",
   "Keyboard Shortcuts": "キーボードショートカット",
-  "Downloading Rakazo failed. Check the internet connection, then retry.":
-    "Rakazoをダウンロードできませんでした。インターネット接続を確認してから、もう一度お試しください。",
+  "Downloading Ai7 failed. Check the internet connection, then retry.":
+    "Ai7をダウンロードできませんでした。インターネット接続を確認してから、もう一度お試しください。",
   "Could not move your data from Docker. Check the output below, then retry.":
     "Dockerからデータを移行できませんでした。下の出力を確認してから、もう一度お試しください。",
   "The computer runtime already running is too old. Update or quit it, then retry.":
     "すでに実行中のコンピューターランタイムが古すぎます。更新するか終了してから、もう一度お試しください。",
-  "Your Rakazo data is in a different computer runtime. Quit the one running, then retry.":
-    "Rakazoのデータは別のコンピューターランタイムにあります。実行中のものを終了してから、もう一度お試しください。",
-  "Run Rakazo without Docker?": "DockerなしでRakazoを実行しますか？",
+  "Your Ai7 data is in a different computer runtime. Quit the one running, then retry.":
+    "Ai7のデータは別のコンピューターランタイムにあります。実行中のものを終了してから、もう一度お試しください。",
+  "Run Ai7 without Docker?": "DockerなしでAi7を実行しますか？",
   "Your bots and data move over. Docker is stopped, not removed.":
     "ボットとデータは引き継がれます。Dockerは停止されますが、削除はされません。",
   Move: "移行",
@@ -223,12 +223,12 @@ export const JA_MESSAGES: Record<string, string> = {
   "Your data stays on this computer.": "データはこのコンピュータに保存されます。",
   "Connect to a server you or your team already run.":
     "あなたやチームがすでに運用しているサーバーに接続します。",
-  "Rakazo needs Docker Desktop to run on this computer.":
-    "このコンピュータでRakazoを動かすにはDocker Desktopが必要です。",
-  "Rakazo needs Docker to run on this computer.":
-    "このコンピュータでRakazoを動かすにはDockerが必要です。",
-  "Docker Desktop is a free app that runs Rakazo in the background. Install it and open it once.":
-    "Docker Desktopは、Rakazoをバックグラウンドで動かす無料のアプリです。インストールして一度開いてください。",
+  "Ai7 needs Docker Desktop to run on this computer.":
+    "このコンピュータでAi7を動かすにはDocker Desktopが必要です。",
+  "Ai7 needs Docker to run on this computer.":
+    "このコンピュータでAi7を動かすにはDockerが必要です。",
+  "Docker Desktop is a free app that runs Ai7 in the background. Install it and open it once.":
+    "Docker Desktopは、Ai7をバックグラウンドで動かす無料のアプリです。インストールして一度開いてください。",
   "Install Docker Engine and start it.": "Docker Engineをインストールして起動してください。",
   "Download Docker Desktop": "Docker Desktopをダウンロード",
   "Install Docker": "Dockerをインストール",
@@ -237,19 +237,19 @@ export const JA_MESSAGES: Record<string, string> = {
   "Starting {app}…": "{app}を起動しています…",
   "Docker is installed but not running. Start the Docker service to continue.":
     "Dockerはインストールされていますが、実行されていません。続行するにはDockerサービスを起動してください。",
-  "Rakazo stopped unexpectedly.": "Rakazo が突然停止しました。",
+  "Ai7 stopped unexpectedly.": "Ai7 が突然停止しました。",
   Reload: "再読み込み",
   "Mac app control": "Macアプリの操作",
   "Set up Mac app control": "Macアプリの操作を設定",
-  "Commands already work. To use apps, allow Accessibility and Screen Recording for Rakazo in System Settings, then restart Rakazo.":
-    "コマンドはすでに使用できます。アプリを操作するには、システム設定でRakazoのアクセシビリティと画面収録を許可してから、Rakazoを再起動してください。",
+  "Commands already work. To use apps, allow Accessibility and Screen Recording for Ai7 in System Settings, then restart Ai7.":
+    "コマンドはすでに使用できます。アプリを操作するには、システム設定でAi7のアクセシビリティと画面収録を許可してから、Ai7を再起動してください。",
   "Open System Settings": "システム設定を開く",
-  "Restart Rakazo": "Rakazoを再起動",
+  "Restart Ai7": "Ai7を再起動",
   "Not Now": "今はしない",
-  "Restart Rakazo to finish setup": "Rakazoを再起動して設定を完了",
+  "Restart Ai7 to finish setup": "Ai7を再起動して設定を完了",
   // Page apps
   "Keep on Top": "常に手前に表示",
-  "Open in Rakazo": "Rakazoで開く",
+  "Open in Ai7": "Ai7で開く",
   "Uninstall…": "アンインストール…",
   "Uninstall {name}?": "{name}をアンインストールしますか？",
   Uninstall: "アンインストール",
