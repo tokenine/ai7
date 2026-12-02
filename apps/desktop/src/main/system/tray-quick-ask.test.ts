@@ -28,7 +28,7 @@ const native = vi.hoisted(() => ({
 vi.mock("electron", () => ({
   app: {
     getAppPath: () => "/fake/desktop",
-    name: "Rakazo",
+    name: "Ai7",
     focus: vi.fn(),
     once: native.onQuit,
     setBadgeCount: native.setBadgeCount,

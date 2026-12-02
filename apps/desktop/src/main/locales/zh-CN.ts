@@ -3,6 +3,7 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "Check for Updates…": "检查更新…",
   "Computer Access…": "电脑访问权限…",
   "Revoke Local Computer Access": "撤销本地电脑访问权限",
+  "Change Ai7 Server…": "更换 Ai7 服务器…",
   "Change Rakazo Server…": "更换 Rakazo 服务器…",
   "Switch Server": "切换服务器",
   "Add Server…": "添加服务器…",
@@ -10,6 +11,7 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "Hide Others": "隐藏其他",
   "Show All": "全部显示",
   "Quick Ask": "快速提问",
+  "Open Ai7": "打开 Ai7",
   "Open Rakazo": "打开 Rakazo",
   "Recent Bots": "最近使用的 Bot",
   "{name}, unread": "{name}，未读",
@@ -47,21 +49,21 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "Checking for Updates…": "正在检查更新…",
   "Downloading Update…": "正在下载更新…",
   "Restart to Update…": "重新启动以更新…",
-  "Downloading Rakazo {version}…": "正在下载 Rakazo {version}…",
-  "Rakazo {version} is ready to install.": "Rakazo {version} 已可安装。",
+  "Downloading Ai7 {version}…": "正在下载 Ai7 {version}…",
+  "Ai7 {version} is ready to install.": "Ai7 {version} 已可安装。",
   Restart: "重新启动",
   Later: "稍后",
   "Could not install the update.": "无法安装更新。",
   "Could not check for updates.": "无法检查更新。",
-  "Rakazo is up to date.": "Rakazo 已是最新版本。",
+  "Ai7 is up to date.": "Ai7 已是最新版本。",
   "Version {version}": "版本 {version}",
   "Automatic updates are turned off for this install.": "此安装已关闭自动更新。",
   "Automatic updates only run in an installed build.": "自动更新仅在已安装的版本中运行。",
   "No desktop releases are published for this build yet.": "此版本尚未发布桌面版。",
-  "Move Rakazo to Applications to install updates.": "将 Rakazo 移到“应用程序”文件夹以安装更新。",
+  "Move Ai7 to Applications to install updates.": "将 Ai7 移到“应用程序”文件夹以安装更新。",
   "Free up disk space to install updates.": "释放磁盘空间以安装更新。",
-  "This update could not be verified. Reinstall Rakazo from a trusted download.":
-    "无法验证此更新。请从可信来源重新下载并安装 Rakazo。",
+  "This update could not be verified. Reinstall Ai7 from a trusted download.":
+    "无法验证此更新。请从可信来源重新下载并安装 Ai7。",
   "The update could not be completed. Try again later.": "无法完成更新。请稍后重试。",
   "Could not reach the update server.": "无法连接更新服务器。",
   "Allow local computer access?": "允许访问本地电脑？",
@@ -78,12 +80,12 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "A sign-in attempt is already active. Cancel it and retry.": "已有登录正在进行。请取消后重试。",
   "Could not open browser sign-in. Close other sign-in attempts and retry.":
     "无法打开浏览器登录。请关闭其他登录尝试后重试。",
-  "Sign-in callback rejected. Return to Rakazo to retry.": "登录回调被拒绝。请返回 Rakazo 重试。",
-  "You can close this tab and return to Rakazo.": "你可以关闭此标签页并返回 Rakazo。",
-  "Set up Rakazo": "设置 Rakazo",
-  "Quit Rakazo": "退出 Rakazo",
-  "Welcome to Rakazo": "欢迎使用 Rakazo",
-  "Choose where Rakazo runs.": "选择 Rakazo 的运行位置。",
+  "Sign-in callback rejected. Return to Ai7 to retry.": "登录回调被拒绝。请返回 Ai7 重试。",
+  "You can close this tab and return to Ai7.": "你可以关闭此标签页并返回 Ai7。",
+  "Set up Ai7": "设置 Ai7",
+  "Quit Ai7": "退出 Ai7",
+  "Welcome to Ai7": "欢迎使用 Ai7",
+  "Choose where Ai7 runs.": "选择 Ai7 的运行位置。",
   Instance: "实例",
   "This computer": "这台电脑",
   "Existing instance": "现有实例",
@@ -96,15 +98,15 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   Continue: "继续",
   Retry: "重试",
   "Getting ready…": "正在准备…",
-  "Downloading Rakazo…": "正在下载 Rakazo…",
-  "Starting Rakazo…": "正在启动 Rakazo…",
+  "Downloading Ai7…": "正在下载 Ai7…",
+  "Starting Ai7…": "正在启动 Ai7…",
   "Almost ready…": "即将完成…",
-  "Rakazo is ready.": "Rakazo 已就绪。",
+  "Ai7 is ready.": "Ai7 已就绪。",
   "{size} downloaded": "已下载 {size}",
   "{done} of {total}": "{done} / {total}",
   "Connecting…": "正在连接…",
   "Checking…": "正在检查…",
-  "Rakazo answered at {url}.": "Rakazo 已在 {url} 响应。",
+  "Ai7 answered at {url}.": "Ai7 已在 {url} 响应。",
   "Enter a server address first.": "请先输入服务器地址。",
   "Could not save that address.": "无法保存该地址。",
   "Could not save that address. Try again.": "无法保存该地址。请重试。",
@@ -112,15 +114,15 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "Could not start the local stack. Try again.": "无法启动本地服务栈。请重试。",
   "Could not run the connection check. Try again.": "无法检查连接。请重试。",
   "Setup bridge unavailable.": "设置桥接不可用。",
-  "Setup could not start. Quit Rakazo and try again.": "无法开始设置。请退出 Rakazo 后重试。",
+  "Setup could not start. Quit Ai7 and try again.": "无法开始设置。请退出 Ai7 后重试。",
   "Enter a server address.": "请输入服务器地址。",
   "Enter a valid http:// or https:// address.": "请输入有效的 http:// 或 https:// 地址。",
   "Enter a valid server address. Public servers require HTTPS; a new local instance must use localhost.":
     "请输入有效的服务器地址。公共服务器需要 HTTPS；新的本地实例必须使用 localhost。",
   "Invalid custom headers": "自定义请求头无效",
-  "That address redirects elsewhere. Enter the final Rakazo server address.":
-    "该地址会重定向到其他位置。请输入 Rakazo 服务器的最终地址。",
-  "That address did not respond like a Rakazo server.": "该地址的响应不像 Rakazo 服务器。",
+  "That address redirects elsewhere. Enter the final Ai7 server address.":
+    "该地址会重定向到其他位置。请输入 Ai7 服务器的最终地址。",
+  "That address did not respond like a Ai7 server.": "该地址的响应不像 Ai7 服务器。",
   "The server answered with HTTP {status}.": "服务器返回了 HTTP {status}。",
   "Timed out reaching that address.": "连接该地址超时。",
   "Nothing is listening at that address yet.": "该地址上暂时没有任何服务在监听。",
@@ -142,8 +144,8 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "Could not save setup. The previous instance was restored.": "无法保存设置。已恢复之前的实例。",
   "Connected, but could not save setup for the next launch. Try Continue again.":
     "已连接，但无法为下次启动保存设置。请再次点击“继续”。",
-  "The app-managed Rakazo services are not ready. Retry setup.":
-    "由应用管理的 Rakazo 服务尚未就绪。请重新设置。",
+  "The app-managed Ai7 services are not ready. Retry setup.":
+    "由应用管理的 Ai7 服务尚未就绪。请重新设置。",
   "Docker is installed, but Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin.":
     "已安装 Docker，但缺少 Docker Compose。请安装 Docker Desktop 或 docker-compose-plugin。",
   "Could not check Docker Compose. Check the output below, then retry.":
@@ -163,10 +165,10 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
     "Docker 已停止响应。请启动 Docker 后重试。",
   "Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin, then retry.":
     "缺少 Docker Compose。请安装 Docker Desktop 或 docker-compose-plugin 后重试。",
-  "Downloading Rakazo images failed. Check the output below, then retry.":
-    "下载 Rakazo 镜像失败。请查看下方输出后重试。",
-  "Rakazo services did not start. Check the output below, then retry.":
-    "Rakazo 服务未能启动。请查看下方输出后重试。",
+  "Downloading Ai7 images failed. Check the output below, then retry.":
+    "下载 Ai7 镜像失败。请查看下方输出后重试。",
+  "Ai7 services did not start. Check the output below, then retry.":
+    "Ai7 服务未能启动。请查看下方输出后重试。",
   "The stack started but the web app did not answer. Retry, and check the output below.":
     "服务栈已启动，但网页应用没有响应。请重试并查看下方输出。",
   "Could not prepare the local stack. Retry.": "无法准备本地服务栈。请重试。",
@@ -190,15 +192,15 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "Chat Details": "聊天详情",
   Help: "帮助",
   "Keyboard Shortcuts": "键盘快捷键",
-  "Downloading Rakazo failed. Check the internet connection, then retry.":
-    "无法下载 Rakazo。请检查网络连接，然后重试。",
+  "Downloading Ai7 failed. Check the internet connection, then retry.":
+    "无法下载 Ai7。请检查网络连接，然后重试。",
   "Could not move your data from Docker. Check the output below, then retry.":
     "无法从 Docker 迁移你的数据。请查看下方输出，然后重试。",
   "The computer runtime already running is too old. Update or quit it, then retry.":
     "已在运行的电脑运行时版本过旧。请更新或退出它，然后重试。",
-  "Your Rakazo data is in a different computer runtime. Quit the one running, then retry.":
-    "你的 Rakazo 数据在另一个电脑运行时中。请退出正在运行的那个，然后重试。",
-  "Run Rakazo without Docker?": "不使用 Docker 运行 Rakazo？",
+  "Your Ai7 data is in a different computer runtime. Quit the one running, then retry.":
+    "你的 Ai7 数据在另一个电脑运行时中。请退出正在运行的那个，然后重试。",
+  "Run Ai7 without Docker?": "不使用 Docker 运行 Ai7？",
   "Your bots and data move over. Docker is stopped, not removed.":
     "你的 Bot 和数据会一并迁移。Docker 只会被停止，不会被删除。",
   Move: "迁移",
@@ -206,11 +208,11 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "Nothing to install.": "无需安装。",
   "Your data stays on this computer.": "你的数据保留在这台电脑上。",
   "Connect to a server you or your team already run.": "连接到你或你的团队已在运行的服务器。",
-  "Rakazo needs Docker Desktop to run on this computer.":
-    "Rakazo 需要 Docker Desktop 才能在这台电脑上运行。",
-  "Rakazo needs Docker to run on this computer.": "Rakazo 需要 Docker 才能在这台电脑上运行。",
-  "Docker Desktop is a free app that runs Rakazo in the background. Install it and open it once.":
-    "Docker Desktop 是一款免费应用，可在后台运行 Rakazo。安装并打开一次即可。",
+  "Ai7 needs Docker Desktop to run on this computer.":
+    "Ai7 需要 Docker Desktop 才能在这台电脑上运行。",
+  "Ai7 needs Docker to run on this computer.": "Ai7 需要 Docker 才能在这台电脑上运行。",
+  "Docker Desktop is a free app that runs Ai7 in the background. Install it and open it once.":
+    "Docker Desktop 是一款免费应用，可在后台运行 Ai7。安装并打开一次即可。",
   "Install Docker Engine and start it.": "安装并启动 Docker Engine。",
   "Download Docker Desktop": "下载 Docker Desktop",
   "Install Docker": "安装 Docker",
@@ -219,19 +221,19 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "Starting {app}…": "正在启动 {app}…",
   "Docker is installed but not running. Start the Docker service to continue.":
     "Docker 已安装但未运行。请启动 Docker 服务以继续。",
-  "Rakazo stopped unexpectedly.": "Rakazo 意外停止。",
+  "Ai7 stopped unexpectedly.": "Ai7 意外停止。",
   Reload: "重新加载",
   "Mac app control": "Mac 应用控制",
   "Set up Mac app control": "设置 Mac 应用控制",
-  "Commands already work. To use apps, allow Accessibility and Screen Recording for Rakazo in System Settings, then restart Rakazo.":
-    "命令已可使用。要操作应用，请在系统设置中允许 Rakazo 使用辅助功能和屏幕录制，然后重新启动 Rakazo。",
+  "Commands already work. To use apps, allow Accessibility and Screen Recording for Ai7 in System Settings, then restart Ai7.":
+    "命令已可使用。要操作应用，请在系统设置中允许 Ai7 使用辅助功能和屏幕录制，然后重新启动 Ai7。",
   "Open System Settings": "打开系统设置",
-  "Restart Rakazo": "重新启动 Rakazo",
+  "Restart Ai7": "重新启动 Ai7",
   "Not Now": "暂不",
-  "Restart Rakazo to finish setup": "重新启动 Rakazo 以完成设置",
+  "Restart Ai7 to finish setup": "重新启动 Ai7 以完成设置",
   // Page apps
   "Keep on Top": "保持在最前面",
-  "Open in Rakazo": "在 Rakazo 中打开",
+  "Open in Ai7": "在 Ai7 中打开",
   "Uninstall…": "卸载…",
   "Uninstall {name}?": "要卸载“{name}”吗？",
   Uninstall: "卸载",
