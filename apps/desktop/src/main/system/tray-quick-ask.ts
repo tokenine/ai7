@@ -72,7 +72,7 @@ export function registerDesktopTrayQuickAsk(reopen: (focusComposer: boolean) => 
     if (!tray) return;
     const menu: MenuItemConstructorOptions[] = [
       { label: t("Quick Ask"), click: () => reveal(true) },
-      { label: t("Open Rakazo"), click: () => reveal(false) },
+      { label: t("Open Ai7"), click: () => reveal(false) },
       { type: "separator" },
       { role: "quit", label: t("Quit {name}", { name: app.name }) },
     ];
@@ -129,7 +129,7 @@ export function registerDesktopTrayQuickAsk(reopen: (focusComposer: boolean) => 
           tray?.destroy();
           tray = undefined;
         });
-        tray.setToolTip("Rakazo");
+        tray.setToolTip("Ai7");
         if (isMac) updateUnreadTitle();
         refreshMenu();
       })(),
