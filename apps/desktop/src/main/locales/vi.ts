@@ -195,6 +195,7 @@ export const VI_MESSAGES: Record<string, string> = {
   "Next Bot": "Trợ lý tiếp theo",
   "Previous Bot": "Trợ lý trước",
   "Command Menu…": "Menu lệnh…",
+  "Open Browser": "Mở trình duyệt",
   "Toggle Sidebar": "Ẩn/hiện thanh bên",
   "Find…": "Tìm…",
   "Search Bots…": "Tìm trợ lý…",
