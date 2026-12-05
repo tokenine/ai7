@@ -89,6 +89,8 @@ type Props = {
   onOpenServerWindow?: (serverUrl: string) => void;
   /** The desktop app's Quit and Stop Bots, where its menu bar is hidden. */
   onQuitAndStopBots?: () => void;
+  spaces?: Array<{ id: string; name: string }>;
+  onOpenSpace?: (spaceId: string) => void;
 };
 
 // Marks are 20px wide, overlap by 2px, and need 2px for the outer ring.
@@ -133,6 +135,8 @@ export function SidebarFooter({
   onSwitchServer,
   onOpenServerWindow,
   onQuitAndStopBots,
+  spaces = [],
+  onOpenSpace,
 }: Props) {
   const { t } = useLingui();
   const update = useSidebarUpdate();
@@ -206,6 +210,8 @@ export function SidebarFooter({
               activeOrganizationId={activeOrganizationId}
               onSwitch={onSwitchOrganization}
               onCreate={onCreateOrganization}
+              spaces={spaces}
+              onOpenSpace={onOpenSpace}
             />
             {mini ? (
               <Button
@@ -598,11 +604,15 @@ function OrganizationRow({
   activeOrganizationId,
   onSwitch,
   onCreate,
+  spaces = [],
+  onOpenSpace,
 }: {
   organizations: Organization[];
   activeOrganizationId?: string | null;
   onSwitch?: (organization: Organization) => void;
   onCreate?: () => void;
+  spaces?: Array<{ id: string; name: string }>;
+  onOpenSpace?: (spaceId: string) => void;
 }) {
   const active = organizations.find((organization) => organization.id === activeOrganizationId);
   if (!active) return null;
@@ -647,9 +657,31 @@ function OrganizationRow({
               </Button>
             );
           })}
-          {onCreate ? (
+          {spaces.filter((space) => active.spaceIds?.includes(space.id)).length > 1 ? (
             <>
               <div className="my-1 border-t border-border" />
+              {spaces
+                .filter((space) => active.spaceIds?.includes(space.id))
+                .map((space) => (
+                  <Button
+                    key={space.id}
+                    variant="ghost"
+                    size="lg"
+                    className="w-full justify-start gap-2.5 py-1.5 ps-7 font-normal text-muted-foreground"
+                    onClick={() => onOpenSpace?.(space.id)}
+                  >
+                    <span
+                      className="size-1.5 shrink-0 rounded-full bg-border"
+                      aria-hidden="true"
+                    />
+                    <span className="min-w-0 truncate">{space.name}</span>
+                  </Button>
+                ))}
+              <div className="my-1 border-t border-border" />
+            </>
+          ) : null}
+          {onCreate ? (
+            <>
               <Button
                 variant="ghost"
                 size="lg"
