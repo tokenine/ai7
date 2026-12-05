@@ -4,7 +4,6 @@ export const VI_MESSAGES: Record<string, string> = {
   "Computer Access…": "Quyền truy cập máy tính…",
   "Revoke Local Computer Access": "Thu hồi quyền truy cập máy tính cục bộ",
   "Change Ai7 Server…": "Đổi máy chủ Ai7…",
-  "Change Rakazo Server…": "Đổi máy chủ Rakazo…",
   "Switch Server": "Chuyển máy chủ",
   "Add Server…": "Thêm máy chủ…",
   "Hide {name}": "Ẩn {name}",

@@ -150,7 +150,7 @@ function changeServerMenuItem(
     },
   };
   if (saved.length === 0) {
-    return { id: "change-rakazo-server", label: t("Change Rakazo Server…"), ...openSetup };
+    return { id: "change-rakazo-server", label: t("Change Ai7 Server…"), ...openSetup };
   }
   return {
     id: "change-rakazo-server",
