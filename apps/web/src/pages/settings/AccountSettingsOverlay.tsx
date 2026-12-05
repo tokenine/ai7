@@ -350,7 +350,7 @@ export function GeneralSettingsPanels({
                   <Trans>Original</Trans>
                 </ToggleGroupItem>
                 <ToggleGroupItem value="rakazo">
-                  <Trans>Rakazo</Trans>
+                  <Trans>Ai7</Trans>
                 </ToggleGroupItem>
                 {onOpenBot ? <CustomAvatarsOption onOpenBot={onOpenBot} /> : null}
               </ToggleGroup>
