@@ -428,7 +428,7 @@ export function AuthPage({
       </p>
     ) : null;
     return (
-      <AuthFrame title={<Trans>Set up Rakazo</Trans>} onSubmit={submit}>
+      <AuthFrame title={<Trans>Set up Ai7</Trans>} onSubmit={submit}>
         {setupToken ? (
           <>
             <FieldGroup>
