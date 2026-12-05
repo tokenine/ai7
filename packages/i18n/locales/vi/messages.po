@@ -11655,8 +11655,8 @@ msgid "Set"
 msgstr "Đặt"
 
 #: apps/web/src/pages/auth/Auth.tsx
-msgid "Set up Rakazo"
-msgstr "Thiết lập Rakazo"
+msgid "Set up Ai7"
+msgstr "Thiết lập Ai7"
 
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/components/calls/CallCard.tsx

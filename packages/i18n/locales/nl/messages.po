@@ -11658,8 +11658,8 @@ msgid "Set"
 msgstr "Instellen"
 
 #: apps/web/src/pages/auth/Auth.tsx
-msgid "Set up Rakazo"
-msgstr "Rakazo instellen"
+msgid "Set up Ai7"
+msgstr "Ai7 instellen"
 
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/components/calls/CallCard.tsx
