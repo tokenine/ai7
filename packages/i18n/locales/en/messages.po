@@ -11787,8 +11787,8 @@ msgid "Set"
 msgstr "Set"
 
 #: apps/web/src/pages/auth/Auth.tsx
-msgid "Set up Rakazo"
-msgstr "Set up Rakazo"
+msgid "Set up Ai7"
+msgstr "Set up Ai7"
 
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/components/calls/CallCard.tsx
