@@ -4,7 +4,6 @@ export const HI_MESSAGES: Record<string, string> = {
   "Computer Access…": "कंप्यूटर एक्सेस…",
   "Revoke Local Computer Access": "लोकल कंप्यूटर एक्सेस वापस लें",
   "Change Ai7 Server…": "Ai7 सर्वर बदलें…",
-  "Change Rakazo Server…": "Rakazo सर्वर बदलें…",
   "Switch Server": "सर्वर बदलें",
   "Open Server in New Window": "सर्वर को नई विंडो में खोलें",
   "Add Server…": "सर्वर जोड़ें…",

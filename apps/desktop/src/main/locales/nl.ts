@@ -4,7 +4,6 @@ export const NL_MESSAGES: Record<string, string> = {
   "Computer Access…": "Computertoegang…",
   "Revoke Local Computer Access": "Toegang tot lokale computer intrekken",
   "Change Ai7 Server…": "Ai7-server wijzigen…",
-  "Change Rakazo Server…": "Rakazo-server wijzigen…",
   "Switch Server": "Server wisselen",
   "Open Server in New Window": "Server in nieuw venster openen",
   "Add Server…": "Server toevoegen…",

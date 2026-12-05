@@ -4,7 +4,6 @@ export const TH_MESSAGES: Record<string, string> = {
   "Computer Access…": "การเข้าถึงคอมพิวเตอร์…",
   "Revoke Local Computer Access": "ยกเลิกการเข้าถึงคอมพิวเตอร์ในเครื่อง",
   "Change Ai7 Server…": "เปลี่ยนเซิร์ฟเวอร์ Ai7…",
-  "Change Rakazo Server…": "เปลี่ยนเซิร์ฟเวอร์ Rakazo…",
   "Switch Server": "สลับเซิร์ฟเวอร์",
   "Open Server in New Window": "เปิดเซิร์ฟเวอร์ในหน้าต่างใหม่",
   "Add Server…": "เพิ่มเซิร์ฟเวอร์…",

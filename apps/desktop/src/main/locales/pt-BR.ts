@@ -4,7 +4,6 @@ export const PT_BR_MESSAGES: Record<string, string> = {
   "Computer Access…": "Acesso ao Computador…",
   "Revoke Local Computer Access": "Revogar Acesso ao Computador Local",
   "Change Ai7 Server…": "Trocar Servidor do Ai7…",
-  "Change Rakazo Server…": "Trocar Servidor do Rakazo…",
   "Switch Server": "Alternar Servidor",
   "Open Server in New Window": "Abrir servidor em uma nova janela",
   "Add Server…": "Adicionar Servidor…",
