@@ -40,6 +40,7 @@ import { useQueryUserId } from "../../../lib/query/query";
 import type { RpcClient } from "../../../lib/query/rpc";
 import { switchOrganization, useOrganizations } from "../../../lib/spaces/organizations";
 import { useWorkspaceApps } from "../../../lib/use-lab";
+import { selectSpace } from "../../../lib/query/rpc";
 import { ActivityList } from "../../space/ActivityList";
 import { SpaceSearchResults } from "../../space/SpaceSearch";
 import { useAppRail } from "../app-rail";
@@ -109,6 +110,7 @@ export function ShellSidebar({
   openIntegrations,
   openSkills,
   openSpaceChat,
+  spaces,
 }: {
   scrollRef: Ref<HTMLDivElement>;
   isMobile: boolean;
@@ -147,6 +149,7 @@ export function ShellSidebar({
   openIntegrations: () => void;
   openSkills: () => void;
   openSpaceChat: (spaceId: string, path: string) => void;
+  spaces: Array<{ id: string; name: string }>;
 }) {
   const { t } = useLingui();
   const rail = useAppRail();
@@ -383,6 +386,7 @@ export function ShellSidebar({
         </div>
         <ShellSidebarFooter
           mini={mini}
+          spaces={spaces}
           logos={footerLogos}
           user={user}
           workspaceApps={workspaceApps}
@@ -411,6 +415,7 @@ function ShellSidebarFooter({
   openIntegrations,
   openSkills,
   openSpaceChat,
+  spaces = [],
 }: {
   mini: boolean;
   logos: Array<{ name: string; logo?: string | null }>;
@@ -423,6 +428,7 @@ function ShellSidebarFooter({
   openIntegrations: () => void;
   openSkills: () => void;
   openSpaceChat: (spaceId: string, path: string) => void;
+  spaces?: Array<{ id: string; name: string }>;
 }) {
   const { t, i18n } = useLingui();
   const userId = useQueryUserId();
@@ -464,6 +470,9 @@ function ShellSidebarFooter({
   const [creatingOrganization, setCreatingOrganization] = useState(false);
   const referral = billing?.referral;
   const [logOutError, setLogOutError] = useState<string | null>(null);
+  const openSpace = (spaceId: string) => {
+    if (selectSpace(spaceId)) window.location.assign("/app");
+  };
   const { signingOut, logOut } = useSignOut("/sign-in", (message) => {
     // A failed sign-out reloads the page: reopen the menu so its error shows.
     setMenuOpen(true);
@@ -487,6 +496,8 @@ function ShellSidebarFooter({
       ) : null}
       <SidebarFooter
         mini={mini}
+        spaces={spaces}
+        onOpenSpace={openSpace}
         logos={logos}
         name={userName}
         initials={initials}

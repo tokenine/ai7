@@ -107,17 +107,17 @@ test("survey-first signup keeps the trial behind the existing questions", async 
   });
 
   await signup(page, `survey-first-${Date.now()}@rakazo.test`, "password12", "Demo Customer");
-  await expect(page.getByRole("heading", { name: "Welcome to Rakazo" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Choose how to use Rakazo" })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Welcome to Ai7" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Choose how to use Ai7" })).toHaveCount(0);
   await captureScreenshot(page, testInfo, "signup-survey-before-payment");
 
   await page.getByRole("button", { name: "Personal", exact: true }).click();
   await page.getByRole("button", { name: "Continue", exact: true }).click();
-  await expect(page.getByRole("heading", { name: "Choose how to use Rakazo" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Choose how to use Ai7" })).toBeVisible();
   await expect.poll(() => surveyed).toBe(true);
 
   await page.reload();
-  await expect(page.getByRole("heading", { name: "Choose how to use Rakazo" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Choose how to use Ai7" })).toBeVisible();
 });
 
 test("choose your own key or monthly credits, then add a one-time top-up", async ({
