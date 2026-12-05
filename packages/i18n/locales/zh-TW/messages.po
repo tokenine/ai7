@@ -13639,8 +13639,8 @@ msgid "Set routines, stay in flow"
 msgstr "設定例行任務，保持專注"
 
 #: apps/web/src/pages/auth/Auth.tsx
-msgid "Set up Rakazo"
-msgstr "設定 Rakazo"
+msgid "Set up Ai7"
+msgstr "設定 Ai7"
 
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/components/calls/CallCard.tsx

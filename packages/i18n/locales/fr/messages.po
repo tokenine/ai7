@@ -13638,8 +13638,8 @@ msgid "Set routines, stay in flow"
 msgstr "Des routines pour rester concentré"
 
 #: apps/web/src/pages/auth/Auth.tsx
-msgid "Set up Rakazo"
-msgstr "Configurer Rakazo"
+msgid "Set up Ai7"
+msgstr "Configurer Ai7"
 
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/components/calls/CallCard.tsx
