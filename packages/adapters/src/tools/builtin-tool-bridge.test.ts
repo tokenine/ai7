@@ -92,7 +92,7 @@ describe("built-in tool bridge", () => {
     // index lists show_products. render_plot, save_page and spawn_bot are pinned so weak local
     // models can call them directly (the run instructions name them) instead of falling through
     // find_tool.
-    expect(definitionBytes(listed)).toBeLessThanOrEqual(50_000);
+    expect(definitionBytes(listed)).toBeLessThanOrEqual(47_281);
     expect(deferred.map((tool) => tool.name)).toEqual(
       expect.arrayContaining(["show_products", "handoff_to_bot", "task_catalog", "list_secrets"]),
     );
