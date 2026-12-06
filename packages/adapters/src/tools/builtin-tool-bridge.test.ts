@@ -23,6 +23,10 @@ const ownerChat = selectBuiltinToolsForRun({
   messagingChannelRun: false,
   fleetManagement: true,
   followUpFromUser: true,
+  // The owner's desktop is paired, so the user_browser_* family is offered —
+  // listed directly, which is the call style qwen4-max handles cleanly
+  // (deferred through use_tool it degenerates the arguments instead).
+  userComputerBrowser: true,
 });
 
 const definitionBytes = (tools: typeof ownerChat) =>
@@ -65,6 +69,22 @@ describe("built-in tool bridge", () => {
       "update_bot",
       "update_preferences",
       "use_tool",
+      "user_browser_click",
+      "user_browser_close_tab",
+      "user_browser_evaluate",
+      "user_browser_list_tabs",
+      "user_browser_navigate",
+      "user_browser_open",
+      "user_browser_press",
+      "user_browser_run_script",
+      "user_browser_screenshot",
+      "user_browser_scroll",
+      "user_browser_select_option",
+      "user_browser_set_checked",
+      "user_browser_snapshot",
+      "user_browser_status",
+      "user_browser_type",
+      "user_browser_wait_for",
       "web_fetch",
       "web_search",
       "write_file",
@@ -91,8 +111,10 @@ describe("built-in tool bridge", () => {
     // schedule_create says a job in a teammate's area goes on that teammate; find_tool's name
     // index lists show_products. render_plot, save_page and spawn_bot are pinned so weak local
     // models can call them directly (the run instructions name them) instead of falling through
-    // find_tool.
-    expect(definitionBytes(listed)).toBeLessThanOrEqual(47_281);
+    // find_tool. The user_browser_* family is pinned too — qwen4-max degenerates their nested
+    // use_tool arguments, while the same model calls the directly listed schemas cleanly —
+    // which is what moved the budget from 47,281 to 64,040.
+    expect(definitionBytes(listed)).toBeLessThanOrEqual(64_040);
     expect(deferred.map((tool) => tool.name)).toEqual(
       expect.arrayContaining(["show_products", "handoff_to_bot", "task_catalog", "list_secrets"]),
     );
