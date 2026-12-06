@@ -5,6 +5,7 @@ import type {
   ToolSearchResult,
 } from "@rakazo/adapter-kit";
 import { FLEET_TOOL_NAMES } from "@rakazo/contracts";
+import { USER_BROWSER_TOOLS } from "../computers/host/user-browser-tools.js";
 import { READ_MEETING_TRANSCRIPT } from "../meetings/meeting-chat.tool-definition.js";
 import { BUILTIN_AGENT_TOOL_NAMES } from "../runs/tools/run-tool-selection.js";
 import { bridgeToolDefinitions } from "./builtin.tool-definition.js";
@@ -45,6 +46,11 @@ export const CORE_BUILTIN_TOOL_NAMES: ReadonlySet<string> = new Set([
   "browser_navigate",
   "browser_snapshot",
   "browser_act",
+  // The owner's built-in browser is listed directly, not deferred: weak models
+  // (qwen4-max observed 2026-12-06) degenerate the nested use_tool arguments —
+  // the inner url never emits and the turn dies — while the same model calls
+  // the same tool cleanly when its schema sits in the tool list itself.
+  ...USER_BROWSER_TOOLS,
   "ask_user",
   "message_user",
   "request_takeover",
