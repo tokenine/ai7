@@ -11,7 +11,6 @@ export const ZH_CN_MESSAGES: Record<string, string> = {
   "Show All": "全部显示",
   "Quick Ask": "快速提问",
   "Open Ai7": "打开 Ai7",
-  "Open Rakazo": "打开 Rakazo",
   "Recent Bots": "最近使用的 Bot",
   "{name}, unread": "{name}，未读",
   "1 unread chat": "1 个未读聊天",
