@@ -174,7 +174,9 @@ describe("effectiveOutputReserve", () => {
 
   it("resolves an omitted maxTokens before applying the context limit", () => {
     expect(resolveCompletionMaxTokens(undefined, undefined, undefined, false, 4096)).toBe(1024);
-    expect(resolveCompletionMaxTokens(undefined, undefined, undefined, false, 262_144)).toBe(4096);
+    expect(resolveCompletionMaxTokens(undefined, undefined, undefined, false, 262_144)).toBe(
+      DEFAULT_MODEL_MAX_TOKENS,
+    );
   });
 });
 

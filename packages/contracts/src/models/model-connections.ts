@@ -4,7 +4,7 @@ import { SettingsScopeSchema } from "../settings-scope.js";
 import { ModelHeadersSchema } from "./model-headers.js";
 
 /** Default maximum number of completion tokens for an OpenAI-compatible connection. */
-export const DEFAULT_MODEL_MAX_TOKENS = 4_096;
+export const DEFAULT_MODEL_MAX_TOKENS = 32_768;
 
 /** Fallback context window for OpenAI-compatible connections that do not report a size (e.g. Ollama, LM Studio, vLLM). */
 export const DEFAULT_MODEL_CONTEXT_WINDOW = 262_144;

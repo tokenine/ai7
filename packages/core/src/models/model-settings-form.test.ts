@@ -1,4 +1,5 @@
 import type { ModelCredential } from "@rakazo/contracts";
+import { DEFAULT_MODEL_MAX_TOKENS } from "@rakazo/contracts";
 import { describe, expect, it } from "vitest";
 import { newestModelsFirst } from "./model-providers.js";
 import {
@@ -55,7 +56,7 @@ describe("modelSettingsDefaults", () => {
     });
     expect(modelSettingsDefaults(COMPATIBLE, undefined)).toEqual({
       contextWindow: 262_144,
-      maxTokens: 4_096,
+      maxTokens: DEFAULT_MODEL_MAX_TOKENS,
     });
   });
 });
