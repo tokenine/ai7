@@ -1,14 +1,15 @@
 import { Effect, Option } from "effect";
 import type { SendCommand } from "./browser-cdp-values";
-import { type BrowserOperationError, browserFailure, browserSync } from "./browser-effects";
+import type { BrowserOperationError } from "./browser-effects";
+import { browserFailure, browserSync } from "./browser-effects";
+import type { Random } from "./browser-humanize";
+import { clickPauseMs, keyDelayMs, pointerMotion, pressHoldMs } from "./browser-humanize";
 
 export interface PointerPoint {
   readonly x: number;
   readonly y: number;
 }
 
-const MAX_POINTER_PATH = 160;
-const POINTER_PATH_STEPS = 3;
 const POINTER_PATH_MOVE_WAIT = "100 millis";
 
 export const dispatchPointerMove = Effect.fn("Browser.dispatchPointerMove")(function* (
@@ -17,10 +18,11 @@ export const dispatchPointerMove = Effect.fn("Browser.dispatchPointerMove")(func
   to: PointerPoint,
   modifiers: number,
   sessionId?: string,
+  random: Random = Math.random,
 ) {
-  const path = pointerPath(from, to);
-  const target = path.pop() ?? to;
-  for (const point of path) {
+  const motion = pointerMotion(from, to, random);
+  for (const [index, point] of motion.points.entries()) {
+    yield* Effect.sleep(motion.delaysMs[index] ?? 0);
     const acknowledged = yield* send(
       "Input.dispatchMouseEvent",
       { type: "mouseMoved", ...point, modifiers },
@@ -28,39 +30,15 @@ export const dispatchPointerMove = Effect.fn("Browser.dispatchPointerMove")(func
     ).pipe(Effect.timeoutOption(POINTER_PATH_MOVE_WAIT));
     if (Option.isNone(acknowledged)) break;
   }
-  yield* send("Input.dispatchMouseEvent", { type: "mouseMoved", ...target, modifiers }, sessionId);
+  yield* send(
+    "Input.dispatchMouseEvent",
+    { type: "mouseMoved", ...motion.final, modifiers },
+    sessionId,
+  );
 });
 
-function pointerPath(from: PointerPoint | undefined, to: PointerPoint): PointerPoint[] {
-  let dx = from ? from.x - to.x : 0;
-  let dy = from ? from.y - to.y : 0;
-  const distance = Math.hypot(dx, dy);
-  if (distance < 2) {
-    const angle = Math.random() * 2 * Math.PI;
-    const length = 24 + Math.random() * 24;
-    dx = Math.cos(angle) * length;
-    dy = Math.sin(angle) * length;
-  } else if (distance > MAX_POINTER_PATH) {
-    dx *= MAX_POINTER_PATH / distance;
-    dy *= MAX_POINTER_PATH / distance;
-  }
-  const bend = (Math.random() - 0.5) * 0.2;
-  const points: PointerPoint[] = [];
-  for (let step = 0; step < POINTER_PATH_STEPS; step += 1) {
-    const rest = 1 - step / POINTER_PATH_STEPS;
-    const along = rest * rest;
-    const curve = Math.sin(Math.PI * rest) * bend;
-    points.push({
-      x: Math.max(0, Math.round((to.x + dx * along - dy * curve) * 100) / 100),
-      y: Math.max(0, Math.round((to.y + dy * along + dx * curve) * 100) / 100),
-    });
-  }
-  points.push(to);
-  return points;
-}
-
-function pressHold() {
-  return Effect.sleep(30 + Math.floor(Math.random() * 30));
+export function pressHold(random: Random = Math.random) {
+  return Effect.sleep(pressHoldMs(random));
 }
 
 export const dispatchMouseClick = Effect.fn("Browser.dispatchMouseClick")(function* (
@@ -71,8 +49,11 @@ export const dispatchMouseClick = Effect.fn("Browser.dispatchMouseClick")(functi
   modifiers: number,
   sessionId?: string,
   from?: PointerPoint,
+  random: Random = Math.random,
 ) {
-  yield* dispatchPointerMove(send, from, coordinates, modifiers, sessionId);
+  yield* dispatchPointerMove(send, from, coordinates, modifiers, sessionId, random);
+  // Brief reaction beat between arriving at the target and pressing.
+  yield* Effect.sleep(clickPauseMs(random));
   for (let clickCount = 1; clickCount <= totalClicks; clickCount += 1) {
     let released = false;
     yield* Effect.gen(function* () {
@@ -81,7 +62,7 @@ export const dispatchMouseClick = Effect.fn("Browser.dispatchMouseClick")(functi
         { type: "mousePressed", ...coordinates, button, clickCount, modifiers },
         sessionId,
       );
-      yield* pressHold();
+      yield* pressHold(random);
       yield* send(
         "Input.dispatchMouseEvent",
         { type: "mouseReleased", ...coordinates, button, clickCount, modifiers },
@@ -113,7 +94,8 @@ export const dispatchShortcut = Effect.fn("Browser.dispatchShortcut")(function* 
     .split("+")
     .map((part) => part.trim())
     .filter(Boolean);
-  if (parts.length === 0 || parts.length > 5) return yield* browserFailure(new Error("Invalid browser shortcut."));
+  if (parts.length === 0 || parts.length > 5)
+    return yield* browserFailure(new Error("Invalid browser shortcut."));
   const key = parts.pop();
   if (!key) return yield* browserFailure(new Error("Invalid browser shortcut."));
   const modifierNames: string[] = [];
@@ -125,8 +107,12 @@ export const dispatchShortcut = Effect.fn("Browser.dispatchShortcut")(function* 
   const { text: keyText, ...normalized } = yield* browserSync(() => normalizeKey(key));
   const modifiers = modifierMask(modifierNames);
   const shiftOnly = modifiers === SHIFT_MODIFIER;
-  const character = keyText ?? (key.length === 1 ? (shiftOnly ? shiftedLetter(key) : key) : undefined);
-  const keyInfo = shiftOnly && keyText === undefined && character ? { ...normalized, key: character } : normalized;
+  const character =
+    keyText ?? (key.length === 1 ? (shiftOnly ? shiftedLetter(key) : key) : undefined);
+  const keyInfo =
+    shiftOnly && keyText === undefined && character
+      ? { ...normalized, key: character }
+      : normalized;
   const pressedModifiers: string[] = [];
   let keyPressed = false;
   yield* Effect.gen(function* () {
@@ -146,16 +132,22 @@ export const dispatchShortcut = Effect.fn("Browser.dispatchShortcut")(function* 
     yield* send("Input.dispatchKeyEvent", { type: "rawKeyDown", ...keyInfo, modifiers }, sessionId);
     keyPressed = true;
     if (character !== undefined && (modifiers === 0 || shiftOnly))
-      yield* send("Input.dispatchKeyEvent", { type: "char", ...keyInfo, modifiers, text: character }, sessionId);
+      yield* send(
+        "Input.dispatchKeyEvent",
+        { type: "char", ...keyInfo, modifiers, text: character },
+        sessionId,
+      );
     yield* send("Input.dispatchKeyEvent", { type: "keyUp", ...keyInfo, modifiers }, sessionId);
     keyPressed = false;
   }).pipe(
     Effect.ensuring(
       Effect.gen(function* () {
         if (keyPressed) {
-          yield* send("Input.dispatchKeyEvent", { type: "keyUp", ...keyInfo, modifiers }, sessionId).pipe(
-            Effect.ignore,
-          );
+          yield* send(
+            "Input.dispatchKeyEvent",
+            { type: "keyUp", ...keyInfo, modifiers },
+            sessionId,
+          ).pipe(Effect.ignore);
         }
         for (const modifier of [...pressedModifiers].reverse()) {
           yield* send(
@@ -252,7 +244,10 @@ const EDITOR_COMPLETED_TEXT = /[\n\r([{'"`<]/;
 interface TextChecks {
   readonly keyArrived?: Effect.Effect<boolean, BrowserOperationError>;
   readonly saveText?: Effect.Effect<void, BrowserOperationError>;
-  readonly beforeNext?: (typed: number, total: number) => Effect.Effect<void, BrowserOperationError>;
+  readonly beforeNext?: (
+    typed: number,
+    total: number,
+  ) => Effect.Effect<void, BrowserOperationError>;
 }
 
 export const dispatchText = Effect.fn("Browser.dispatchText")(function* (
@@ -260,6 +255,7 @@ export const dispatchText = Effect.fn("Browser.dispatchText")(function* (
   text: string,
   sessionId?: string,
   checks: TextChecks = {},
+  random: Random = Math.random,
 ) {
   if (text.length === 0 || text.length > MAX_KEYED_TEXT || EDITOR_COMPLETED_TEXT.test(text)) {
     yield* send("Input.insertText", { text }, sessionId);
@@ -290,6 +286,8 @@ export const dispatchText = Effect.fn("Browser.dispatchText")(function* (
     pending = "";
     yield* beforePiece;
     if (!keyed && index > 0 && checks.saveText) yield* checks.saveText;
+    // Human cadence between keystrokes; pasted/inserted text stays instant.
+    yield* Effect.sleep(keyDelayMs(random));
     yield* dispatchTextKey(send, character, sessionId);
     typed += 1;
     if (!keyed && checks.keyArrived && !(yield* checks.keyArrived)) {
@@ -310,7 +308,9 @@ export const dispatchTextKey = Effect.fn("Browser.dispatchTextKey")(function* (
   const key = {
     key: character,
     code: usKey?.code ?? "Unidentified",
-    ...(usKey ? { windowsVirtualKeyCode: usKey.keyCode, modifiers: usKey.shift ? SHIFT_MODIFIER : 0 } : {}),
+    ...(usKey
+      ? { windowsVirtualKeyCode: usKey.keyCode, modifiers: usKey.shift ? SHIFT_MODIFIER : 0 }
+      : {}),
   };
   let released = false;
   yield* Effect.gen(function* () {
@@ -331,7 +331,9 @@ export const dispatchTextKey = Effect.fn("Browser.dispatchTextKey")(function* (
       Effect.suspend(() =>
         released
           ? Effect.void
-          : send("Input.dispatchKeyEvent", { type: "keyUp", ...key }, sessionId).pipe(Effect.ignore),
+          : send("Input.dispatchKeyEvent", { type: "keyUp", ...key }, sessionId).pipe(
+              Effect.ignore,
+            ),
       ),
     ),
   );
@@ -398,7 +400,9 @@ export function namedKey(key: string): {
 }
 
 function macNativeVirtualKeyCode(key: string): number | undefined {
-  return process.platform === "darwin" ? { ArrowUp: 126, ArrowDown: 125, Home: 115 }[key] : undefined;
+  return process.platform === "darwin"
+    ? { ArrowUp: 126, ArrowDown: 125, Home: 115 }[key]
+    : undefined;
 }
 
 export const SHIFT_MODIFIER = 8;
