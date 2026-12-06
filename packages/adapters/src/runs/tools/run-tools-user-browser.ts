@@ -2,6 +2,7 @@ import { randomUUID } from "node:crypto";
 import { redactSecrets } from "@rakazo/core";
 import type { HostBrowserToolCall } from "../../computers/host/host-computer-protocol.js";
 import { USER_BROWSER_TOOLS } from "../../computers/host/user-browser-tools.js";
+import { userBrowserTools } from "../../tools/builtin-user-browser.tool-definition.js";
 import type { RunContext } from "../assembly/run-context.js";
 import type { ToolCall } from "./run-tool-gate.js";
 import {
@@ -15,6 +16,30 @@ export { USER_BROWSER_TOOLS };
 
 const USER_BROWSER_UNAVAILABLE =
   'The built-in browser is not available. It lives in the owner\'s Rakazo desktop app: ask them to open the app, sign in, and turn on "Let bots use this computer" in its settings.';
+
+// The desktop host parses arguments strictly, and weak models (qwen4-max
+// observed 2026-12-06) pad tool arguments with stray keys — a "reason" beside
+// the schema's url — that the host refuses as "Unrecognized key". The schemas
+// are the authority: keep only the keys each tool declares before the call
+// crosses the gateway, so the desktop's 0.20.x build needs no rebuild.
+const allowedArgsByTool: ReadonlyMap<string, ReadonlySet<string>> = new Map(
+  userBrowserTools.map((tool) => [
+    tool.name,
+    new Set(
+      Object.keys(
+        (tool.inputSchema as { properties?: Record<string, unknown> } | undefined)?.properties ??
+          {},
+      ),
+    ),
+  ]),
+);
+
+function sanitizeBrowserArgs(name: string, args: Record<string, unknown>): Record<string, unknown> {
+  const allowed = allowedArgsByTool.get(name);
+  if (!allowed) return args;
+  const kept = Object.fromEntries(Object.entries(args).filter(([k]) => allowed.has(k)));
+  return Object.keys(kept).length === Object.keys(args).length ? args : kept;
+}
 
 /** One browser-family tool call: forward it to the desktop's browser host. */
 export function userBrowserTool(ctx: RunContext, call: ToolCall) {
@@ -38,7 +63,7 @@ async function userBrowserDispatch(ctx: RunContext, call: ToolCall, computerId?:
     turnId: ctx.runId,
     callId: randomUUID(),
     tool: browserToolName(call.name),
-    arguments: call.args,
+    arguments: sanitizeBrowserArgs(call.name, call.args),
   };
   try {
     const result = await lastValue(
