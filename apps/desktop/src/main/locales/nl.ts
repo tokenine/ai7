@@ -11,7 +11,6 @@ export const NL_MESSAGES: Record<string, string> = {
   "Show All": "Toon alles",
   "Quick Ask": "Snel iets vragen",
   "Open Ai7": "Ai7 openen",
-  "Open Rakazo": "Rakazo openen",
   "Recent Bots": "Recente bots",
   "{name}, unread": "{name}, ongelezen",
   "1 unread chat": "1 ongelezen chat",

@@ -11,7 +11,6 @@ export const RU_MESSAGES: Record<string, string> = {
   "Show All": "Показать все",
   "Quick Ask": "Быстрый вопрос",
   "Open Ai7": "Открыть Ai7",
-  "Open Rakazo": "Открыть Rakazo",
   "Recent Bots": "Недавние боты",
   "{name}, unread": "{name}, не прочитано",
   "1 unread chat": "1 непрочитанный чат",

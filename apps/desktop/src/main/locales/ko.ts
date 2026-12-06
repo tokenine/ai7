@@ -11,7 +11,6 @@ export const KO_MESSAGES: Record<string, string> = {
   "Show All": "모두 보기",
   "Quick Ask": "빠른 질문",
   "Open Ai7": "Ai7 열기",
-  "Open Rakazo": "Rakazo 열기",
   "Recent Bots": "최근 봇",
   "{name}, unread": "{name}, 읽지 않음",
   "1 unread chat": "읽지 않은 채팅 1개",

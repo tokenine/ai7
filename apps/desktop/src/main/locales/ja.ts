@@ -11,7 +11,6 @@ export const JA_MESSAGES: Record<string, string> = {
   "Show All": "すべてを表示",
   "Quick Ask": "すぐに質問",
   "Open Ai7": "Ai7を開く",
-  "Open Rakazo": "Rakazoを開く",
   "Recent Bots": "最近のボット",
   "{name}, unread": "{name}、未読",
   "1 unread chat": "未読のチャットが1件",
