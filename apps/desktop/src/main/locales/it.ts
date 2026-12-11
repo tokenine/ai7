@@ -4,14 +4,14 @@ export const IT_MESSAGES: Record<string, string> = {
   "Check for Updates…": "Verifica aggiornamenti…",
   "Computer Access…": "Accesso al computer…",
   "Revoke Local Computer Access": "Revoca accesso al computer locale",
-  "Change Rakazo Server…": "Cambia server Rakazo…",
+  "Change Ai7 Server…": "Cambia server Ai7…",
   "Switch Server": "Cambia server",
   "Add Server…": "Aggiungi server…",
   "Hide {name}": "Nascondi {name}",
   "Hide Others": "Nascondi altre",
   "Show All": "Mostra tutte",
   "Quick Ask": "Richiesta rapida",
-  "Open Rakazo": "Apri Rakazo",
+  "Open Ai7": "Apri Ai7",
   "Recent Bots": "Bot recenti",
   "{name}, unread": "{name}, non letta",
   "1 unread chat": "1 chat non letta",
@@ -50,13 +50,13 @@ export const IT_MESSAGES: Record<string, string> = {
   "Checking for Updates…": "Verifica aggiornamenti…",
   "Downloading Update…": "Download aggiornamento…",
   "Restart to Update…": "Riavvia per aggiornare…",
-  "Downloading Rakazo {version}…": "Download di Rakazo {version}…",
-  "Rakazo {version} is ready to install.": "Rakazo {version} è pronto per l'installazione.",
+  "Downloading Ai7 {version}…": "Download di Ai7 {version}…",
+  "Ai7 {version} is ready to install.": "Ai7 {version} è pronto per l'installazione.",
   Restart: "Riavvia",
   Later: "Più tardi",
   "Could not install the update.": "Impossibile installare l'aggiornamento.",
   "Could not check for updates.": "Impossibile verificare gli aggiornamenti.",
-  "Rakazo is up to date.": "Rakazo è aggiornato.",
+  "Ai7 is up to date.": "Ai7 è aggiornato.",
   "Version {version}": "Versione {version}",
   "Automatic updates are turned off for this install.":
     "Gli aggiornamenti automatici sono disattivati per questa installazione.",
@@ -64,12 +64,12 @@ export const IT_MESSAGES: Record<string, string> = {
     "Gli aggiornamenti automatici funzionano solo in una build installata.",
   "No desktop releases are published for this build yet.":
     "Non ci sono ancora versioni desktop pubblicate per questa build.",
-  "Move Rakazo to Applications to install updates.":
-    "Sposta Rakazo in Applicazioni per installare gli aggiornamenti.",
+  "Move Ai7 to Applications to install updates.":
+    "Sposta Ai7 in Applicazioni per installare gli aggiornamenti.",
   "Free up disk space to install updates.":
     "Libera spazio su disco per installare gli aggiornamenti.",
-  "This update could not be verified. Reinstall Rakazo from a trusted download.":
-    "Impossibile verificare questo aggiornamento. Reinstalla Rakazo da una fonte attendibile.",
+  "This update could not be verified. Reinstall Ai7 from a trusted download.":
+    "Impossibile verificare questo aggiornamento. Reinstalla Ai7 da una fonte attendibile.",
   "The update could not be completed. Try again later.":
     "Impossibile completare l'aggiornamento. Riprova più tardi.",
   "Could not reach the update server.": "Impossibile raggiungere il server degli aggiornamenti.",
@@ -95,16 +95,16 @@ export const IT_MESSAGES: Record<string, string> = {
     "Un tentativo di accesso è già in corso. Annullalo e riprova.",
   "Could not open browser sign-in. Close other sign-in attempts and retry.":
     "Impossibile aprire l'accesso nel browser. Chiudi gli altri tentativi di accesso e riprova.",
-  "Sign-in callback rejected. Return to Rakazo to retry.":
-    "Callback di accesso rifiutato. Torna su Rakazo per riprovare.",
-  "You can close this tab and return to Rakazo.":
-    "Puoi chiudere questa scheda e tornare su Rakazo.",
+  "Sign-in callback rejected. Return to Ai7 to retry.":
+    "Callback di accesso rifiutato. Torna su Ai7 per riprovare.",
+  "You can close this tab and return to Ai7.":
+    "Puoi chiudere questa scheda e tornare su Ai7.",
 
   // Setup window
-  "Set up Rakazo": "Configura Rakazo",
-  "Quit Rakazo": "Esci da Rakazo",
-  "Welcome to Rakazo": "Benvenuto in Rakazo",
-  "Choose where Rakazo runs.": "Scegli dove eseguire Rakazo.",
+  "Set up Ai7": "Configura Ai7",
+  "Quit Ai7": "Esci da Ai7",
+  "Welcome to Ai7": "Benvenuto in Ai7",
+  "Choose where Ai7 runs.": "Scegli dove eseguire Ai7.",
   Instance: "Istanza",
   "This computer": "Questo computer",
   "Existing instance": "Istanza esistente",
@@ -117,15 +117,15 @@ export const IT_MESSAGES: Record<string, string> = {
   Continue: "Continua",
   Retry: "Riprova",
   "Getting ready…": "Preparazione…",
-  "Downloading Rakazo…": "Download di Rakazo…",
-  "Starting Rakazo…": "Avvio di Rakazo…",
+  "Downloading Ai7…": "Download di Ai7…",
+  "Starting Ai7…": "Avvio di Ai7…",
   "Almost ready…": "Quasi pronto…",
-  "Rakazo is ready.": "Rakazo è pronto.",
+  "Ai7 is ready.": "Ai7 è pronto.",
   "{size} downloaded": "{size} scaricati",
   "{done} of {total}": "{done} di {total}",
   "Connecting…": "Connessione…",
   "Checking…": "Verifica…",
-  "Rakazo answered at {url}.": "Rakazo ha risposto su {url}.",
+  "Ai7 answered at {url}.": "Ai7 ha risposto su {url}.",
   "Enter a server address first.": "Inserisci prima l'indirizzo di un server.",
   "Could not save that address.": "Impossibile salvare questo indirizzo.",
   "Could not save that address. Try again.": "Impossibile salvare questo indirizzo. Riprova.",
@@ -134,8 +134,8 @@ export const IT_MESSAGES: Record<string, string> = {
   "Could not run the connection check. Try again.":
     "Impossibile eseguire la verifica della connessione. Riprova.",
   "Setup bridge unavailable.": "Bridge di configurazione non disponibile.",
-  "Setup could not start. Quit Rakazo and try again.":
-    "Impossibile avviare la configurazione. Esci da Rakazo e riprova.",
+  "Setup could not start. Quit Ai7 and try again.":
+    "Impossibile avviare la configurazione. Esci da Ai7 e riprova.",
 
   // Connecting to a server
   "Enter a server address.": "Inserisci l'indirizzo di un server.",
@@ -143,10 +143,10 @@ export const IT_MESSAGES: Record<string, string> = {
   "Enter a valid server address. Public servers require HTTPS; a new local instance must use localhost.":
     "Inserisci un indirizzo server valido. I server pubblici richiedono HTTPS; una nuova istanza locale deve usare localhost.",
   "Invalid custom headers": "Intestazioni personalizzate non valide",
-  "That address redirects elsewhere. Enter the final Rakazo server address.":
-    "Questo indirizzo reindirizza altrove. Inserisci l'indirizzo finale del server Rakazo.",
-  "That address did not respond like a Rakazo server.":
-    "Questo indirizzo non ha risposto come un server Rakazo.",
+  "That address redirects elsewhere. Enter the final Ai7 server address.":
+    "Questo indirizzo reindirizza altrove. Inserisci l'indirizzo finale del server Ai7.",
+  "That address did not respond like a Ai7 server.":
+    "Questo indirizzo non ha risposto come un server Ai7.",
   "The server answered with HTTP {status}.": "Il server ha risposto con HTTP {status}.",
   "Timed out reaching that address.": "Tempo scaduto nel raggiungere questo indirizzo.",
   "Nothing is listening at that address yet.":
@@ -173,8 +173,8 @@ export const IT_MESSAGES: Record<string, string> = {
     "Impossibile salvare la configurazione. L'istanza precedente è stata ripristinata.",
   "Connected, but could not save setup for the next launch. Try Continue again.":
     "Connesso, ma impossibile salvare la configurazione per il prossimo avvio. Riprova con Continua.",
-  "The app-managed Rakazo services are not ready. Retry setup.":
-    "I servizi Rakazo gestiti dall'app non sono pronti. Riprova la configurazione.",
+  "The app-managed Ai7 services are not ready. Retry setup.":
+    "I servizi Ai7 gestiti dall'app non sono pronti. Riprova la configurazione.",
 
   // Docker
   "Docker is installed, but Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin.":
@@ -197,10 +197,10 @@ export const IT_MESSAGES: Record<string, string> = {
     "Docker ha smesso di rispondere. Avvia Docker e riprova.",
   "Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin, then retry.":
     "Manca Docker Compose. Installa Docker Desktop o docker-compose-plugin, quindi riprova.",
-  "Downloading Rakazo images failed. Check the output below, then retry.":
-    "Download delle immagini di Rakazo non riuscito. Controlla l'output qui sotto e riprova.",
-  "Rakazo services did not start. Check the output below, then retry.":
-    "I servizi di Rakazo non si sono avviati. Controlla l'output qui sotto e riprova.",
+  "Downloading Ai7 images failed. Check the output below, then retry.":
+    "Download delle immagini di Ai7 non riuscito. Controlla l'output qui sotto e riprova.",
+  "Ai7 services did not start. Check the output below, then retry.":
+    "I servizi di Ai7 non si sono avviati. Controlla l'output qui sotto e riprova.",
   "The stack started but the web app did not answer. Retry, and check the output below.":
     "Lo stack è stato avviato ma l'app web non ha risposto. Riprova e controlla l'output qui sotto.",
   "Could not prepare the local stack. Retry.": "Impossibile preparare lo stack locale. Riprova.",
@@ -224,15 +224,15 @@ export const IT_MESSAGES: Record<string, string> = {
   "Chat Details": "Dettagli chat",
   Help: "Aiuto",
   "Keyboard Shortcuts": "Scorciatoie da tastiera",
-  "Downloading Rakazo failed. Check the internet connection, then retry.":
-    "Download di Rakazo non riuscito. Controlla la connessione Internet e riprova.",
+  "Downloading Ai7 failed. Check the internet connection, then retry.":
+    "Download di Ai7 non riuscito. Controlla la connessione Internet e riprova.",
   "Could not move your data from Docker. Check the output below, then retry.":
     "Impossibile spostare i tuoi dati da Docker. Controlla l'output qui sotto e riprova.",
   "The computer runtime already running is too old. Update or quit it, then retry.":
     "Il runtime del computer già in esecuzione è troppo vecchio. Aggiornalo o chiudilo, quindi riprova.",
-  "Your Rakazo data is in a different computer runtime. Quit the one running, then retry.":
-    "I tuoi dati di Rakazo si trovano in un altro runtime del computer. Chiudi quello in esecuzione e riprova.",
-  "Run Rakazo without Docker?": "Eseguire Rakazo senza Docker?",
+  "Your Ai7 data is in a different computer runtime. Quit the one running, then retry.":
+    "I tuoi dati di Ai7 si trovano in un altro runtime del computer. Chiudi quello in esecuzione e riprova.",
+  "Run Ai7 without Docker?": "Eseguire Ai7 senza Docker?",
   "Your bots and data move over. Docker is stopped, not removed.":
     "I tuoi bot e i tuoi dati verranno trasferiti. Docker verrà arrestato, non rimosso.",
   Move: "Sposta",
@@ -241,12 +241,12 @@ export const IT_MESSAGES: Record<string, string> = {
   "Your data stays on this computer.": "I tuoi dati restano su questo computer.",
   "Connect to a server you or your team already run.":
     "Connettiti a un server già gestito da te o dal tuo team.",
-  "Rakazo needs Docker Desktop to run on this computer.":
-    "Rakazo richiede Docker Desktop per funzionare su questo computer.",
-  "Rakazo needs Docker to run on this computer.":
-    "Rakazo richiede Docker per funzionare su questo computer.",
-  "Docker Desktop is a free app that runs Rakazo in the background. Install it and open it once.":
-    "Docker Desktop è un'app gratuita che esegue Rakazo in background. Installala e aprila una volta.",
+  "Ai7 needs Docker Desktop to run on this computer.":
+    "Ai7 richiede Docker Desktop per funzionare su questo computer.",
+  "Ai7 needs Docker to run on this computer.":
+    "Ai7 richiede Docker per funzionare su questo computer.",
+  "Docker Desktop is a free app that runs Ai7 in the background. Install it and open it once.":
+    "Docker Desktop è un'app gratuita che esegue Ai7 in background. Installala e aprila una volta.",
   "Install Docker Engine and start it.": "Installa Docker Engine e avvialo.",
   "Download Docker Desktop": "Scarica Docker Desktop",
   "Install Docker": "Installa Docker",
@@ -255,19 +255,20 @@ export const IT_MESSAGES: Record<string, string> = {
   "Starting {app}…": "Avvio di {app}…",
   "Docker is installed but not running. Start the Docker service to continue.":
     "Docker è installato ma non è in esecuzione. Avvia il servizio Docker per continuare.",
-  "Rakazo stopped unexpectedly.": "Rakazo si è arrestato in modo imprevisto.",
+  "Ai7 stopped unexpectedly.": "Ai7 si è arrestato in modo imprevisto.",
   Reload: "Ricarica",
   "Mac app control": "Controllo app Mac",
   "Set up Mac app control": "Configura controllo app Mac",
-  "Commands already work. To use apps, allow Accessibility and Screen Recording for Rakazo in System Settings, then restart Rakazo.":
-    "I comandi funzionano già. Per usare le app, consenti Accessibilità e Registrazione schermo per Rakazo in Impostazioni di Sistema, poi riavvia Rakazo.",
+  "Commands already work. To use apps, allow Accessibility and Screen Recording for Ai7 in System Settings, then restart Ai7.":
+    "I comandi funzionano già. Per usare le app, consenti Accessibilità e Registrazione schermo per Ai7 in Impostazioni di Sistema, poi riavvia Ai7.",
+  "Open Browser": "Apri il browser",
   "Open System Settings": "Apri Impostazioni di Sistema",
-  "Restart Rakazo": "Riavvia Rakazo",
+  "Restart Ai7": "Riavvia Ai7",
   "Not Now": "Non ora",
-  "Restart Rakazo to finish setup": "Riavvia Rakazo per completare la configurazione",
+  "Restart Ai7 to finish setup": "Riavvia Ai7 per completare la configurazione",
   // Page apps
   "Keep on Top": "Mantieni in primo piano",
-  "Open in Rakazo": "Apri in Rakazo",
+  "Open in Ai7": "Apri in Ai7",
   "Uninstall…": "Disinstalla…",
   "Uninstall {name}?": "Disinstallare {name}?",
   Uninstall: "Disinstalla",
