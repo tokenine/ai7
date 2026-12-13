@@ -65,10 +65,35 @@ function AppearanceSync() {
   return null;
 }
 
+/**
+ * NAT boxes and ISPs silently drop idle TCP connections after a few minutes, and the
+ * browser keeps reusing the dead pooled connection: the next request after a long idle
+ * hangs for tens of seconds (the classic "slow on first touch after coming back"). A
+ * tiny heartbeat keeps the pooled connection alive while the tab is visible.
+ */
+function ConnectionHeartbeat() {
+  useEffect(() => {
+    const beat = () => {
+      if (document.visibilityState === "visible")
+        void fetch("/rpc/me", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          credentials: "include",
+          body: "{}",
+        }).catch(() => {});
+    };
+    beat();
+    const timer = setInterval(beat, 25_000);
+    return () => clearInterval(timer);
+  }, []);
+  return null;
+}
+
 createRoot(document.getElementById("root")!, { onCaughtError: reportCaughtReactError }).render(
   <StrictMode>
     <PerformanceProbe />
     <AppearanceSync />
+    <ConnectionHeartbeat />
     <I18nBootstrap>
       {/* Router state updates must not be transitions: under sustained urgent
           updates (SSE churn while a run streams) a pending navigation is
