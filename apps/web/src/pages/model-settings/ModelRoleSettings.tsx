@@ -162,7 +162,10 @@ export function ModelRoleSettings({
     const catalogQuery = {
       queryKey: queries.models.forRole.queryKey({ input: catalogInput }),
       queryFn: () => rpc.models.forRole(catalogInput, { context: { spaceId } }),
-      staleTime: 5 * 60_000,
+      // The catalogue gates this screen's render ("Loading model catalog…"), and on far
+      // origins a cold fetch costs seconds. Serve the cached list for a day — the gateway
+      // model list changes rarely, and Save still validates against the live gateway.
+      staleTime: 24 * 60 * 60_000,
     };
     const input = { role, expectedUserId: userId, scope };
     const settingsKey = queries.models.role.queryKey({ input });
