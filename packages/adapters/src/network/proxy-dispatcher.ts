@@ -38,7 +38,13 @@ export function createNodeFetchDispatcher(
 ): Dispatcher {
   const options = {
     ...responseTimeouts,
-    connect: { autoSelectFamilyAttemptTimeout: ADDRESS_ATTEMPT_TIMEOUT_MS },
+    connect: {
+      // Our self-host containers have no IPv6 route, and undici's Agent does not follow
+      // Node's global auto-select default: it would wait the full attempt timeout on the
+      // AAAA before falling back, ~2 s on every new connection. IPv4 only, always.
+      autoSelectFamily: false,
+      autoSelectFamilyAttemptTimeout: ADDRESS_ATTEMPT_TIMEOUT_MS,
+    },
   };
   return nodeFetchUsesEnvProxy() ? new EnvHttpProxyAgent(options) : new Agent(options);
 }
@@ -91,6 +97,8 @@ export function createCheckedProxyDispatcher(
   const connect = {
     ...(connectTimeout === undefined ? {} : { timeout: connectTimeout }),
     ...pooled?.tls,
+    // Same IPv6 penalty as createNodeFetchDispatcher: containers have no v6 route.
+    autoSelectFamily: false,
     autoSelectFamilyAttemptTimeout: ADDRESS_ATTEMPT_TIMEOUT_MS,
     lookup: createAddressCheckedLookup(resolve, validate),
   };

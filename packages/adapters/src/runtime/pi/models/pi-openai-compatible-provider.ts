@@ -367,6 +367,10 @@ export function createOpenAiCompatibleFetch(
         connect: {
           timeout: connectTimeout,
           ...tls,
+          // Same IPv6 penalty as createNodeFetchDispatcher: our self-host containers have
+          // no v6 route, so the AAAA attempt waits the full attempt timeout (~2 s) on
+          // every new connection. IPv4 only, always.
+          autoSelectFamily: false,
           autoSelectFamilyAttemptTimeout: ADDRESS_ATTEMPT_TIMEOUT_MS,
           ...(ipVersion(hostname) === 0
             ? { lookup: createOpenAiCompatibleLookup(url, resolve, opts) }
