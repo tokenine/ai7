@@ -111,13 +111,13 @@ describe("local model output limit on the wire", () => {
     expect(outputLimit(request)).toBe(8000);
   });
 
-  it("leaves other providers on the default", async () => {
+  it("leaves other providers on the raised default", async () => {
     const request = await wireRequest(
       { ...localServer, RAKAZO_LOCAL_MAX_TOKENS: "20000" },
       {},
       "openai-compatible",
     );
-    expect(outputLimit(request)).toBe(4096);
+    expect(outputLimit(request)).toBe(32_768);
   });
 });
 
