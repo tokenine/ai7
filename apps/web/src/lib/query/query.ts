@@ -19,7 +19,10 @@ export const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
       staleTime: 30_000,
-      gcTime: 30 * 60_000,
+      // Keep screen caches for a day: the app is a client of one user's data, the payloads
+      // are small, and refetchOnMount always refreshes on open — so a long cache only saves
+      // the cold-render wave (RTT-bound on far origins) without ever showing stale data.
+      gcTime: 24 * 60 * 60_000,
       // Screens refresh every time they open, even over a recent read; live updates and
       // polling keep open ones current.
       refetchOnMount: "always",
