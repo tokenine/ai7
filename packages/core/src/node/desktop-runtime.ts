@@ -893,7 +893,17 @@ function renderEnsureScreenCommand(
     `  nohup ${browserLauncherPath(layout.displayNumber)} 8>&- 9>&- </dev/null >${log}-browser.log 2>&1 & launched=$!`,
     `  printf %s "$launched" >${pidFile}`,
     "}",
+    // A browserless image (the slim profile: its bots browse through the desktop app) still
+    // serves the desktop view — skip the per-screen browser instead of failing the screen.
+    // The launcher script itself exists in such images, so probe for a real browser binary.
+    "browser_installed() {",
+    `  command -v chromium >/dev/null 2>&1 || command -v chromium-browser >/dev/null 2>&1 || command -v google-chrome >/dev/null 2>&1 || command -v google-chrome-stable >/dev/null 2>&1 || command -v brave-browser >/dev/null 2>&1`,
+    "}",
+    "if browser_installed; then",
     ...browserReadyCommand(layout.debugPort, pidFile, `${log}-browser.log`, SCREEN_NOT_READY_EXIT),
+    "else",
+    "  echo 'no browser installed; the screen serves the desktop only' >&2",
+    "fi",
     ...setupView,
     `for i in $(seq 1 50); do (echo >/dev/tcp/${gatewayProbeHost(layout.bindHost)}/${layout.viewPort}) >/dev/null 2>&1 && exit 0; sleep 0.1; done`,
     "echo 'screen view port did not open' >&2",
