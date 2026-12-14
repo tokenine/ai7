@@ -41,7 +41,7 @@ services:
         max-file: "3"
 
     environment:
-      RAKAZO_COMPUTER_IMAGE: ai7/computer:dc
+      RAKAZO_COMPUTER_IMAGE: ${RAKAZO_COMPUTER_IMAGE:-ai7/computer:dc}
   computer:
     image: ai7/computer:dc
   postgres:
