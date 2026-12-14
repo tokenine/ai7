@@ -127,6 +127,9 @@ ENV LANG=C.UTF-8
 ENV UV_TOOL_DIR=/home/rakazo/.local/share/uv/tools \
     UV_TOOL_BIN_DIR=/home/rakazo/.local/bin \
     UV_PYTHON_INSTALL_DIR=/home/rakazo/.local/share/uv/python
+# npm -g installs must land in the home: exec'd shells run as uid 1000 and cannot write
+# /usr/local, and image ENV (not start.sh's exports) is what `docker exec`'d commands see.
+ENV NPM_CONFIG_PREFIX=/home/rakazo/.local
 WORKDIR /home/rakazo
 # --chmod normalizes modes: a restrictive host umask (e.g. 077 on hardened hosts) would
 # otherwise leave these files unreadable to USER 1000 at runtime.
