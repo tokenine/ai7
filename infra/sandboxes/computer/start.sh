@@ -162,6 +162,17 @@ fi
 # full path and without the user's site-packages, so nothing in the home runs inside it.
 PYTHONNOUSERSITE=1 /usr/bin/websockify --heartbeat=30 --web="$NOVNC_ROOT" --token-plugin=TokenFile --token-source=/tmp/rakazo/view-target-1 0.0.0.0:6080 >/tmp/rakazo/novnc.log 2>&1 &
 
+# Fluxbox paints its style default over the boot background and its rootCommand hook is
+# not reliable here, so repaint the profile wallpaper once it is up. Only the slim
+# profile ships a wallpaper file; the full profile keeps the solid xsetroot.
+WALLPAPER=/usr/share/rakazo/wallpaper.png
+if [[ -f "$WALLPAPER" ]]; then
+  (
+    sleep 3
+    fbsetbg -f "$WALLPAPER" 2>/dev/null || xsetroot -solid "#111113" 2>/dev/null || true
+  ) &
+fi
+
 wait "$XVFB_PID"
 echo "Xvfb exited" >&2
 exit 1
