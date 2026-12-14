@@ -45,6 +45,8 @@ RUN apt-get update && apt-get upgrade -y --no-install-recommends && apt-get inst
     websockify \
     python3 \
     python3-websockets \
+    nodejs \
+    npm \
     libnss-wrapper \
     ca-certificates \
     procps \
@@ -75,6 +77,8 @@ RUN apt-get update && apt-get upgrade -y --no-install-recommends && apt-get inst
   && pdfinfo -v \
   && pandoc --version \
   && python3 -c 'import openpyxl; print(openpyxl.__version__)' \
+  && node --version \
+  && npm --version \
   && rg --version \
   && ln -s /usr/bin/fdfind /usr/local/bin/fd \
   && fd --version \
